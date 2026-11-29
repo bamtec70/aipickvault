@@ -1,6 +1,18 @@
 {
-  "updated": "2026-11-28T03:58:00.740395+00:00",
+  "updated": "2026-11-29T01:16:21.971582+00:00",
   "items": [
+    {
+      "title": "Alex Jones 2026-Nov-28 Saturday",
+      "host": "Alex Jones",
+      "kind": "audio",
+      "id": null,
+      "youtube_id": null,
+      "youtube": null,
+      "rumble": "https://rumble.com/v7j2nsw-the-alex-jones-show-112826-full-show-singularity-achieved-russia-nuclear-op.html",
+      "url": "https://www.spreaker.com/episode/alex-jones-2026-nov-28-saturday--76668651",
+      "image": null,
+      "source": "Alex Jones Show (Spreaker)"
+    },
     {
       "title": "Alex Jones 2026-Nov-27 Friday",
       "host": "Alex Jones",
@@ -26,16 +38,18 @@
       "source": "Alex Jones Show (Spreaker)"
     },
     {
-      "title": "Alex Jones 2026-Nov-25 Wednesday",
+      "title": "Singularity Achieved Russia Nuclear Option USAID Files",
       "host": "Alex Jones",
-      "kind": "audio",
-      "id": null,
+      "kind": "video",
+      "id": "v7j2nsw",
       "youtube_id": null,
       "youtube": null,
-      "rumble": "https://rumble.com/v7ix2mw-the-alex-jones-show-112526-full-show-wall-street-bloodbath-ai-bust-tariffs-.html",
-      "url": "https://www.spreaker.com/episode/alex-jones-2026-nov-25-wednesday--76651364",
-      "image": null,
-      "source": "Alex Jones Show (Spreaker)"
+      "rumble": "https://rumble.com/v7j2nsw-the-alex-jones-show-112826-full-show-singularity-achieved-russia-nuclear-op.html",
+      "x_video_url": null,
+      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fww1/98/s8/1/w/E/1/i/wE1iB.OvCc-small-The-Leo-Zagami-Show-112826-..jpg",
+      "url": "https://rumble.com/v7j2nsw-the-alex-jones-show-112826-full-show-singularity-achieved-russia-nuclear-op.html",
+      "image": "https://hugh.cdn.rumble.cloud/video/fww1/98/s8/1/w/E/1/i/wE1iB.OvCc-small-The-Leo-Zagami-Show-112826-..jpg",
+      "source": "Rumble \u00b7 Alex Jones Show"
     },
     {
       "title": "USAF Hacked Military Cloud Breach Zelensky Warns (Recap)",
@@ -46,9 +60,9 @@
       "youtube": null,
       "rumble": "https://rumble.com/v7j0r1q-the-alex-jones-show-112726-full-show-usaf-hacked-military-cloud-breach-zele.html",
       "x_video_url": null,
-      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fwe2/ed/s8/1/Q/H/F/i/QHFiB.OvCc-small-Air-Force-Cloud-One-Platfor..jpg",
+      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fww1/c2/s8/1/U/F/F/i/UFFiB.OvCc-small-The-Alex-Jones-Show-112726-..jpg",
       "url": "https://rumble.com/v7j0r1q-the-alex-jones-show-112726-full-show-usaf-hacked-military-cloud-breach-zele.html",
-      "image": "https://hugh.cdn.rumble.cloud/video/fwe2/ed/s8/1/Q/H/F/i/QHFiB.OvCc-small-Air-Force-Cloud-One-Platfor..jpg",
+      "image": "https://hugh.cdn.rumble.cloud/video/fww1/c2/s8/1/U/F/F/i/UFFiB.OvCc-small-The-Alex-Jones-Show-112726-..jpg",
       "source": "Rumble \u00b7 Alex Jones Show"
     },
     {
@@ -63,20 +77,6 @@
       "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fww1/81/s8/1/c/r/o/i/croiB.OvCc-small-War-Room-112626-FULL-SHOW-R..jpg",
       "url": "https://rumble.com/v7iz0j6-the-alex-jones-show-112626-full-show-thanksgiving-bombshell-fake-gdp-china-.html",
       "image": "https://hugh.cdn.rumble.cloud/video/fww1/81/s8/1/c/r/o/i/croiB.OvCc-small-War-Room-112626-FULL-SHOW-R..jpg",
-      "source": "Rumble \u00b7 Alex Jones Show"
-    },
-    {
-      "title": "Wall Street Bloodbath AI Bust Tariffs CIA Breach (Recap)",
-      "host": "Alex Jones",
-      "kind": "video",
-      "id": "v7ix2mw",
-      "youtube_id": null,
-      "youtube": null,
-      "rumble": "https://rumble.com/v7ix2mw-the-alex-jones-show-112526-full-show-wall-street-bloodbath-ai-bust-tariffs-.html",
-      "x_video_url": null,
-      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fwe2/da/s8/1/G/L/4/h/GL4hB.OvCc-small-Bowne-Report-We-Are-In-The-..jpg",
-      "url": "https://rumble.com/v7ix2mw-the-alex-jones-show-112526-full-show-wall-street-bloodbath-ai-bust-tariffs-.html",
-      "image": "https://hugh.cdn.rumble.cloud/video/fwe2/da/s8/1/G/L/4/h/GL4hB.OvCc-small-Bowne-Report-We-Are-In-The-..jpg",
       "source": "Rumble \u00b7 Alex Jones Show"
     },
     {
@@ -200,6 +200,20 @@
       "source": "The Blaze \u00b7 Glenn Beck Program"
     },
     {
+      "title": "Ben Shapiro Weighs In On Cyber Attacks, Nvidia Scandal and AOC\u2019s Upcoming Presidential Bid",
+      "host": "Glenn Beck",
+      "kind": "video",
+      "id": "gkjG2raN55s",
+      "youtube_id": "gkjG2raN55s",
+      "youtube": "https://www.youtube.com/watch?v=gkjG2raN55s",
+      "rumble": null,
+      "x_video_url": null,
+      "x_video_poster": "https://i4.ytimg.com/vi/gkjG2raN55s/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=gkjG2raN55s",
+      "image": "https://i4.ytimg.com/vi/gkjG2raN55s/hqdefault.jpg",
+      "source": "YouTube \u00b7 Glenn Beck"
+    },
+    {
       "title": "Will You Be Ready When Your Trial Comes?",
       "host": "Glenn Beck",
       "kind": "video",
@@ -225,20 +239,6 @@
       "x_video_poster": "https://i1.ytimg.com/vi/PE67vMhjqUk/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=PE67vMhjqUk",
       "image": "https://i1.ytimg.com/vi/PE67vMhjqUk/hqdefault.jpg",
-      "source": "YouTube \u00b7 Glenn Beck"
-    },
-    {
-      "title": "We Complain About Things People Used To Dream Of",
-      "host": "Glenn Beck",
-      "kind": "video",
-      "id": "6mFfb_EYG88",
-      "youtube_id": "6mFfb_EYG88",
-      "youtube": "https://www.youtube.com/watch?v=6mFfb_EYG88",
-      "rumble": null,
-      "x_video_url": null,
-      "x_video_poster": "https://i3.ytimg.com/vi/6mFfb_EYG88/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=6mFfb_EYG88",
-      "image": "https://i3.ytimg.com/vi/6mFfb_EYG88/hqdefault.jpg",
       "source": "YouTube \u00b7 Glenn Beck"
     },
     {
@@ -521,6 +521,34 @@
       "source": "YouTube \u00b7 O'Keefe Media Group"
     },
     {
+      "title": "\ud83d\udd34\ud83d\udcf1 From Gaza to the Front Lines: How Trump's Team Actually Builds Peace \ud83d\udcf1",
+      "host": "Susan Kokinda",
+      "kind": "video",
+      "id": "Ds6MNt3me9A",
+      "youtube_id": "Ds6MNt3me9A",
+      "youtube": "https://www.youtube.com/watch?v=Ds6MNt3me9A",
+      "rumble": null,
+      "x_video_url": null,
+      "x_video_poster": "https://i1.ytimg.com/vi/Ds6MNt3me9A/hqdefault.jpg",
+      "url": "https://www.prometheanaction.com/",
+      "image": "https://i1.ytimg.com/vi/Ds6MNt3me9A/hqdefault.jpg",
+      "source": "YouTube \u00b7 Susan Kokinda (Promethean Action)"
+    },
+    {
+      "title": "\ud83d\udd34 From Gaza to the Front Lines: How Trump's Team Actually Builds Peace",
+      "host": "Susan Kokinda",
+      "kind": "video",
+      "id": "sze4bMddYOo",
+      "youtube_id": "sze4bMddYOo",
+      "youtube": "https://www.youtube.com/watch?v=sze4bMddYOo",
+      "rumble": null,
+      "x_video_url": null,
+      "x_video_poster": "https://i4.ytimg.com/vi/sze4bMddYOo/hqdefault.jpg",
+      "url": "https://www.prometheanaction.com/",
+      "image": "https://i4.ytimg.com/vi/sze4bMddYOo/hqdefault.jpg",
+      "source": "YouTube \u00b7 Susan Kokinda (Promethean Action)"
+    },
+    {
       "title": "Why They Tried to Destroy Jensen Huang",
       "host": "Susan Kokinda",
       "kind": "video",
@@ -532,34 +560,6 @@
       "x_video_poster": "https://i3.ytimg.com/vi/FYD4PdJtsTE/hqdefault.jpg",
       "url": "https://www.prometheanaction.com/",
       "image": "https://i3.ytimg.com/vi/FYD4PdJtsTE/hqdefault.jpg",
-      "source": "YouTube \u00b7 Susan Kokinda (Promethean Action)"
-    },
-    {
-      "title": "EXPOSED: Democrats Are Running Carney\u2019s 2028 Playbook and Don\u2019t Even Know It",
-      "host": "Susan Kokinda",
-      "kind": "video",
-      "id": "R28JLs5NHz4",
-      "youtube_id": "R28JLs5NHz4",
-      "youtube": "https://www.youtube.com/watch?v=R28JLs5NHz4",
-      "rumble": null,
-      "x_video_url": null,
-      "x_video_poster": "https://i3.ytimg.com/vi/R28JLs5NHz4/hqdefault.jpg",
-      "url": "https://www.prometheanaction.com/",
-      "image": "https://i3.ytimg.com/vi/R28JLs5NHz4/hqdefault.jpg",
-      "source": "YouTube \u00b7 Susan Kokinda (Promethean Action)"
-    },
-    {
-      "title": "They Said Trump Sold Out the West \u2014 He Just Ended Their Empire",
-      "host": "Susan Kokinda",
-      "kind": "video",
-      "id": "PrqoOeblxEA",
-      "youtube_id": "PrqoOeblxEA",
-      "youtube": "https://www.youtube.com/watch?v=PrqoOeblxEA",
-      "rumble": null,
-      "x_video_url": null,
-      "x_video_poster": "https://i1.ytimg.com/vi/PrqoOeblxEA/hqdefault.jpg",
-      "url": "https://www.prometheanaction.com/",
-      "image": "https://i1.ytimg.com/vi/PrqoOeblxEA/hqdefault.jpg",
       "source": "YouTube \u00b7 Susan Kokinda (Promethean Action)"
     },
     {
