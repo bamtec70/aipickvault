@@ -5,9 +5,33 @@
   <link>https://aipickvault.com/</link>
   <description>Scored product picks and Local AI guides from AI Pick Vault.</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 17 Nov 2026 16:22:20 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 16:20:56 +0000</lastBuildDate>
   <atom:link href="https://aipickvault.com/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+    <title>Ollama Windows Requirements (2026): Official Minimums + RAM</title>
+    <link>https://aipickvault.com/local-ai/ollama-windows-requirements.html</link>
+    <guid isPermaLink="true">https://aipickvault.com/local-ai/ollama-windows-requirements.html</guid>
+    <description>Official Ollama Windows requirements: Windows 10 22H2 or newer, GPU drivers and disk space, plus the RAM and GPU that actually make models useful.</description>
+  </item>
+  <item>
+    <title>Best Laptop for Local AI and Ollama (2026)</title>
+    <link>https://aipickvault.com/local-ai/best-laptop-for-local-ai.html</link>
+    <guid isPermaLink="true">https://aipickvault.com/local-ai/best-laptop-for-local-ai.html</guid>
+    <description>Best laptop for local AI and Ollama: start with 32GB of RAM, when an NVIDIA GPU helps, when a MacBook is quieter, and when a mini PC is the smarter buy.</description>
+  </item>
+  <item>
+    <title>Best CPU for Local AI and Ollama (2026)</title>
+    <link>https://aipickvault.com/local-ai/best-cpu-for-local-ai.html</link>
+    <guid isPermaLink="true">https://aipickvault.com/local-ai/best-cpu-for-local-ai.html</guid>
+    <description>Best CPU for local AI: upgrade RAM or a GPU first on a recent PC, and what to look for if you are buying a new processor for Ollama.</description>
+  </item>
+  <item>
+    <title>Which RAM or GPU Upgrade Fits My PC? (2026)</title>
+    <link>https://aipickvault.com/local-ai/which-ram-gpu-upgrade-fits.html</link>
+    <guid isPermaLink="true">https://aipickvault.com/local-ai/which-ram-gpu-upgrade-fits.html</guid>
+    <description>Find out which RAM or graphics card will actually fit your CPU and motherboard. No download. Uses Windows Task Manager and msinfo32, with a Mac note.</description>
+  </item>
+  <item>
     <title>AI that reads for you: new help for low vision and screen-reader users (2026)</title>
     <link>https://aipickvault.com/ai-for-beginners/ai-that-reads-for-you-low-vision-screen-readers.html</link>
     <guid isPermaLink="true">https://aipickvault.com/ai-for-beginners/ai-that-reads-for-you-low-vision-screen-readers.html</guid>

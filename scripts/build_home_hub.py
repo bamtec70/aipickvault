@@ -29,12 +29,17 @@ START = '<div id="start"></div>' + SEC("Start here","3 steps to AI on your own P
 <ol class="steps">
 <li><div class="num">1</div><a href="/check-my-pc/">Check what your PC can run</a>Our free Check My PC tool reads your RAM and graphics card and tells you what fits. Takes 1 minute.</li>
 <li><div class="num">2</div><a href="/local-ai/install-ollama-open-webui-windows.html">Install Ollama for free</a>Try a small model on the PC you already own before buying anything.</li>
-<li><div class="num">3</div><a href="/local-ai/budget-ai-pc-under-1000.html">Upgrade only what is holding you back</a>Usually RAM first, then a 12GB+ GPU. Skip the $3,000 AI workstation.</li>
+<li><div class="num">3</div><a href="/local-ai/budget-ai-pc-under-1000.html">Upgrade only what is holding you back</a>Usually RAM first, then a 12GB+ GPU. <a href="/local-ai/which-ram-gpu-upgrade-fits.html">Make sure the part will fit</a> before you buy.</li>
 </ol>"""
 
 ROI = "local-ai-vs-cloud-ai-cost.html"
 def worth():
     return f'<a class="card feature" href="/local-ai/{ROI}"><div class="ico">{svg("cloud")}</div><div><p class="kicker">New: cost check</p><h3>Is local AI worth it?</h3><p>ChatGPT, Claude, Gemini and Grok cost $20 to $40 a month. See when a one-time GPU upgrade pays for itself, with a break-even calculator.</p><span class="go">Run the numbers &rarr;</span></div></a>'
+
+FIT_CTA = ('<a class="card feature" href="/local-ai/which-ram-gpu-upgrade-fits.html"><div class="ico">' + svg("tool") + '</div><div><p class="kicker">New: fit check</p>'
+           '<h3>Will this RAM or graphics card fit?</h3><p>A no-download check for DDR type, slots, PCIe space and power supply, using Task Manager and System Information. Mac users get Mac-only guidance.</p>'
+           '<span class="go">Check what fits &rarr;</span></div></a>')
+
 def beginners():
     return '<a class="card feature" href="/ai-for-beginners/"><div class="ico">'+svg("wrench")+'</div><div><p class="kicker">New section</p><h3>New to AI? Start here, gently.</h3><p>Plain-words guides on what AI really is, whether it is spying on you, free private AI, and tools that may help with vision, hearing and mobility.</p><span class="go">Start at your own pace &rarr;</span></div></a>'
 def cards():
@@ -77,6 +82,7 @@ def home():
 <main class="wrap">
 {DISC}
 {CHECK_CTA}
+{FIT_CTA}
 {worth()}
 {beginners()}
 <p class="meta center">New for families: <a href="/ai-for-beginners/ai-helpers-for-seniors-living-alone.html">AI helpers for seniors who live alone (fall 2026)</a> &middot; New for low vision: <a href="/ai-for-beginners/ai-that-reads-for-you-low-vision-screen-readers.html">AI that reads for you (2026)</a></p>
@@ -107,6 +113,7 @@ def hub():
 <main class="wrap">
 {yt_embed(kicker="Start here: watch the 5 minute overview")}
 {CHECK_CTA}
+{FIT_CTA}
 {DISC}
 {worth()}
 {topbox()}
