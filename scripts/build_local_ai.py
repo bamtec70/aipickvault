@@ -200,9 +200,63 @@ GUIDES = {
   cols=["Card","VRAM","Fits on GPU","Power"],
   rows=[("RTX 5060 Ti 16GB","16GB GDDR7","8B to 20B (gpt-oss:20b)","180W, 600W PSU","RTX 5060 Ti 16GB graphics card"),
         ("RTX 3060 12GB","12GB GDDR6","8B to 14B (qwen3:14b)","170W, 550W PSU","RTX 3060 12GB graphics card")]),
+ "ollama-windows-requirements.html": dict(
+  title="Ollama Windows Requirements (2026): Official Minimums + RAM",
+  seo="Ollama Windows Requirements (2026)",
+  desc="Official Ollama Windows requirements: Windows 10 22H2 or newer, GPU drivers and disk space, plus the RAM and GPU that actually make models useful.",
+  short="Ollama Windows requirements", cat="Setup",
+  top_cta=("Official floor: Windows 10 22H2 or newer. For useful chat, start at 16GB of RAM.","32GB RAM kit"),
+  picks=[("Cheapest upgrade","32GB RAM kit","The usual first upgrade on a 16GB Windows PC. Unlocks 14B models.","32GB RAM kit"),
+         ("Best speed","NVIDIA RTX 3060 12GB","Makes 8B to 14B replies feel fast, if the card will fit.","RTX 3060 12GB graphics card"),
+         ("Room for models","1TB NVMe SSD","The app is small. Models need far more disk than the 4GB installer.","1TB NVMe SSD")],
+  cols=["Need","Official or practical","What it means"],
+  rows=[("Windows 10 22H2 or newer","Official","Home or Pro, including Windows 11","32GB RAM kit"),
+        ("4GB disk for the app","Official","Models need much more space than the installer","1TB NVMe SSD"),
+        ("16GB of RAM","Practical","Comfortable starting point for 7B to 8B models","32GB RAM kit"),
+        ("12GB graphics card","Practical","Speed upgrade, if the card will fit","RTX 3060 12GB graphics card")]),
+ "best-laptop-for-local-ai.html": dict(
+  title="Best Laptop for Local AI and Ollama (2026)",
+  seo="Best Laptop for Local AI and Ollama (2026)",
+  desc="Best laptop for local AI and Ollama: start with 32GB of RAM, when an NVIDIA GPU helps, when a MacBook is quieter, and when a mini PC is the smarter buy.",
+  short="Best laptop for local AI", cat="Hardware",
+  top_cta=("Best Windows path: 32GB of RAM, plus an RTX card with 8GB or more if you want speed.","32GB RAM gaming laptop RTX 4060"),
+  picks=[("Best Windows path","32GB Windows laptop with RTX","32GB of RAM first, and an NVIDIA RTX card with 8GB or more for speed.","32GB RAM gaming laptop RTX 4060"),
+         ("Quiet path","Mac mini 32GB","Easier than a MacBook at a desk. Memory is built in, so buy 32GB.","Mac mini M6 32GB"),
+         ("Often smarter","Beelink SER8 mini PC","Upgradeable RAM, quiet 24/7 box when a thin laptop cannot be upgraded.","Beelink SER8 8845HS mini PC")],
+  cols=["Path","Memory","Best for","Notes"],
+  rows=[("Windows laptop","32GB, upgradeable if you can","Portable Windows Ollama","Look for an RTX card with 8GB+","32GB RAM gaming laptop RTX 4060"),
+        ("MacBook or Mac mini","24GB or 32GB unified","Quiet and simple","Memory cannot be added later","Mac mini M6 32GB"),
+        ("Mini PC instead","32GB SO-DIMM","Desk use, 24/7","Often cheaper than a new laptop","Beelink SER8 8845HS mini PC")]),
+ "best-cpu-for-local-ai.html": dict(
+  title="Best CPU for Local AI and Ollama (2026)",
+  seo="Best CPU for Local AI and Ollama (2026)",
+  desc="Best CPU for local AI: upgrade RAM or a GPU first on a recent PC, and what to look for if you are buying a new processor for Ollama.",
+  short="Best CPU for local AI", cat="Hardware",
+  top_cta=("Keep a recent CPU. Add RAM or a 12GB GPU first.","32GB RAM kit"),
+  picks=[("Do this first","32GB RAM kit","Usually beats a new CPU for what you can run.","32GB RAM kit"),
+         ("If you need speed","NVIDIA RTX 3060 12GB","The upgrade that changes how Ollama feels, if it will fit.","RTX 3060 12GB graphics card"),
+         ("New desktop path","AMD Ryzen 7 AM5","Mid-range chip on a DDR5 board you can upgrade later.","AMD Ryzen 7 AM5 processor")],
+  cols=["Situation","Buy this","Why"],
+  rows=[("Recent PC, 16GB RAM","32GB RAM kit","Fits bigger models without a CPU swap","32GB RAM kit"),
+        ("Desktop with a free slot","RTX 3060 12GB","Bigger speed jump than a new processor","RTX 3060 12GB graphics card"),
+        ("New desktop build","Ryzen 7 on AM5","DDR5, enough cores, CPU can be swapped later","AMD Ryzen 7 AM5 processor")]),
+ "which-ram-gpu-upgrade-fits.html": dict(
+  title="Which RAM or GPU Upgrade Fits My CPU and Motherboard? (2026)",
+  seo="Which RAM or GPU Upgrade Fits My PC? (2026)",
+  desc="Find out which RAM or graphics card will actually fit your CPU and motherboard. No download. Uses Windows Task Manager and msinfo32, with a Mac note.",
+  short="Which RAM or GPU upgrade fits", cat="Setup",
+  top_cta=("No download: check DDR type, slots, PCIe space and power supply in your browser.","32GB RAM kit"),
+  picks=[("Most common win","32GB RAM kit","Matched DDR4 or DDR5 kit, desktop or SO-DIMM, after you confirm the type.","32GB RAM kit"),
+         ("Best speed, if it fits","NVIDIA RTX 3060 12GB","Needs a desktop slot, space in the case, and about a 550W power supply.","RTX 3060 12GB graphics card"),
+         ("If the power supply is weak","650W 80 Plus Gold power supply","Upgrade the power supply first when a 12GB card will not be safe.","650W 80 Plus Gold ATX power supply")],
+  cols=["Upgrade","Must match","Skip if"],
+  rows=[("RAM kit","DDR4 or DDR5, and DIMM vs SO-DIMM size","Memory is soldered or LPDDR","32GB RAM kit"),
+        ("Graphics card","Desktop PCIe slot, case space, enough PSU watts","Laptop, most mini PCs, or any Mac","RTX 3060 12GB graphics card"),
+        ("Power supply first","650W or 750W with a PCIe cable","The current unit is already strong enough","650W 80 Plus Gold ATX power supply")]),
+
 }
-ORDER = ["local-ai-vs-cloud-ai-cost.html","how-much-ram-vram-for-ollama.html","how-much-vram-for-llama-3-70b.html","best-budget-gpu-for-ollama.html","rtx-5060-ti-16gb-vs-rtx-3060-12gb-for-ai.html","6gb-gpu-ai-video-real-logs.html","best-mini-pc-for-local-ai.html","gmktec-evo-x2-local-llm.html","mac-mini-m6-ollama-which-config.html",
-         "budget-ai-pc-under-1000.html","old-pc-8gb-ram-lfm3-ollama.html","best-ollama-models-16gb-ram.html","install-ollama-open-webui-windows.html","small-business-ai-server.html"]
+ORDER = ["local-ai-vs-cloud-ai-cost.html","which-ram-gpu-upgrade-fits.html","how-much-ram-vram-for-ollama.html","how-much-vram-for-llama-3-70b.html","best-budget-gpu-for-ollama.html","rtx-5060-ti-16gb-vs-rtx-3060-12gb-for-ai.html","6gb-gpu-ai-video-real-logs.html","best-mini-pc-for-local-ai.html","best-laptop-for-local-ai.html","best-cpu-for-local-ai.html","gmktec-evo-x2-local-llm.html","mac-mini-m6-ollama-which-config.html",
+         "budget-ai-pc-under-1000.html","old-pc-8gb-ram-lfm3-ollama.html","best-ollama-models-16gb-ram.html","ollama-windows-requirements.html","install-ollama-open-webui-windows.html","small-business-ai-server.html"]
 
 def svg(name):
     d = {"wrench":'<path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/>',
@@ -217,7 +271,7 @@ def svg(name):
          "money":'<rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="3"/>'}[name]
     return f'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{d}</svg>'
 ICON = {"rtx-5060-ti-16gb-vs-rtx-3060-12gb-for-ai.html":"gpu","local-ai-vs-cloud-ai-cost.html":"cloud","how-much-ram-vram-for-ollama.html":"ram","best-budget-gpu-for-ollama.html":"gpu","6gb-gpu-ai-video-real-logs.html":"gpu","best-mini-pc-for-local-ai.html":"box",
-        "budget-ai-pc-under-1000.html":"money","best-ollama-models-16gb-ram.html":"spark","install-ollama-open-webui-windows.html":"down","small-business-ai-server.html":"chip","mac-mini-m6-ollama-which-config.html":"box","how-much-vram-for-llama-3-70b.html":"gpu","gmktec-evo-x2-local-llm.html":"box","old-pc-8gb-ram-lfm3-ollama.html":"spark"}
+        "budget-ai-pc-under-1000.html":"money","best-ollama-models-16gb-ram.html":"spark","install-ollama-open-webui-windows.html":"down","small-business-ai-server.html":"chip","mac-mini-m6-ollama-which-config.html":"box","how-much-vram-for-llama-3-70b.html":"gpu","gmktec-evo-x2-local-llm.html":"box","old-pc-8gb-ram-lfm3-ollama.html":"spark","ollama-windows-requirements.html":"down","best-laptop-for-local-ai.html":"box","best-cpu-for-local-ai.html":"chip","which-ram-gpu-upgrade-fits.html":"tool"}
 
 TRUST = """<div class="trust"><div class="ic">""" + svg("wrench") + """</div><div><p><strong>Who picks these:</strong> Blake, the guy behind AI Pick Vault. 47 years of hands-on fixing things and troubleshooting PCs. These picks come from what actually fits in memory and what is least likely to cause headaches on a normal Windows PC, not from lab benchmarks.</p><p class="meta">No brand pays for placement. Amazon links are affiliate links.</p></div></div>"""
 DISC = '<p class="disc">Affiliate note: as an Amazon Associate I earn from qualifying purchases, at no extra cost to you. Prices change constantly, so we do not list them. Click through for the current price.</p>'
@@ -299,7 +353,7 @@ RAMFIT_SHORT = """<section class="ramfit" id="ram-compat"><p class="kicker">Befo
 <li><strong>Buy one matched kit</strong> and enable XMP or EXPO in the BIOS to get the rated speed. <a href="/local-ai/how-much-ram-vram-for-ollama.html#ram-compat">Full RAM compatibility checklist</a>.</li>
 </ul>
 """
-RAMFIT = {"how-much-ram-vram-for-ollama.html":"full","best-mini-pc-for-local-ai.html":"full","budget-ai-pc-under-1000.html":"full","best-ollama-models-16gb-ram.html":"short"}
+RAMFIT = {"how-much-ram-vram-for-ollama.html":"full","best-mini-pc-for-local-ai.html":"full","budget-ai-pc-under-1000.html":"full","best-ollama-models-16gb-ram.html":"short","best-laptop-for-local-ai.html":"short","best-cpu-for-local-ai.html":"short","ollama-windows-requirements.html":"short"}
 def ramfit(fn):
     k = RAMFIT.get(fn)
     if not k: return ""
@@ -310,7 +364,8 @@ def quick(g):
     return f'<section class="quick" aria-label="Quick picks"><p class="lab">Quick pick: short on time?</p><div class="qp">{rows}</div></section>'
 
 def table(g):
-    cols = g["cols"]
+    cols = g.get("cols")
+    if not cols: return ""
     th = "".join(f"<th>{c}</th>" for c in cols) + ("<th>Price</th>" if cols[-1] != "Get it" else "")
     if cols[-1] == "Get it": th = "".join(f"<th>{c}</th>" for c in cols)
     trs = ""

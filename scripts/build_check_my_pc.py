@@ -240,9 +240,13 @@ def build():
 </section>
 
 {DISC}
+<section class="step" id="fit-guide"><h2>Will the upgrade actually fit?</h2>
+<p>Check My PC tells you what your computer can run and what is worth adding. Before you buy RAM or a graphics card, use the no-download fit guide to match DDR type, slot count, case space and power supply. Mac users get Mac-only guidance, not Windows parts.</p>
+<p><a class="btn" href="/local-ai/which-ram-gpu-upgrade-fits.html">Check which RAM or GPU will fit</a></p>
+</section>
 <h2>Common questions</h2><div class="faq">{"".join(f"<details class=\"{ {'win':'only-win','mac':'only-mac','all':''}[FAQ_OS.get(q,'all')] }\"><summary>{html.escape(q)}</summary><p>{html.escape(a)}</p></details>" for q, a in FAQ)}{"".join(f"<details class=\"only-mac\"><summary>{html.escape(q)}</summary><p>{html.escape(a)}</p></details>" for q, a in FAQ_MAC)}</div>
-<aside class="more only-mac"><p class="kicker">Keep reading</p><ul><li><a href="/ai-for-beginners/ai-on-your-phone/">AI on your phone: private and offline</a></li><li><a href="/ai-for-beginners/what-is-ollama.html">What is Ollama? Models in plain words</a></li><li><a href="/local-ai/">Local AI hub: private AI at home</a></li></ul></aside>
-<aside class="more only-win"><p class="kicker">Keep reading</p><ul><li><a href="/ai-for-beginners/ai-on-your-phone/">AI on your phone: private and offline</a></li><li><a href="/local-ai/how-much-ram-vram-for-ollama.html">How much RAM and VRAM do you need for Ollama?</a></li><li><a href="/local-ai/best-budget-gpu-for-ollama.html">Best budget GPU for Ollama</a></li><li><a href="/local-ai/install-ollama-open-webui-windows.html">Install Ollama on Windows, step by step</a></li><li><a href="/ai-for-beginners/what-is-ollama.html">What is Ollama? Models in plain words</a></li></ul></aside>
+<aside class="more only-mac"><p class="kicker">Keep reading</p><ul><li><a href="/local-ai/which-ram-gpu-upgrade-fits.html">Which RAM or GPU upgrade fits (Mac note included)</a></li><li><a href="/ai-for-beginners/ai-on-your-phone/">AI on your phone: private and offline</a></li><li><a href="/ai-for-beginners/what-is-ollama.html">What is Ollama? Models in plain words</a></li><li><a href="/local-ai/">Local AI hub: private AI at home</a></li></ul></aside>
+<aside class="more only-win"><p class="kicker">Keep reading</p><ul><li><a href="/local-ai/which-ram-gpu-upgrade-fits.html">Which RAM or GPU upgrade fits my motherboard</a></li><li><a href="/local-ai/ollama-windows-requirements.html">Ollama Windows requirements</a></li><li><a href="/ai-for-beginners/ai-on-your-phone/">AI on your phone: private and offline</a></li><li><a href="/local-ai/how-much-ram-vram-for-ollama.html">How much RAM and VRAM do you need for Ollama?</a></li><li><a href="/local-ai/best-budget-gpu-for-ollama.html">Best budget GPU for Ollama</a></li><li><a href="/local-ai/install-ollama-open-webui-windows.html">Install Ollama on Windows, step by step</a></li><li><a href="/ai-for-beginners/what-is-ollama.html">What is Ollama? Models in plain words</a></li></ul></aside>
 </main>
 <script src="/check-my-pc/engine.js" defer></script>
 <script src="/check-my-pc/app.js" defer></script>
