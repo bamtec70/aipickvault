@@ -1,6 +1,18 @@
 {
-  "updated": "2026-11-29T18:15:38.302868+00:00",
+  "updated": "2026-11-30T01:16:40.645489+00:00",
   "items": [
+    {
+      "title": "Alex Jones 2026-Nov-29 Sunday",
+      "host": "Alex Jones",
+      "kind": "audio",
+      "id": null,
+      "youtube_id": null,
+      "youtube": null,
+      "rumble": null,
+      "url": "https://ajn.archives.pub/rss/20261129_Sun_Alex.mp3",
+      "image": null,
+      "source": "Alex Jones Show (AlexJones.media)"
+    },
     {
       "title": "Alex Jones 2026-Nov-28 Saturday",
       "host": "Alex Jones",
@@ -22,18 +34,6 @@
       "youtube": null,
       "rumble": "https://rumble.com/v7j0r1q-the-alex-jones-show-112726-full-show-usaf-hacked-military-cloud-breach-zele.html",
       "url": "https://www.spreaker.com/episode/alex-jones-2026-nov-27-friday--76651361",
-      "image": null,
-      "source": "Alex Jones Show (Spreaker)"
-    },
-    {
-      "title": "Alex Jones 2026-Nov-26 Thursday",
-      "host": "Alex Jones",
-      "kind": "audio",
-      "id": null,
-      "youtube_id": null,
-      "youtube": null,
-      "rumble": "https://rumble.com/v7iz0j6-the-alex-jones-show-112626-full-show-thanksgiving-bombshell-fake-gdp-china-.html",
-      "url": "https://www.spreaker.com/episode/alex-jones-2026-nov-26-thursday--76651362",
       "image": null,
       "source": "Alex Jones Show (Spreaker)"
     },
@@ -395,6 +395,20 @@
       "source": "YouTube \u00b7 Joe Rogan Experience"
     },
     {
+      "title": "Joe Rogan speaks on Nick Shirley\u2019s Investigations",
+      "host": "Nick Shirley",
+      "kind": "video",
+      "id": "06eR1U0Ahao",
+      "youtube_id": "06eR1U0Ahao",
+      "youtube": "https://www.youtube.com/watch?v=06eR1U0Ahao",
+      "rumble": null,
+      "x_video_url": null,
+      "x_video_poster": "https://i.ytimg.com/vi/06eR1U0Ahao/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/06eR1U0Ahao",
+      "image": "https://i.ytimg.com/vi/06eR1U0Ahao/hqdefault.jpg",
+      "source": "YouTube Shorts \u00b7 Nick Shirley"
+    },
+    {
       "title": "Exposing How Muslim Fraudsters only pay in Cash",
       "host": "Nick Shirley",
       "kind": "video",
@@ -420,20 +434,6 @@
       "x_video_poster": "https://i.ytimg.com/vi/bhM4iHlEXTg/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/bhM4iHlEXTg",
       "image": "https://i.ytimg.com/vi/bhM4iHlEXTg/hqdefault.jpg",
-      "source": "YouTube Shorts \u00b7 Nick Shirley"
-    },
-    {
-      "title": "My Thanksgiving Message \u2764\ufe0f",
-      "host": "Nick Shirley",
-      "kind": "video",
-      "id": "HcZUQVUauD0",
-      "youtube_id": "HcZUQVUauD0",
-      "youtube": "https://www.youtube.com/watch?v=HcZUQVUauD0",
-      "rumble": null,
-      "x_video_url": null,
-      "x_video_poster": "https://i.ytimg.com/vi/HcZUQVUauD0/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/HcZUQVUauD0",
-      "image": "https://i.ytimg.com/vi/HcZUQVUauD0/hqdefault.jpg",
       "source": "YouTube Shorts \u00b7 Nick Shirley"
     },
     {
