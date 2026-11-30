@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T01:16:40.645489+00:00",
+  "updated": "2026-11-30T03:28:53.252746+00:00",
   "items": [
     {
       "title": "Alex Jones 2026-Nov-29 Sunday",
@@ -8,10 +8,10 @@
       "id": null,
       "youtube_id": null,
       "youtube": null,
-      "rumble": null,
-      "url": "https://ajn.archives.pub/rss/20261129_Sun_Alex.mp3",
+      "rumble": "https://rumble.com/v7j4pk8-the-alex-jones-show-112926-full-show-cyber-disruptions-california-quake-geo.html",
+      "url": "https://www.spreaker.com/episode/alex-jones-2026-nov-29-sunday--76691825",
       "image": null,
-      "source": "Alex Jones Show (AlexJones.media)"
+      "source": "Alex Jones Show (Spreaker)"
     },
     {
       "title": "Alex Jones 2026-Nov-28 Saturday",
@@ -38,6 +38,20 @@
       "source": "Alex Jones Show (Spreaker)"
     },
     {
+      "title": "Cyber Disruptions + California Quake + Geopolitical Storm",
+      "host": "Alex Jones",
+      "kind": "video",
+      "id": "v7j4pk8",
+      "youtube_id": null,
+      "youtube": null,
+      "rumble": "https://rumble.com/v7j4pk8-the-alex-jones-show-112926-full-show-cyber-disruptions-california-quake-geo.html",
+      "x_video_url": null,
+      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fwe2/4f/s8/1/O/L/m/j/OLmjB.OvCc.1-small-The-Alex-Jones-Show-112926-..jpg",
+      "url": "https://rumble.com/v7j4pk8-the-alex-jones-show-112926-full-show-cyber-disruptions-california-quake-geo.html",
+      "image": "https://hugh.cdn.rumble.cloud/video/fwe2/4f/s8/1/O/L/m/j/OLmjB.OvCc.1-small-The-Alex-Jones-Show-112926-..jpg",
+      "source": "Rumble \u00b7 Alex Jones Show"
+    },
+    {
       "title": "Singularity Achieved Russia Nuclear Option USAID Files",
       "host": "Alex Jones",
       "kind": "video",
@@ -60,23 +74,9 @@
       "youtube": null,
       "rumble": "https://rumble.com/v7j0r1q-the-alex-jones-show-112726-full-show-usaf-hacked-military-cloud-breach-zele.html",
       "x_video_url": null,
-      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fww1/c2/s8/1/U/F/F/i/UFFiB.OvCc-small-The-Alex-Jones-Show-112726-..jpg",
+      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fwe2/ed/s8/1/Q/H/F/i/QHFiB.OvCc-small-Air-Force-Cloud-One-Platfor..jpg",
       "url": "https://rumble.com/v7j0r1q-the-alex-jones-show-112726-full-show-usaf-hacked-military-cloud-breach-zele.html",
-      "image": "https://hugh.cdn.rumble.cloud/video/fww1/c2/s8/1/U/F/F/i/UFFiB.OvCc-small-The-Alex-Jones-Show-112726-..jpg",
-      "source": "Rumble \u00b7 Alex Jones Show"
-    },
-    {
-      "title": "Thanksgiving Bombshell Fake GDP China Tariffs Houthis",
-      "host": "Alex Jones",
-      "kind": "video",
-      "id": "v7iz0j6",
-      "youtube_id": null,
-      "youtube": null,
-      "rumble": "https://rumble.com/v7iz0j6-the-alex-jones-show-112626-full-show-thanksgiving-bombshell-fake-gdp-china-.html",
-      "x_video_url": null,
-      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fww1/81/s8/1/c/r/o/i/croiB.OvCc-small-War-Room-112626-FULL-SHOW-R..jpg",
-      "url": "https://rumble.com/v7iz0j6-the-alex-jones-show-112626-full-show-thanksgiving-bombshell-fake-gdp-china-.html",
-      "image": "https://hugh.cdn.rumble.cloud/video/fww1/81/s8/1/c/r/o/i/croiB.OvCc-small-War-Room-112626-FULL-SHOW-R..jpg",
+      "image": "https://hugh.cdn.rumble.cloud/video/fwe2/ed/s8/1/Q/H/F/i/QHFiB.OvCc-small-Air-Force-Cloud-One-Platfor..jpg",
       "source": "Rumble \u00b7 Alex Jones Show"
     },
     {
