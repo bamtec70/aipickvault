@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T01:18:27.629881+00:00",
+  "updated": "2026-12-01T18:16:43.395750+00:00",
   "items": [
     {
       "title": "Alex Jones 2026-Nov-30 Monday",
@@ -9,9 +9,9 @@
       "youtube_id": null,
       "youtube": null,
       "rumble": "https://rumble.com/v7j6eck-the-alex-jones-show-113026-full-show-pentagon-officials-global-conflict-ear.html",
-      "url": "https://archive.alexjoneslive.com/rss/20261130_Mon_Alex.mp3",
-      "image": "https://hugh.cdn.rumble.cloud/video/fwe2/38/s8/1/U/L/H/j/ULHjB.OvCc-small-War-Room-113026-FULL-SHOW-S..jpg",
-      "source": "Alex Jones Show (AlexJones.media)"
+      "url": "https://www.spreaker.com/episode/alex-jones-2026-nov-30-monday--76711970",
+      "image": null,
+      "source": "Alex Jones Show (Spreaker)"
     },
     {
       "title": "Alex Jones 2026-Nov-29 Sunday",
@@ -320,6 +320,17 @@
       "source": "Shawn Ryan Show \u00b7 full episode"
     },
     {
+      "title": "#2589 - Bobby Lee",
+      "host": "Joe Rogan",
+      "kind": "video",
+      "id": "E9SJdZ-Ke_M",
+      "youtube_id": "E9SJdZ-Ke_M",
+      "youtube": "https://www.youtube.com/watch?v=E9SJdZ-Ke_M",
+      "url": "https://traffic.megaphone.fm/GLT5209042220.mp3",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/603b6366-ed0f-11f1-9e67-e7751a0c5a42/image/3ee4ece1ded301472c4aa29876b2c769.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "source": "The Joe Rogan Experience"
+    },
+    {
       "title": "#2588 - Deric Poston & Ehsan Ahmad",
       "host": "Joe Rogan",
       "kind": "video",
@@ -342,15 +353,18 @@
       "source": "The Joe Rogan Experience"
     },
     {
-      "title": "#2586 - Jocko Willink",
+      "title": "Joe Rogan Experience #2589 - Bobby Lee",
       "host": "Joe Rogan",
       "kind": "video",
-      "id": "4XjqOxsqjLk",
-      "youtube_id": "4XjqOxsqjLk",
-      "youtube": "https://www.youtube.com/watch?v=4XjqOxsqjLk",
-      "url": "https://traffic.megaphone.fm/GLT3001876879.mp3",
-      "image": "https://megaphone-images.spotifycdn.com/podcasts/d65cc440-e7f6-11f1-92c7-07f9881e21ab/image/c71a3adb1fb611dc0ae79d3ffaf6eb0c.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-      "source": "The Joe Rogan Experience"
+      "id": "E9SJdZ-Ke_M",
+      "youtube_id": "E9SJdZ-Ke_M",
+      "youtube": "https://www.youtube.com/watch?v=E9SJdZ-Ke_M",
+      "rumble": null,
+      "x_video_url": null,
+      "x_video_poster": "https://i2.ytimg.com/vi/E9SJdZ-Ke_M/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=E9SJdZ-Ke_M",
+      "image": "https://i2.ytimg.com/vi/E9SJdZ-Ke_M/hqdefault.jpg",
+      "source": "YouTube \u00b7 Joe Rogan Experience"
     },
     {
       "title": "Joe Rogan Experience #2588 - Deric Poston & Ehsan Ahmad",
@@ -378,20 +392,6 @@
       "x_video_poster": "https://i2.ytimg.com/vi/-V8jDI2-qgw/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=-V8jDI2-qgw",
       "image": "https://i2.ytimg.com/vi/-V8jDI2-qgw/hqdefault.jpg",
-      "source": "YouTube \u00b7 Joe Rogan Experience"
-    },
-    {
-      "title": "Joe Rogan Experience #2586 - Jocko Willink",
-      "host": "Joe Rogan",
-      "kind": "video",
-      "id": "4XjqOxsqjLk",
-      "youtube_id": "4XjqOxsqjLk",
-      "youtube": "https://www.youtube.com/watch?v=4XjqOxsqjLk",
-      "rumble": null,
-      "x_video_url": null,
-      "x_video_poster": "https://i1.ytimg.com/vi/4XjqOxsqjLk/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=4XjqOxsqjLk",
-      "image": "https://i1.ytimg.com/vi/4XjqOxsqjLk/hqdefault.jpg",
       "source": "YouTube \u00b7 Joe Rogan Experience"
     },
     {
