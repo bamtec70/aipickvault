@@ -1,9 +1,16 @@
 {
-  "updatedAt": "2026-11-30T09:54:15Z",
+  "updatedAt": "2026-12-01T03:54:17Z",
   "username": "aipickvault",
   "profileUrl": "https://www.tiktok.com/@aipickvault",
   "maxDisplay": 6,
   "videos": [
+    {
+      "id": "7714083734642756878",
+      "title": "Tired of paying a monthly fee just to ask your AI one thing",
+      "url": "https://www.tiktok.com/@aipickvault/video/7714083734642756878",
+      "cover": "tiktok/covers/vault-7714083734642756878.jpg",
+      "desc": "Tired of paying a monthly fee just to ask your AI one thing? Run it on your desk, keep it in your room, and check for free if your PC can do it. AIPickVault.com #LocalAI #PrivateAI #AIonYourPC #TechTok #AIPickVault"
+    },
     {
       "id": "7709925558867561741",
       "title": "Earl cancelled his AI subscription",
@@ -38,13 +45,6 @@
       "url": "https://www.tiktok.com/@aipickvault/video/7701893840344468749",
       "cover": "tiktok/covers/vault-7701893840344468749.jpg",
       "desc": "Run AI at home: why a 16GB NVIDIA card wins Fast replies, no monthly fee. Full guide at aipickvault.com #LocalAI #NVIDIA #Ollama #AIatHome #PCBuild"
-    },
-    {
-      "id": "7701492794224823565",
-      "title": "How much RAM and VRAM do you really need for local AI",
-      "url": "https://www.tiktok.com/@aipickvault/video/7701492794224823565",
-      "cover": "tiktok/covers/vault-7701492794224823565.jpg",
-      "desc": "How much RAM and VRAM do you really need for local AI? Know before you buy, so your PC runs private AI smoothly without wasting money. Full guide at aipickvault.com #LocalAI #Ollama #AIForBeginners #TechTips"
     }
   ]
 }
