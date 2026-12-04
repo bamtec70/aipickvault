@@ -11,7 +11,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 KOFI = "https://ko-fi.com/bamtx"
-GOAL = "Help Kellie help seniors"
+GOAL = "Help Kellie help seniors and churches"
 SKIP_HTML = {
     "td-player.html",  # We The People Press player, not an AI Pick Vault page
 }

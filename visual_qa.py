@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Visual QA: python3 visual_qa.py <base_url> [outdir]. Reads <base>/sitemap.xml.
-Also fails if the Ko-fi donation link or "Help Kellie help seniors" goal is missing."""
+Also fails if the Ko-fi donation link or "Help Kellie help seniors and churches" goal is missing."""
 import sys, re, os, urllib.request
 from urllib.parse import urlparse
 from playwright.sync_api import sync_playwright
@@ -36,7 +36,7 @@ JS = r"""() => {
      if (document.querySelector('header, nav') && !inChrome) r.push(['missing-kofi-nav', 'Ko-fi link not in header or nav']);
      const body=document.body.innerText||'';
      const needsGoal=/^\/$|^\/index\.html$|\/local-ai\/|\/ai-for-beginners\/|\/picks\/|\/check-my-pc\/|\/about\/|contact\.html|deals\.html/.test(path);
-     if (needsGoal && body.indexOf('Help Kellie help seniors')===-1) r.push(['missing-kofi-goal', 'Help Kellie help seniors not visible']);
+     if (needsGoal && body.indexOf('Help Kellie help seniors and churches')===-1) r.push(['missing-kofi-goal', 'Help Kellie help seniors and churches not visible']);
    }
  }
  return r; }"""

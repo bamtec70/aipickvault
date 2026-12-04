@@ -6,10 +6,17 @@ the header, footer, or support block.
 """
 
 KOFI_URL = "https://ko-fi.com/bamtx"
-KOFI_GOAL_TITLE = "Help Kellie help seniors"
+KOFI_GOAL_TITLE = "Help Kellie help seniors and churches"
 KOFI_GOAL_TEXT = (
     "If a guide or pick helped you, a tip on Ko-fi goes toward an $800, 16GB "
-    "graphics card so Kellie can keep helping seniors who live alone learn AI safely."
+    "graphics card so Kellie can keep helping seniors who live alone learn AI safely, "
+    "and so Blake can test a private local AI for churches. That church AI runs on "
+    "the church's own computer and can answer deeper questions about God, the Bible, "
+    "and spiritual matters that cloud AI often dodges."
+)
+KOFI_FOOTER_TEXT = (
+    "Tips go toward an $800, 16GB graphics card so Kellie can keep helping seniors "
+    "who live alone learn AI safely, and so Blake can test a private local AI for churches."
 )
 KOFI_BTN_LABEL = "Support this site on Ko-fi"
 KOFI_NAV_LABEL = "Support"
@@ -60,11 +67,11 @@ KOFI_BLOCK_TW = f"""
 """
 
 KOFI_FOOTER_INNER = f"""<div class="kofi-wrap">
-<p class="kofi-goal"><strong>{KOFI_GOAL_TITLE}.</strong> Tips go toward an $800, 16GB graphics card so Kellie can keep helping seniors who live alone learn AI safely.</p>
+<p class="kofi-goal"><strong>{KOFI_GOAL_TITLE}.</strong> {KOFI_FOOTER_TEXT}</p>
 <p>{KOFI_BTN}</p>
 </div>
 """
 
-KOFI_FOOTER_INNER_TW = f"""      <p class="text-slate-300">{KOFI_GOAL_TITLE}. Tips go toward an $800, 16GB graphics card so Kellie can keep helping seniors who live alone learn AI safely.</p>
+KOFI_FOOTER_INNER_TW = f"""      <p class="text-slate-300">{KOFI_GOAL_TITLE}. {KOFI_FOOTER_TEXT}</p>
       <p>{KOFI_BTN_TW}</p>
 """
