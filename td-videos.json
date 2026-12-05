@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-04T18:17:21.130928+00:00",
+  "updated": "2026-12-05T01:20:35.179590+00:00",
   "items": [
+    {
+      "title": "Alex Jones 2026-Dec-04 Friday",
+      "host": "Alex Jones",
+      "kind": "audio",
+      "id": null,
+      "youtube_id": null,
+      "youtube": null,
+      "rumble": "https://rumble.com/v7je8g2-the-alex-jones-show-120426-full-show-cyber-panic-triggers-bitcoin-plunge-pu.html",
+      "url": "https://www.spreaker.com/episode/alex-jones-2026-dec-04-friday--76862568",
+      "image": null,
+      "source": "Alex Jones Show (Spreaker)"
+    },
     {
       "title": "Alex Jones 2026-Dec-03 Thursday",
       "host": "Alex Jones",
@@ -26,16 +38,18 @@
       "source": "Alex Jones Show (Spreaker)"
     },
     {
-      "title": "Alex Jones 2026-Dec-01 Tuesday",
+      "title": "Cyber Panic Triggers Bitcoin Plunge + Putin Nuclear Blast",
       "host": "Alex Jones",
-      "kind": "audio",
-      "id": null,
+      "kind": "video",
+      "id": "v7je8g2",
       "youtube_id": null,
       "youtube": null,
-      "rumble": "https://rumble.com/v7j8jim-full-alex-jones-show-12126.html",
-      "url": "https://www.spreaker.com/episode/alex-jones-2026-dec-01-tuesday--76734944",
-      "image": null,
-      "source": "Alex Jones Show (Spreaker)"
+      "rumble": "https://rumble.com/v7je8g2-the-alex-jones-show-120426-full-show-cyber-panic-triggers-bitcoin-plunge-pu.html",
+      "x_video_url": null,
+      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fwe2/7e/s8/1/c/f/5/k/cf5kB.OvCc-small-The-Alex-Jones-Show-120426-..jpg",
+      "url": "https://rumble.com/v7je8g2-the-alex-jones-show-120426-full-show-cyber-panic-triggers-bitcoin-plunge-pu.html",
+      "image": "https://hugh.cdn.rumble.cloud/video/fwe2/7e/s8/1/c/f/5/k/cf5kB.OvCc-small-The-Alex-Jones-Show-120426-..jpg",
+      "source": "Rumble \u00b7 Alex Jones Show"
     },
     {
       "title": "Tech Leaders Warn AI Crisis + NSA EU Confirm Disruptions",
@@ -46,9 +60,9 @@
       "youtube": null,
       "rumble": "https://rumble.com/v7jcqeg-the-alex-jones-show-120326-full-show-tech-leaders-warn-ai-crisis-nsa-eu-con.html",
       "x_video_url": null,
-      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fwe2/3c/s8/1/O/-/N/k/O-NkB.OvCc-small-The-Alex-Jones-Show-120326-..jpg",
+      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fwe2/64/s8/1/-/E/2/k/-E2kB.OvCc-small-The-Alex-Jones-Show-120426-..jpg",
       "url": "https://rumble.com/v7jcqeg-the-alex-jones-show-120326-full-show-tech-leaders-warn-ai-crisis-nsa-eu-con.html",
-      "image": "https://hugh.cdn.rumble.cloud/video/fwe2/3c/s8/1/O/-/N/k/O-NkB.OvCc-small-The-Alex-Jones-Show-120326-..jpg",
+      "image": "https://hugh.cdn.rumble.cloud/video/fwe2/64/s8/1/-/E/2/k/-E2kB.OvCc-small-The-Alex-Jones-Show-120426-..jpg",
       "source": "Rumble \u00b7 Alex Jones Show"
     },
     {
@@ -66,18 +80,16 @@
       "source": "Rumble \u00b7 Alex Jones Show"
     },
     {
-      "title": "Alex Jones 2026-Dec-01 Tuesday",
-      "host": "Alex Jones",
-      "kind": "video",
-      "id": "v7j8jim",
+      "title": "A New War on Christmas Is Terrifying Europe | Guest: Driena Sixto | 12/4/26",
+      "host": "Glenn Beck",
+      "kind": "audio",
+      "id": null,
       "youtube_id": null,
       "youtube": null,
-      "rumble": "https://rumble.com/v7j8jim-full-alex-jones-show-12126.html",
-      "x_video_url": null,
-      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fww1/7c/s8/1/O/J/g/k/OJgkB.OvCc-small-Bowne-Report-The-Filthy-Tex..jpg",
-      "url": "https://rumble.com/v7j8jim-full-alex-jones-show-12126.html",
-      "image": "https://hugh.cdn.rumble.cloud/video/fww1/7c/s8/1/O/J/g/k/OJgkB.OvCc-small-Bowne-Report-The-Filthy-Tex..jpg",
-      "source": "Rumble \u00b7 Alex Jones Show"
+      "rumble": null,
+      "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pfx.vpixl.com/4V6da/arttrk.com/p/BLZM1/verifi.podscribe.com/rss/p/mgln.ai/e/285/pscrb.fm/rss/p/prfx.byspotify.com/e/claritaspod.com/measure/traffic.megaphone.fm/BMDC4662832145.mp3",
+      "image": null,
+      "source": "The Glenn Beck Program"
     },
     {
       "title": "How One Six-Pack of Beer Led This Alaskan Pilot to Fight All the Way to SCOTUS | Guests: Ken Jouppi & Stephen Kent | 12/3/26",
@@ -101,18 +113,6 @@
       "rumble": null,
       "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pfx.vpixl.com/4V6da/arttrk.com/p/BLZM1/verifi.podscribe.com/rss/p/mgln.ai/e/285/pscrb.fm/rss/p/prfx.byspotify.com/e/claritaspod.com/measure/traffic.megaphone.fm/BMDC8613805861.mp3",
       "image": "https://www.theblaze.com/media-library/image.jpg?id=68809556&width=800",
-      "source": "The Glenn Beck Program"
-    },
-    {
-      "title": "Did AI Just Crack Your Encrypted Data?! Not So Fast | Guest: Jeffrey Ladish | 12/1/26",
-      "host": "Glenn Beck",
-      "kind": "audio",
-      "id": null,
-      "youtube_id": null,
-      "youtube": null,
-      "rumble": null,
-      "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pfx.vpixl.com/4V6da/arttrk.com/p/BLZM1/verifi.podscribe.com/rss/p/mgln.ai/e/285/pscrb.fm/rss/p/prfx.byspotify.com/e/claritaspod.com/measure/traffic.megaphone.fm/BMDC2988018479.mp3",
-      "image": null,
       "source": "The Glenn Beck Program"
     },
     {
@@ -200,45 +200,45 @@
       "source": "The Blaze \u00b7 Glenn Beck Program"
     },
     {
-      "title": "Why I Want To Give The Fort Hood Shooter Exactly What He Wanted",
+      "title": "My Message To All Dads",
       "host": "Glenn Beck",
       "kind": "video",
-      "id": "K7-VMjNI7XM",
-      "youtube_id": "K7-VMjNI7XM",
-      "youtube": "https://www.youtube.com/watch?v=K7-VMjNI7XM",
+      "id": "nGxQxTkcYHI",
+      "youtube_id": "nGxQxTkcYHI",
+      "youtube": "https://www.youtube.com/watch?v=nGxQxTkcYHI",
       "rumble": null,
       "x_video_url": null,
-      "x_video_poster": "https://i4.ytimg.com/vi/K7-VMjNI7XM/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=K7-VMjNI7XM",
-      "image": "https://i4.ytimg.com/vi/K7-VMjNI7XM/hqdefault.jpg",
+      "x_video_poster": "https://i3.ytimg.com/vi/nGxQxTkcYHI/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=nGxQxTkcYHI",
+      "image": "https://i3.ytimg.com/vi/nGxQxTkcYHI/hqdefault.jpg",
       "source": "YouTube \u00b7 Glenn Beck"
     },
     {
-      "title": "The Biggest AI Companies Just Issued A Cryptic Warning You Have To Hear",
+      "title": "The Biggest Moment Of Jensen Huang\u2019s BRUTAL Congressional Hearing",
       "host": "Glenn Beck",
       "kind": "video",
-      "id": "KQpYinjlhOc",
-      "youtube_id": "KQpYinjlhOc",
-      "youtube": "https://www.youtube.com/watch?v=KQpYinjlhOc",
+      "id": "c1CMr6mFYuo",
+      "youtube_id": "c1CMr6mFYuo",
+      "youtube": "https://www.youtube.com/watch?v=c1CMr6mFYuo",
       "rumble": null,
       "x_video_url": null,
-      "x_video_poster": "https://i4.ytimg.com/vi/KQpYinjlhOc/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=KQpYinjlhOc",
-      "image": "https://i4.ytimg.com/vi/KQpYinjlhOc/hqdefault.jpg",
+      "x_video_poster": "https://i4.ytimg.com/vi/c1CMr6mFYuo/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=c1CMr6mFYuo",
+      "image": "https://i4.ytimg.com/vi/c1CMr6mFYuo/hqdefault.jpg",
       "source": "YouTube \u00b7 Glenn Beck"
     },
     {
-      "title": "The REAL Reason California Democrats Just Erased John Wayne",
+      "title": "The Surprising Real History Of The Crusades And Dracula",
       "host": "Glenn Beck",
       "kind": "video",
-      "id": "uk8iIPKOi_g",
-      "youtube_id": "uk8iIPKOi_g",
-      "youtube": "https://www.youtube.com/watch?v=uk8iIPKOi_g",
+      "id": "oeFPTOQni7A",
+      "youtube_id": "oeFPTOQni7A",
+      "youtube": "https://www.youtube.com/watch?v=oeFPTOQni7A",
       "rumble": null,
       "x_video_url": null,
-      "x_video_poster": "https://i2.ytimg.com/vi/uk8iIPKOi_g/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=uk8iIPKOi_g",
-      "image": "https://i2.ytimg.com/vi/uk8iIPKOi_g/hqdefault.jpg",
+      "x_video_poster": "https://i4.ytimg.com/vi/oeFPTOQni7A/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=oeFPTOQni7A",
+      "image": "https://i4.ytimg.com/vi/oeFPTOQni7A/hqdefault.jpg",
       "source": "YouTube \u00b7 Glenn Beck"
     },
     {
@@ -395,6 +395,20 @@
       "source": "YouTube \u00b7 Joe Rogan Experience"
     },
     {
+      "title": "Protesters LOSE battle to the Police \ud83c\uddeb\ud83c\uddf7",
+      "host": "Nick Shirley",
+      "kind": "video",
+      "id": "jiDIeczMIaE",
+      "youtube_id": "jiDIeczMIaE",
+      "youtube": "https://www.youtube.com/watch?v=jiDIeczMIaE",
+      "rumble": null,
+      "x_video_url": null,
+      "x_video_poster": "https://i.ytimg.com/vi/jiDIeczMIaE/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/jiDIeczMIaE",
+      "image": "https://i.ytimg.com/vi/jiDIeczMIaE/hqdefault.jpg",
+      "source": "YouTube Shorts \u00b7 Nick Shirley"
+    },
+    {
       "title": "Paris Police BOMB Protesters",
       "host": "Nick Shirley",
       "kind": "video",
@@ -420,20 +434,6 @@
       "x_video_poster": "https://i.ytimg.com/vi/06eR1U0Ahao/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/06eR1U0Ahao",
       "image": "https://i.ytimg.com/vi/06eR1U0Ahao/hqdefault.jpg",
-      "source": "YouTube Shorts \u00b7 Nick Shirley"
-    },
-    {
-      "title": "Exposing How Muslim Fraudsters only pay in Cash",
-      "host": "Nick Shirley",
-      "kind": "video",
-      "id": "ptdU4EUuPaE",
-      "youtube_id": "ptdU4EUuPaE",
-      "youtube": "https://www.youtube.com/watch?v=ptdU4EUuPaE",
-      "rumble": null,
-      "x_video_url": null,
-      "x_video_poster": "https://i.ytimg.com/vi/ptdU4EUuPaE/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/ptdU4EUuPaE",
-      "image": "https://i.ytimg.com/vi/ptdU4EUuPaE/hqdefault.jpg",
       "source": "YouTube Shorts \u00b7 Nick Shirley"
     },
     {
@@ -479,6 +479,20 @@
       "source": "YouTube \u00b7 Nick Shirley"
     },
     {
+      "title": "Absolutely no one was safe from getting roasted. \ud83d\ude06",
+      "host": "James O'Keefe",
+      "kind": "video",
+      "id": "CI6v_9wolhM",
+      "youtube_id": "CI6v_9wolhM",
+      "youtube": "https://www.youtube.com/watch?v=CI6v_9wolhM",
+      "rumble": null,
+      "x_video_url": null,
+      "x_video_poster": "https://i4.ytimg.com/vi/CI6v_9wolhM/hqdefault.jpg",
+      "url": "https://okeefemediagroup.com/",
+      "image": "https://i4.ytimg.com/vi/CI6v_9wolhM/hqdefault.jpg",
+      "source": "YouTube \u00b7 O'Keefe Media Group"
+    },
+    {
       "title": "There\u2019s more to Laura Loomer's Twitter ban story.",
       "host": "James O'Keefe",
       "kind": "video",
@@ -504,20 +518,6 @@
       "x_video_poster": "https://i4.ytimg.com/vi/ClKZPeH9Cv8/hqdefault.jpg",
       "url": "https://okeefemediagroup.com/",
       "image": "https://i4.ytimg.com/vi/ClKZPeH9Cv8/hqdefault.jpg",
-      "source": "YouTube \u00b7 O'Keefe Media Group"
-    },
-    {
-      "title": "Laura Loomer warned James O'Keefe about certain people at Project Veritas.",
-      "host": "James O'Keefe",
-      "kind": "video",
-      "id": "tgczYmYJNwA",
-      "youtube_id": "tgczYmYJNwA",
-      "youtube": "https://www.youtube.com/watch?v=tgczYmYJNwA",
-      "rumble": null,
-      "x_video_url": null,
-      "x_video_poster": "https://i1.ytimg.com/vi/tgczYmYJNwA/hqdefault.jpg",
-      "url": "https://okeefemediagroup.com/",
-      "image": "https://i1.ytimg.com/vi/tgczYmYJNwA/hqdefault.jpg",
       "source": "YouTube \u00b7 O'Keefe Media Group"
     },
     {
