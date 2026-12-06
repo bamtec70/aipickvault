@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-05T23:18:33.992107+00:00",
+  "updated": "2026-12-06T03:15:40.153560+00:00",
   "items": [
+    {
+      "title": "Alex Jones 2026-Dec-05 Saturday",
+      "host": "Alex Jones",
+      "kind": "audio",
+      "id": null,
+      "youtube_id": null,
+      "youtube": null,
+      "rumble": null,
+      "url": "https://www.spreaker.com/episode/alex-jones-2026-dec-05-saturday--76878905",
+      "image": null,
+      "source": "Alex Jones Show (Spreaker)"
+    },
     {
       "title": "Alex Jones 2026-Dec-04 Friday",
       "host": "Alex Jones",
@@ -22,18 +34,6 @@
       "youtube": null,
       "rumble": "https://rumble.com/v7jcqeg-the-alex-jones-show-120326-full-show-tech-leaders-warn-ai-crisis-nsa-eu-con.html",
       "url": "https://www.spreaker.com/episode/alex-jones-2026-dec-03-thursday--76831379",
-      "image": null,
-      "source": "Alex Jones Show (Spreaker)"
-    },
-    {
-      "title": "Alex Jones 2026-Dec-02 Wednesday",
-      "host": "Alex Jones",
-      "kind": "audio",
-      "id": null,
-      "youtube_id": null,
-      "youtube": null,
-      "rumble": "https://rumble.com/v7jakze-full-alex-jones-show-12226.html",
-      "url": "https://www.spreaker.com/episode/alex-jones-2026-dec-02-wednesday--76785824",
       "image": null,
       "source": "Alex Jones Show (Spreaker)"
     },
