@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T03:15:40.153560+00:00",
+  "updated": "2026-12-06T16:35:35.317333+00:00",
   "items": [
     {
       "title": "Alex Jones 2026-Dec-05 Saturday",
@@ -8,7 +8,7 @@
       "id": null,
       "youtube_id": null,
       "youtube": null,
-      "rumble": null,
+      "rumble": "https://rumble.com/v7jgbz0-the-alex-jones-show-120526-full-show-anthropic-openai-claim-encryption-brok.html",
       "url": "https://www.spreaker.com/episode/alex-jones-2026-dec-05-saturday--76878905",
       "image": null,
       "source": "Alex Jones Show (Spreaker)"
@@ -38,6 +38,20 @@
       "source": "Alex Jones Show (Spreaker)"
     },
     {
+      "title": "Anthropic OpenAI Claim Encryption Broken + 2027 Crash",
+      "host": "Alex Jones",
+      "kind": "video",
+      "id": "v7jgbz0",
+      "youtube_id": null,
+      "youtube": null,
+      "rumble": "https://rumble.com/v7jgbz0-the-alex-jones-show-120526-full-show-anthropic-openai-claim-encryption-brok.html",
+      "x_video_url": null,
+      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fww1/e5/s8/1/c/l/r/l/clrlB.OvCc-small-The-Leo-Zagami-Show-120526-..jpg",
+      "url": "https://rumble.com/v7jgbz0-the-alex-jones-show-120526-full-show-anthropic-openai-claim-encryption-brok.html",
+      "image": "https://hugh.cdn.rumble.cloud/video/fww1/e5/s8/1/c/l/r/l/clrlB.OvCc-small-The-Leo-Zagami-Show-120526-..jpg",
+      "source": "Rumble \u00b7 Alex Jones Show"
+    },
+    {
       "title": "Cyber Panic Triggers Bitcoin Plunge + Putin Nuclear Blast",
       "host": "Alex Jones",
       "kind": "video",
@@ -60,23 +74,9 @@
       "youtube": null,
       "rumble": "https://rumble.com/v7jcqeg-the-alex-jones-show-120326-full-show-tech-leaders-warn-ai-crisis-nsa-eu-con.html",
       "x_video_url": null,
-      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fwe2/64/s8/1/-/E/2/k/-E2kB.OvCc-small-The-Alex-Jones-Show-120426-..jpg",
+      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fwe2/4a/s8/1/2/X/2/k/2X2kB.OvCc-small-The-Alex-Jones-Show-120426-..jpg",
       "url": "https://rumble.com/v7jcqeg-the-alex-jones-show-120326-full-show-tech-leaders-warn-ai-crisis-nsa-eu-con.html",
-      "image": "https://hugh.cdn.rumble.cloud/video/fwe2/64/s8/1/-/E/2/k/-E2kB.OvCc-small-The-Alex-Jones-Show-120426-..jpg",
-      "source": "Rumble \u00b7 Alex Jones Show"
-    },
-    {
-      "title": "Alex Jones 2026-Dec-02 Wednesday",
-      "host": "Alex Jones",
-      "kind": "video",
-      "id": "v7jakze",
-      "youtube_id": null,
-      "youtube": null,
-      "rumble": "https://rumble.com/v7jakze-full-alex-jones-show-12226.html",
-      "x_video_url": null,
-      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fww1/71/s8/1/y/Y/q/k/yYqkB.OvCc-small-WEDNESDAY-NIGHT-LIVE-Invest..jpg",
-      "url": "https://rumble.com/v7jakze-full-alex-jones-show-12226.html",
-      "image": "https://hugh.cdn.rumble.cloud/video/fww1/71/s8/1/y/Y/q/k/yYqkB.OvCc-small-WEDNESDAY-NIGHT-LIVE-Invest..jpg",
+      "image": "https://hugh.cdn.rumble.cloud/video/fwe2/4a/s8/1/2/X/2/k/2X2kB.OvCc-small-The-Alex-Jones-Show-120426-..jpg",
       "source": "Rumble \u00b7 Alex Jones Show"
     },
     {
@@ -200,6 +200,20 @@
       "source": "The Blaze \u00b7 Glenn Beck Program"
     },
     {
+      "title": "Hilary Clinton (Who Is Still Alive) Hates Space Data Centers For A Very Stupid Reason",
+      "host": "Glenn Beck",
+      "kind": "video",
+      "id": "nT8bJRPPU4g",
+      "youtube_id": "nT8bJRPPU4g",
+      "youtube": "https://www.youtube.com/watch?v=nT8bJRPPU4g",
+      "rumble": null,
+      "x_video_url": null,
+      "x_video_poster": "https://i3.ytimg.com/vi/nT8bJRPPU4g/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=nT8bJRPPU4g",
+      "image": "https://i3.ytimg.com/vi/nT8bJRPPU4g/hqdefault.jpg",
+      "source": "YouTube \u00b7 Glenn Beck"
+    },
+    {
       "title": "What The Crusaders Knew That Today\u2019s Men Don\u2019t",
       "host": "Glenn Beck",
       "kind": "video",
@@ -225,20 +239,6 @@
       "x_video_poster": "https://i3.ytimg.com/vi/nGxQxTkcYHI/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=nGxQxTkcYHI",
       "image": "https://i3.ytimg.com/vi/nGxQxTkcYHI/hqdefault.jpg",
-      "source": "YouTube \u00b7 Glenn Beck"
-    },
-    {
-      "title": "The Biggest Moment Of Jensen Huang\u2019s BRUTAL Congressional Hearing",
-      "host": "Glenn Beck",
-      "kind": "video",
-      "id": "c1CMr6mFYuo",
-      "youtube_id": "c1CMr6mFYuo",
-      "youtube": "https://www.youtube.com/watch?v=c1CMr6mFYuo",
-      "rumble": null,
-      "x_video_url": null,
-      "x_video_poster": "https://i4.ytimg.com/vi/c1CMr6mFYuo/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=c1CMr6mFYuo",
-      "image": "https://i4.ytimg.com/vi/c1CMr6mFYuo/hqdefault.jpg",
       "source": "YouTube \u00b7 Glenn Beck"
     },
     {
