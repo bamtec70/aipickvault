@@ -154,5 +154,8 @@ a.btn.kofi:hover{background:#7dd3fc;box-shadow:0 10px 24px rgba(56,189,248,.38)}
 footer .kofi-wrap{margin:16px auto 8px;max-width:640px}
 footer .kofi-goal{color:var(--txt);font-size:.95rem}
 .sticky a.btn.kofi{flex:0 0 auto}
+.kofi-official{display:inline-block;margin:4px 0}
+.kofi-official .btn-container{margin:0 auto}
+
 @media(max-width:640px){.sticky{flex-wrap:wrap;gap:8px}.sticky a.btn{flex:1 1 auto;min-width:0}}
 @media(max-width:400px){.kofi-nav{padding:5px 8px!important;font-size:.74rem!important}.nav .wrap{height:auto;min-height:62px;flex-wrap:wrap;padding:6px 0}.nav nav{flex-wrap:wrap;justify-content:flex-end}}

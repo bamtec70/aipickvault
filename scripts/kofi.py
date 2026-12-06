@@ -21,6 +21,11 @@ KOFI_FOOTER_TEXT = (
 KOFI_BTN_LABEL = "Support this site on Ko-fi"
 KOFI_NAV_LABEL = "Support"
 KOFI_STICKY_LABEL = "Support on Ko-fi"
+# Official Ko-fi widget (Widget_2). Text is forced white, so use a darker
+# sky than the site's #38bdf8 pills, which are designed for dark text.
+KOFI_WIDGET_ID = "P0L029YTRL"
+KOFI_WIDGET_COLOR = "#0369a1"
+KOFI_WIDGET_LABEL = "Support Kellie on Ko-fi"
 
 KOFI_NAV = (
     f'<a class="kofi-nav" href="{KOFI_URL}" target="_blank" rel="noopener">'
@@ -49,11 +54,25 @@ KOFI_BTN_TW = (
     f"{KOFI_BTN_LABEL}</a>"
 )
 
+# Inline during HTML parse. Widget_2 uses document.writeln(), so this must
+# stay in the body markup, not in a deferred script.
+KOFI_WIDGET = (
+    '<div class="kofi-official">'
+    '<script type="text/javascript" src="https://storage.ko-fi.com/cdn/widget/Widget_2.js"></script>'
+    "<script type='text/javascript'>"
+    f"kofiwidget2.init({KOFI_WIDGET_LABEL!r}, '{KOFI_WIDGET_COLOR}', '{KOFI_WIDGET_ID}');"
+    "kofiwidget2.draw();"
+    "</script>"
+    f'<noscript><a class="btn kofi" href="{KOFI_URL}" target="_blank" rel="noopener">'
+    f"{KOFI_WIDGET_LABEL}</a></noscript>"
+    "</div>"
+)
+
 KOFI_BLOCK = f"""<aside class="kofi-block" aria-label="Support this site">
 <p class="kicker">Support the work</p>
 <h2>{KOFI_GOAL_TITLE}</h2>
 <p>{KOFI_GOAL_TEXT}</p>
-<p>{KOFI_BTN}</p>
+<p>{KOFI_WIDGET}</p>
 </aside>
 """
 
@@ -62,7 +81,7 @@ KOFI_BLOCK_TW = f"""
       <p class="uppercase tracking-[0.14em] text-xs font-semibold text-sky-400 mb-2">Support the work</p>
       <h2 class="text-xl font-bold text-white mb-2">{KOFI_GOAL_TITLE}</h2>
       <p class="text-slate-300 mb-4 leading-relaxed">{KOFI_GOAL_TEXT}</p>
-      <p>{KOFI_BTN_TW}</p>
+      <p>{KOFI_WIDGET}</p>
     </aside>
 """
 
