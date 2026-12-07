@@ -264,13 +264,13 @@ GUIDES = {
   top_cta=("Budget AMD pick: the Radeon RX 9060 XT 16GB, the AMD rival to the RTX 5060 Ti 16GB.","dp:B0F9LN5VZ6"),
   picks=[("Budget AMD","AMD Radeon RX 9060 XT 16GB","16GB, the same memory as the RTX 5060 Ti 16GB. Fits 14B and 20B models.","dp:B0F9LN5VZ6"),
          ("Faster 16GB","AMD Radeon RX 9070 XT 16GB","16GB on a wider 256-bit bus. AMD's rival to the RTX 5070 Ti.","dp:B0DW4FRCQR"),
-         ("Most memory","AMD Radeon RX 7900 XTX 24GB","24GB for 30B to 32B models. More memory than the 16GB RTX 5080.","dp:B0BMWSRM7W")],
+         ("Most memory","AMD Radeon RX 7900 XTX 24GB","24GB for 30B to 32B models. More memory than the 16GB RTX 5080.","dp:B0BNLSW23M")],
   cols=["AMD card","VRAM","Compares to","Runs well"],
   rows=[("Radeon RX 9060 XT 16GB","16GB","RTX 5060 Ti 16GB","14B to 20B","dp:B0F9LN5VZ6"),
         ("Radeon RX 9070 16GB","16GB","RTX 5070 (12GB)","14B to 20B","dp:B0DTHN37BP"),
         ("Radeon RX 9070 XT 16GB","16GB","RTX 5070 Ti (16GB)","14B to 20B","dp:B0DW4FRCQR"),
-        ("Radeon RX 7900 XT 20GB","20GB","RTX 5070 Ti or 5080 (16GB)","20B, some 30B","dp:B0BMNGT8XM"),
-        ("Radeon RX 7900 XTX 24GB","24GB","RTX 5080 (16GB)","30B to 32B","dp:B0BMWSRM7W")]),
+        ("Radeon RX 7900 XT 20GB","20GB","RTX 5070 Ti or 5080 (16GB)","20B, some 30B","dp:B0BNLSDRKB"),
+        ("Radeon RX 7900 XTX 24GB","24GB","RTX 5080 (16GB)","30B to 32B","dp:B0BNLSW23M")]),
 
 }
 ORDER = ["local-ai-vs-cloud-ai-cost.html","which-ram-gpu-upgrade-fits.html","how-much-ram-vram-for-ollama.html","how-much-vram-for-llama-3-70b.html","best-budget-gpu-for-ollama.html","rtx-5060-ti-16gb-vs-rtx-3060-12gb-for-ai.html","6gb-gpu-ai-video-real-logs.html","best-mini-pc-for-local-ai.html","best-laptop-for-local-ai.html","best-cpu-for-local-ai.html","gmktec-evo-x2-local-llm.html","mac-mini-m6-ollama-which-config.html",
