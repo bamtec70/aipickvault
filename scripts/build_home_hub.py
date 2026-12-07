@@ -4,7 +4,7 @@ import json, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from yt_video import yt_embed, video_ld
-from build_local_ai import CHECK_CTA, head, foot, btn, TRUST, DISC, GUIDES, ORDER, ROOT, svg, ICON
+from build_local_ai import CHECK_CTA, head, foot, btn, TRUST, DISC, GUIDES, ORDER, ROOT, svg, ICON, new_pages_cards
 
 def SEC(k,t,sub=""): return f'<div class="sec-h"><p class="kicker">{k}</p><h2>{t}</h2>' + (f'<p>{sub}</p>' if sub else '') + '</div>'
 TOP = [("Best value GPU","NVIDIA RTX 3060 12GB","Cheapest way to run 8B to 14B models fast on a Windows PC.","RTX 3060 12GB graphics card","/local-ai/best-budget-gpu-for-ollama.html"),
@@ -119,6 +119,8 @@ def hub():
 {topbox()}
 {START}
 {compare()}
+{SEC("New guides","Recently added local AI guides")}
+{new_pages_cards()}
 <div id="guides"></div>{SEC("Guides","The guides")}
 {cards()}
 {TRUST}

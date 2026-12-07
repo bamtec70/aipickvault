@@ -403,6 +403,61 @@ CHECK_CTA = ('<a class="card feature" href="/check-my-pc/"><div class="ico">' + 
              '<span class="go">Check my PC &rarr;</span></div></a>')
 CHECK_ON = tuple(ORDER)
 
+
+# Direct answers for the two pages that now rank #4, plus shared related-guide lists.
+ANSWER = {
+ "best-budget-gpu-for-ollama.html": (
+  "The best budget GPU for Ollama on a Windows PC is the RTX 3060 12GB. It is the cheapest card that runs 8B to 14B models fully on the card. If you want 14B to 20B models, step up to a 16GB card such as the RTX 5060 Ti 16GB.",
+  "Last tested Dec 7 2026. These picks follow the VRAM and model-size notes on this page, not new lab benchmarks."),
+ "best-ollama-models-16gb-ram.html": (
+  "On a 16GB Windows PC, start with a 7B or 8B Q4 model such as Qwen2.5 or Qwen3 7B to 8B, or Llama 3.1 or 3.2 8B. That size class is the daily driver on this page for chat, rewrites, and light coding. Stretch to a 14B Q4 model only if you have headroom and close extra apps; skip 70B on 16GB of RAM.",
+  "Last tested Dec 7 2026. The size classes and 16GB RAM notes on this page still apply."),
+}
+NEW_PAGES = [
+ ("ollama-windows-requirements.html", "Ollama Windows requirements"),
+ ("best-laptop-for-local-ai.html", "Best laptop for local AI"),
+ ("best-cpu-for-local-ai.html", "Best CPU for local AI"),
+ ("which-ram-gpu-upgrade-fits.html", "Which RAM or GPU upgrade fits"),
+ ("6gb-gpu-ai-video-real-logs.html", "6GB GPU for AI pictures and video"),
+ ("old-pc-8gb-ram-lfm3-ollama.html", "Old 8GB PC: LFM3 in Ollama"),
+]
+MEMORY_PAGES = [
+ ("best-budget-gpu-for-ollama.html", "Best budget GPU for Ollama"),
+ ("how-much-ram-vram-for-ollama.html", "How much RAM and VRAM for Ollama"),
+ ("how-much-vram-for-llama-3-70b.html", "How much VRAM for Llama 3.3 70B"),
+]
+MEMORY_ON = {fn for fn, _ in MEMORY_PAGES} | {"best-ollama-models-16gb-ram.html"}
+
+def _aside(kicker, items, skip=None):
+    lis = "".join(f'<li><a href="/local-ai/{fn}">{html.escape(title)}</a></li>' for fn, title in items if fn != skip)
+    return f'<aside class="more"><p class="kicker">{kicker}</p><ul>{lis}</ul></aside>' if lis else ""
+
+def answer_html(fn):
+    a = ANSWER.get(fn)
+    if not a:
+        return ""
+    para, note = a
+    return f'<p>{html.escape(para)}</p>\n<p class="meta">{html.escape(note)}</p>\n'
+
+def memory_links(fn):
+    return _aside("GPU, VRAM and RAM guides", MEMORY_PAGES, skip=fn) if fn in MEMORY_ON else ""
+
+def new_pages_aside(skip=None):
+    return _aside("New guides", NEW_PAGES, skip=skip)
+
+def new_pages_cards():
+    """Compact card row of the six newer guides, for the Local AI hub."""
+    cards = []
+    for fn, title in NEW_PAGES:
+        g = GUIDES[fn]
+        desc = g["desc"][:115].rsplit(" ", 1)[0] + "..."
+        cards.append(
+            f'<a class="card" href="/local-ai/{fn}"><div class="ico">{svg(ICON[fn])}</div>'
+            f'<p class="kicker" style="margin-top:8px">{g["cat"]}</p><h3>{html.escape(title)}</h3>'
+            f'<p>{html.escape(desc)}</p><span class="go">Read guide &rarr;</span></a>'
+        )
+    return '<div class="grid">' + "".join(cards) + "</div>"
+
 def top_cta(g):
     """First-screen 'See the price on Amazon' button (Nov 9 scorecard CTA)."""
     t = g.get("top_cta")
@@ -434,15 +489,18 @@ def build_guide(fn, g):
     v = g.get("video")
     out = head(g.get("seo", g["title"])+" | AI Pick Vault", g["desc"], canon, ld, f"https://aipickvault.com/videos/{v}.jpg" if v else None, keep_suffix=g.get("keep_suffix", False))
     others = "".join(f'<li><a href="/local-ai/{o}">{html.escape(GUIDES[o]["short"])}</a></li>' for o in ORDER if o != fn)
+    upd_date = "Dec 7, 2026" if fn in ANSWER else (upd.group(1) if upd else "Oct 23, 2026")
+    extras = [x for x in (memory_links(fn), new_pages_aside(skip=fn) if fn in ANSWER else "") if x]
+    mid = "".join(x + "\n" for x in extras)
     out += f"""<section class="hero sm"><div class="wrap narrow">
 <p class="kicker"><a href="/local-ai/">Local AI</a> &middot; {g['cat']}</p>
 <h1>{html.escape(h1)}</h1>
-<p class="meta">Updated {upd.group(1) if upd else 'Oct 23, 2026'} &middot; By Blake, AI Pick Vault &middot; <a href="#compare">Jump to comparison</a></p>
+{answer_html(fn)}<p class="meta">Updated {upd_date} &middot; By Blake, AI Pick Vault &middot; <a href="#compare">Jump to comparison</a></p>
 {top_cta(g)}</div></section>
 <main class="wrap narrow">
 {DISC}
 {CHECK_CTA if fn in CHECK_ON else ''}
-{quick(g)}
+{mid}{quick(g)}
 {table(g)}
 {ramfit(fn)}
 {video(g)}

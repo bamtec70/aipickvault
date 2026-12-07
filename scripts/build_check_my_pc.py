@@ -5,7 +5,7 @@ The read-only PowerShell command is in scripts/check_my_pc_cmd.ps1."""
 import json, html, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from build_local_ai import head, foot, btn, DISC, ROOT, REL, amz
+from build_local_ai import head, foot, btn, DISC, ROOT, REL, amz, new_pages_aside
 
 URL = "https://aipickvault.com/check-my-pc/"
 CMD = (ROOT / "scripts" / "check_my_pc_cmd.ps1").read_text(encoding="utf-8").strip()
@@ -245,6 +245,7 @@ def build():
 <p><a class="btn" href="/local-ai/which-ram-gpu-upgrade-fits.html">Check which RAM or GPU will fit</a></p>
 </section>
 <h2>Common questions</h2><div class="faq">{"".join(f"<details class=\"{ {'win':'only-win','mac':'only-mac','all':''}[FAQ_OS.get(q,'all')] }\"><summary>{html.escape(q)}</summary><p>{html.escape(a)}</p></details>" for q, a in FAQ)}{"".join(f"<details class=\"only-mac\"><summary>{html.escape(q)}</summary><p>{html.escape(a)}</p></details>" for q, a in FAQ_MAC)}</div>
+{new_pages_aside()}
 <aside class="more only-mac"><p class="kicker">Keep reading</p><ul><li><a href="/local-ai/which-ram-gpu-upgrade-fits.html">Which RAM or GPU upgrade fits (Mac note included)</a></li><li><a href="/ai-for-beginners/ai-on-your-phone/">AI on your phone: private and offline</a></li><li><a href="/ai-for-beginners/what-is-ollama.html">What is Ollama? Models in plain words</a></li><li><a href="/local-ai/">Local AI hub: private AI at home</a></li></ul></aside>
 <aside class="more only-win"><p class="kicker">Keep reading</p><ul><li><a href="/local-ai/which-ram-gpu-upgrade-fits.html">Which RAM or GPU upgrade fits my motherboard</a></li><li><a href="/local-ai/ollama-windows-requirements.html">Ollama Windows requirements</a></li><li><a href="/ai-for-beginners/ai-on-your-phone/">AI on your phone: private and offline</a></li><li><a href="/local-ai/how-much-ram-vram-for-ollama.html">How much RAM and VRAM do you need for Ollama?</a></li><li><a href="/local-ai/best-budget-gpu-for-ollama.html">Best budget GPU for Ollama</a></li><li><a href="/local-ai/install-ollama-open-webui-windows.html">Install Ollama on Windows, step by step</a></li><li><a href="/ai-for-beginners/what-is-ollama.html">What is Ollama? Models in plain words</a></li></ul></aside>
 </main>
