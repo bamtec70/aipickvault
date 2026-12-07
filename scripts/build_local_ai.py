@@ -9,7 +9,10 @@ from kofi import KOFI_NAV, KOFI_BLOCK, KOFI_FOOTER_INNER, KOFI_BTN_SM
 ROOT = Path(__file__).resolve().parent.parent
 TAG = "wethepeopl0b9-20"
 REL = 'target="_blank" rel="nofollow sponsored noopener"'
-def amz(q): return f"https://www.amazon.com/s?k={q.replace(' ','+')}&amp;tag={TAG}"
+def amz(q):
+    # "dp:ASIN" links straight to one confirmed Amazon listing; anything else is a search.
+    if q.startswith("dp:"): return f"https://www.amazon.com/dp/{q[3:]}?tag={TAG}"
+    return f"https://www.amazon.com/s?k={q.replace(' ','+')}&amp;tag={TAG}"
 def btn(q, label="Check price on Amazon", cls="btn"): return f'<a class="{cls}" href="{amz(q)}" {REL}>{label}</a>'
 
 GUIDES = {
@@ -253,10 +256,25 @@ GUIDES = {
   rows=[("RAM kit","DDR4 or DDR5, and DIMM vs SO-DIMM size","Memory is soldered or LPDDR","32GB RAM kit"),
         ("Graphics card","Desktop PCIe slot, case space, enough PSU watts","Laptop, most mini PCs, or any Mac","RTX 3060 12GB graphics card"),
         ("Power supply first","650W or 750W with a PCIe cable","The current unit is already strong enough","650W 80 Plus Gold ATX power supply")]),
+ "amd-gpu-for-local-ai.html": dict(
+  title="Can You Run Local AI on an AMD GPU? Radeon RX 7000 and 9000 Guide (2026)",
+  seo="Can You Run Local AI on an AMD GPU? (2026)",
+  desc="Can you run local AI on an AMD GPU? Yes for chat in Ollama and LM Studio. What Ollama lists for Radeon RX 7000 and 9000 cards on Windows, VRAM by model size, and five AMD picks vs Nvidia.",
+  short="Can you run local AI on an AMD GPU?", crumb="AMD GPU for local AI", cat="Hardware",
+  top_cta=("Budget AMD pick: the Radeon RX 9060 XT 16GB, the AMD rival to the RTX 5060 Ti 16GB.","dp:B0F9LN5VZ6"),
+  picks=[("Budget AMD","AMD Radeon RX 9060 XT 16GB","16GB, the same memory as the RTX 5060 Ti 16GB. Fits 14B and 20B models.","dp:B0F9LN5VZ6"),
+         ("Faster 16GB","AMD Radeon RX 9070 XT 16GB","16GB on a wider 256-bit bus. AMD's rival to the RTX 5070 Ti.","dp:B0DW4FRCQR"),
+         ("Most memory","AMD Radeon RX 7900 XTX 24GB","24GB for 30B to 32B models. More memory than the 16GB RTX 5080.","dp:B0BMWSRM7W")],
+  cols=["AMD card","VRAM","Compares to","Runs well"],
+  rows=[("Radeon RX 9060 XT 16GB","16GB","RTX 5060 Ti 16GB","14B to 20B","dp:B0F9LN5VZ6"),
+        ("Radeon RX 9070 16GB","16GB","RTX 5070 (12GB)","14B to 20B","dp:B0DTHN37BP"),
+        ("Radeon RX 9070 XT 16GB","16GB","RTX 5070 Ti (16GB)","14B to 20B","dp:B0DW4FRCQR"),
+        ("Radeon RX 7900 XT 20GB","20GB","RTX 5070 Ti or 5080 (16GB)","20B, some 30B","dp:B0BMNGT8XM"),
+        ("Radeon RX 7900 XTX 24GB","24GB","RTX 5080 (16GB)","30B to 32B","dp:B0BMWSRM7W")]),
 
 }
 ORDER = ["local-ai-vs-cloud-ai-cost.html","which-ram-gpu-upgrade-fits.html","how-much-ram-vram-for-ollama.html","how-much-vram-for-llama-3-70b.html","best-budget-gpu-for-ollama.html","rtx-5060-ti-16gb-vs-rtx-3060-12gb-for-ai.html","6gb-gpu-ai-video-real-logs.html","best-mini-pc-for-local-ai.html","best-laptop-for-local-ai.html","best-cpu-for-local-ai.html","gmktec-evo-x2-local-llm.html","mac-mini-m6-ollama-which-config.html",
-         "budget-ai-pc-under-1000.html","old-pc-8gb-ram-lfm3-ollama.html","best-ollama-models-16gb-ram.html","ollama-windows-requirements.html","install-ollama-open-webui-windows.html","small-business-ai-server.html"]
+         "budget-ai-pc-under-1000.html","old-pc-8gb-ram-lfm3-ollama.html","best-ollama-models-16gb-ram.html","ollama-windows-requirements.html","install-ollama-open-webui-windows.html","small-business-ai-server.html","amd-gpu-for-local-ai.html"]
 
 def svg(name):
     d = {"wrench":'<path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/>',
@@ -271,7 +289,7 @@ def svg(name):
          "money":'<rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="3"/>'}[name]
     return f'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{d}</svg>'
 ICON = {"rtx-5060-ti-16gb-vs-rtx-3060-12gb-for-ai.html":"gpu","local-ai-vs-cloud-ai-cost.html":"cloud","how-much-ram-vram-for-ollama.html":"ram","best-budget-gpu-for-ollama.html":"gpu","6gb-gpu-ai-video-real-logs.html":"gpu","best-mini-pc-for-local-ai.html":"box",
-        "budget-ai-pc-under-1000.html":"money","best-ollama-models-16gb-ram.html":"spark","install-ollama-open-webui-windows.html":"down","small-business-ai-server.html":"chip","mac-mini-m6-ollama-which-config.html":"box","how-much-vram-for-llama-3-70b.html":"gpu","gmktec-evo-x2-local-llm.html":"box","old-pc-8gb-ram-lfm3-ollama.html":"spark","ollama-windows-requirements.html":"down","best-laptop-for-local-ai.html":"box","best-cpu-for-local-ai.html":"chip","which-ram-gpu-upgrade-fits.html":"tool"}
+        "budget-ai-pc-under-1000.html":"money","best-ollama-models-16gb-ram.html":"spark","install-ollama-open-webui-windows.html":"down","small-business-ai-server.html":"chip","mac-mini-m6-ollama-which-config.html":"box","how-much-vram-for-llama-3-70b.html":"gpu","gmktec-evo-x2-local-llm.html":"box","old-pc-8gb-ram-lfm3-ollama.html":"spark","ollama-windows-requirements.html":"down","best-laptop-for-local-ai.html":"box","best-cpu-for-local-ai.html":"chip","which-ram-gpu-upgrade-fits.html":"tool","amd-gpu-for-local-ai.html":"gpu"}
 
 TRUST = """<div class="trust"><div class="ic">""" + svg("wrench") + """</div><div><p><strong>Who picks these:</strong> Blake, the guy behind AI Pick Vault. 47 years of hands-on fixing things and troubleshooting PCs. These picks come from what actually fits in memory and what is least likely to cause headaches on a normal Windows PC, not from lab benchmarks.</p><p class="meta">No brand pays for placement. Amazon links are affiliate links.</p></div></div>"""
 DISC = '<p class="disc">Affiliate note: as an Amazon Associate I earn from qualifying purchases, at no extra cost to you. Prices change constantly, so we do not list them. Click through for the current price.</p>'
@@ -412,6 +430,9 @@ ANSWER = {
  "best-ollama-models-16gb-ram.html": (
   "On a 16GB Windows PC, start with a 7B or 8B Q4 model such as Qwen2.5 or Qwen3 7B to 8B, or Llama 3.1 or 3.2 8B. That size class is the daily driver on this page for chat, rewrites, and light coding. Stretch to a 14B Q4 model only if you have headroom and close extra apps; skip 70B on 16GB of RAM.",
   "Last tested Dec 7 2026. The size classes and 16GB RAM notes on this page still apply."),
+ "amd-gpu-for-local-ai.html": (
+  "Yes. Ollama and LM Studio can run chat models on AMD Radeon RX 7000 and RX 9000 cards on Windows. Ollama's hardware page lists the RX 7900 XTX and RX 7900 XT for ROCm on Windows and says its Vulkan support adds more AMD cards. Image and video tools like ComfyUI and Stable Diffusion still run best on Nvidia.",
+  "Software support checked against the Ollama, LM Studio and ComfyUI docs on Dec 7, 2026. No benchmarks or prices are listed."),
 }
 NEW_PAGES = [
  ("ollama-windows-requirements.html", "Ollama Windows requirements"),
@@ -420,11 +441,13 @@ NEW_PAGES = [
  ("which-ram-gpu-upgrade-fits.html", "Which RAM or GPU upgrade fits"),
  ("6gb-gpu-ai-video-real-logs.html", "6GB GPU for AI pictures and video"),
  ("old-pc-8gb-ram-lfm3-ollama.html", "Old 8GB PC: LFM3 in Ollama"),
+ ("amd-gpu-for-local-ai.html", "Can you run local AI on an AMD GPU?"),
 ]
 MEMORY_PAGES = [
  ("best-budget-gpu-for-ollama.html", "Best budget GPU for Ollama"),
  ("how-much-ram-vram-for-ollama.html", "How much RAM and VRAM for Ollama"),
  ("how-much-vram-for-llama-3-70b.html", "How much VRAM for Llama 3.3 70B"),
+ ("amd-gpu-for-local-ai.html", "Can you run local AI on an AMD GPU?"),
 ]
 MEMORY_ON = {fn for fn, _ in MEMORY_PAGES} | {"best-ollama-models-16gb-ram.html"}
 

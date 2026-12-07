@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://aipickvault.com/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -77,7 +77,12 @@
   </url>
   <url>
     <loc>https://aipickvault.com/local-ai/6gb-gpu-ai-video-real-logs.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://aipickvault.com/local-ai/amd-gpu-for-local-ai.html</loc>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -97,17 +102,17 @@
   </url>
   <url>
     <loc>https://aipickvault.com/local-ai/best-cpu-for-local-ai.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://aipickvault.com/local-ai/best-laptop-for-local-ai.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://aipickvault.com/local-ai/best-mini-pc-for-local-ai.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -117,7 +122,7 @@
   </url>
   <url>
     <loc>https://aipickvault.com/local-ai/budget-ai-pc-under-1000.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/QfDnFCl35sw/maxresdefault.jpg</video:thumbnail_loc>
@@ -132,7 +137,7 @@
   </url>
   <url>
     <loc>https://aipickvault.com/local-ai/gmktec-evo-x2-local-llm.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -157,12 +162,12 @@
   </url>
   <url>
     <loc>https://aipickvault.com/local-ai/install-ollama-open-webui-windows.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://aipickvault.com/local-ai/local-ai-vs-cloud-ai-cost.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/QfDnFCl35sw/maxresdefault.jpg</video:thumbnail_loc>
@@ -177,32 +182,32 @@
   </url>
   <url>
     <loc>https://aipickvault.com/local-ai/mac-mini-m6-ollama-which-config.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://aipickvault.com/local-ai/old-pc-8gb-ram-lfm3-ollama.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://aipickvault.com/local-ai/ollama-windows-requirements.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://aipickvault.com/local-ai/rtx-5060-ti-16gb-vs-rtx-3060-12gb-for-ai.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://aipickvault.com/local-ai/small-business-ai-server.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://aipickvault.com/local-ai/which-ram-gpu-upgrade-fits.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
