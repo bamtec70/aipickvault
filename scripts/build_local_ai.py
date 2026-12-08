@@ -15,6 +15,46 @@ def amz(q):
     return f"https://www.amazon.com/s?k={q.replace(' ','+')}&amp;tag={TAG}"
 def btn(q, label="Check price on Amazon", cls="btn"): return f'<a class="{cls}" href="{amz(q)}" {REL}>{label}</a>'
 
+# ---------------------------------------------------------------------------
+# Newegg links for the 5 AMD picks. This dict is the ONE place to edit when the
+# Rakuten Affiliate approval comes through: swap each URL for its Rakuten deep
+# link and rebuild. Keys are the Amazon ASIN of the matching Amazon pick, so a
+# Newegg link is added right after every Amazon link for that card.
+# Plain canonical newegg.com product URLs, no tracking parameters.
+# ---------------------------------------------------------------------------
+NEWEGG_AMD = {
+ "B0F9LN5VZ6": "https://www.newegg.com/sapphire-tech-pulse-11350-03-20g-radeon-rx-9060-xt-16gb-graphics-card-double-fans/p/N82E16814202457",   # RX 9060 XT 16GB
+ "B0DTHN37BP": "https://www.newegg.com/asus-prime-rx9070-o16g-radeon-rx-9070-16gb-graphics-card-triple-fans/p/N82E16814126748",                # RX 9070 16GB
+ "B0DW4FRCQR": "https://www.newegg.com/xfx-swift-rx-9070xt-triple-fan-gaming-edition-radeon-rx-9070-xt-16gb-graphics-card-triple-fans/p/N82E16814150925",  # RX 9070 XT 16GB
+ "B0BNLSDRKB": "https://www.newegg.com/sapphire-tech-pulse-11323-98-90g-radeon-rx-7900-xt-20gb-graphics-card-triple-fans/p/N82E16814202482R",   # RX 7900 XT 20GB
+ "B0BNLSW23M": "https://www.newegg.com/xfx-speedster-merc310-rx-79xmercb9-radeon-rx-7900-xtx-24gb-graphics-card-triple-fans/p/N82E16814150878",  # RX 7900 XTX 24GB
+}
+NEWEGG_PAGES = ("amd-gpu-for-local-ai.html", "best-budget-gpu-for-ollama.html")
+_AMZ_A = re.compile(r'<a\b[^>]*href="https://www\.amazon\.com/dp/([A-Z0-9]{10})\?tag=[^"]*"[^>]*>.*?</a>', re.S)
+_NE_AFTER = re.compile(r'\s*(?:&middot;|&#183;)?\s*(<a\b[^>]*data-ne="1"[^>]*>.*?</a>)', re.S)
+
+def _newegg_after(m):
+    asin = m.group(1)
+    url = NEWEGG_AMD.get(asin)
+    if not url: return m.group(0)
+    a = m.group(0)
+    cls = re.search(r'class="([^"]*)"', a)
+    btn_cls = cls and "btn" in cls.group(1).split()
+    if btn_cls:
+        c = cls.group(1).replace(" ghost", "") + " ghost"
+        link = f'<a class="{c}" href="{url}" {REL} data-ne="1">Newegg</a>'
+        sep = " "
+    else:
+        link = f'<a href="{url}" {REL} data-ne="1">Newegg &rarr;</a>'
+        sep = " &middot; "
+    return a + sep + link
+
+def add_newegg(doc):
+    """Idempotent: drop previously injected Newegg links, then add one after each
+    Amazon link for an AMD pick, using the current NEWEGG_AMD URLs."""
+    doc = _NE_AFTER.sub(lambda m: "", doc)
+    return _AMZ_A.sub(_newegg_after, doc)
+
 GUIDES = {
  "best-budget-gpu-for-ollama.html": dict(
   title="Best Budget GPU for Ollama (2026): RTX 3060 12GB vs 16GB vs 3090",
@@ -537,6 +577,7 @@ def build_guide(fn, g):
 </main>
 """
     out += foot(g["picks"][0][1], g["picks"][0][3])
+    if fn in NEWEGG_PAGES: out = add_newegg(out)
     p.write_text(out, encoding="utf-8")
 
 if __name__ == "__main__":
