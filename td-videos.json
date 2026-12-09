@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-08T20:15:01.858412+00:00",
+  "updated": "2026-12-09T04:41:37.416344+00:00",
   "items": [
+    {
+      "title": "Alex Jones 2026-Dec-08 Tuesday",
+      "host": "Alex Jones",
+      "kind": "audio",
+      "id": null,
+      "youtube_id": null,
+      "youtube": null,
+      "rumble": "https://rumble.com/v7jlpvm-the-alex-jones-show-120826-full-show-ai-out-of-control-neuralese-pentagon-p.html",
+      "url": "https://www.spreaker.com/episode/alex-jones-2026-dec-08-tuesday--76932311",
+      "image": null,
+      "source": "Alex Jones Show (Spreaker)"
+    },
     {
       "title": "Alex Jones 2026-Dec-07 Monday",
       "host": "Alex Jones",
@@ -26,16 +38,18 @@
       "source": "Alex Jones Show (Spreaker)"
     },
     {
-      "title": "Alex Jones 2026-Dec-05 Saturday",
+      "title": "AI Out Of Control Neuralese + Pentagon Papers On Iran",
       "host": "Alex Jones",
-      "kind": "audio",
-      "id": null,
+      "kind": "video",
+      "id": "v7jlpvm",
       "youtube_id": null,
       "youtube": null,
-      "rumble": "https://rumble.com/v7jgbz0-the-alex-jones-show-120526-full-show-anthropic-openai-claim-encryption-brok.html",
-      "url": "https://www.spreaker.com/episode/alex-jones-2026-dec-05-saturday--76878905",
-      "image": null,
-      "source": "Alex Jones Show (Spreaker)"
+      "rumble": "https://rumble.com/v7jlpvm-the-alex-jones-show-120826-full-show-ai-out-of-control-neuralese-pentagon-p.html",
+      "x_video_url": null,
+      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fwe2/22/s8/1/m/z/q/m/mzqmB.OvCc-small-War-Room-120826-FULL-SHOW-N..jpg",
+      "url": "https://rumble.com/v7jlpvm-the-alex-jones-show-120826-full-show-ai-out-of-control-neuralese-pentagon-p.html",
+      "image": "https://hugh.cdn.rumble.cloud/video/fwe2/22/s8/1/m/z/q/m/mzqmB.OvCc-small-War-Room-120826-FULL-SHOW-N..jpg",
+      "source": "Rumble \u00b7 Alex Jones Show"
     },
     {
       "title": "America Lost If GOP Loses Midterms + Anthropic AI Push",
@@ -46,9 +60,9 @@
       "youtube": null,
       "rumble": "https://rumble.com/v7jjp5m-the-alex-jones-show-120726-full-show-america-lost-if-gop-loses-midterms-ant.html",
       "x_video_url": null,
-      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fww1/70/s8/1/E/z/5/l/Ez5lB.OvCc-small-War-Room-120726-FULL-SHOW-U..jpg",
+      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fww1/7f/s8/1/c/J/5/l/cJ5lB.OvCc-small-New-American-Journal-120726..jpg",
       "url": "https://rumble.com/v7jjp5m-the-alex-jones-show-120726-full-show-america-lost-if-gop-loses-midterms-ant.html",
-      "image": "https://hugh.cdn.rumble.cloud/video/fww1/70/s8/1/E/z/5/l/Ez5lB.OvCc-small-War-Room-120726-FULL-SHOW-U..jpg",
+      "image": "https://hugh.cdn.rumble.cloud/video/fww1/7f/s8/1/c/J/5/l/cJ5lB.OvCc-small-New-American-Journal-120726..jpg",
       "source": "Rumble \u00b7 Alex Jones Show"
     },
     {
@@ -63,20 +77,6 @@
       "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fwe2/d2/s8/1/m/H/M/l/mHMlB.OvCc-small-Sunday-Night-Live-120626-FU..jpg",
       "url": "https://rumble.com/v7ji24a-the-alex-jones-show-120626-full-show-fbi-confirms-chinese-ai-outages-trump-.html",
       "image": "https://hugh.cdn.rumble.cloud/video/fwe2/d2/s8/1/m/H/M/l/mHMlB.OvCc-small-Sunday-Night-Live-120626-FU..jpg",
-      "source": "Rumble \u00b7 Alex Jones Show"
-    },
-    {
-      "title": "Anthropic OpenAI Claim Encryption Broken + 2027 Crash",
-      "host": "Alex Jones",
-      "kind": "video",
-      "id": "v7jgbz0",
-      "youtube_id": null,
-      "youtube": null,
-      "rumble": "https://rumble.com/v7jgbz0-the-alex-jones-show-120526-full-show-anthropic-openai-claim-encryption-brok.html",
-      "x_video_url": null,
-      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fww1/e5/s8/1/c/l/r/l/clrlB.OvCc-small-The-Leo-Zagami-Show-120526-..jpg",
-      "url": "https://rumble.com/v7jgbz0-the-alex-jones-show-120526-full-show-anthropic-openai-claim-encryption-brok.html",
-      "image": "https://hugh.cdn.rumble.cloud/video/fww1/e5/s8/1/c/l/r/l/clrlB.OvCc-small-The-Leo-Zagami-Show-120526-..jpg",
       "source": "Rumble \u00b7 Alex Jones Show"
     },
     {
@@ -114,6 +114,20 @@
       "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pfx.vpixl.com/4V6da/arttrk.com/p/BLZM1/verifi.podscribe.com/rss/p/mgln.ai/e/285/pscrb.fm/rss/p/prfx.byspotify.com/e/claritaspod.com/measure/traffic.megaphone.fm/BMDC9747403877.mp3",
       "image": "https://megaphone-images.spotifycdn.com/podcasts/dab3b3ee-f0fe-11f1-8f1a-5b0041e80d4c/image/f670ced2a565adb625b7057133eaa905.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
       "source": "The Glenn Beck Program"
+    },
+    {
+      "title": "\u2018Incredibly dangerous\u2019: Glenn Beck warns Concord's bias hotline could turn neighbors into informants",
+      "host": "Glenn Beck",
+      "kind": "video",
+      "id": "7sNL3xi9eOw",
+      "youtube_id": "7sNL3xi9eOw",
+      "youtube": "https://www.youtube.com/watch?v=7sNL3xi9eOw",
+      "rumble": null,
+      "x_video_url": null,
+      "x_video_poster": "https://www.theblaze.com/media-library/image.jpg?id=68863120&width=800",
+      "url": "https://www.theblaze.com/shows/the-glenn-beck-program/incredibly-dangerous-glenn-beck-warns-concord-s-bias-hotline-could-turn-neighbors-into-informants",
+      "image": "https://www.theblaze.com/media-library/image.jpg?id=68863120&width=800",
+      "source": "The Blaze \u00b7 Glenn Beck Program"
     },
     {
       "title": "Hillary Clinton fears asteroids will hit AI data centers in space. Her theory just got a brutal reality check.",
@@ -186,21 +200,21 @@
       "source": "The Blaze \u00b7 Glenn Beck Program"
     },
     {
-      "title": "\u2018We have survived. Thank you, God\u2019: Glenn Beck on the forgotten heart of Thanksgiving",
+      "title": "Watch THIS Before You Travel To Europe This Christmas\u2026",
       "host": "Glenn Beck",
       "kind": "video",
-      "id": "PNcTegz3a_A",
-      "youtube_id": "PNcTegz3a_A",
-      "youtube": "https://www.youtube.com/watch?v=PNcTegz3a_A",
+      "id": "4Z0g-5xGI3E",
+      "youtube_id": "4Z0g-5xGI3E",
+      "youtube": "https://www.youtube.com/watch?v=4Z0g-5xGI3E",
       "rumble": null,
       "x_video_url": null,
-      "x_video_poster": "https://www.theblaze.com/media-library/image.jpg?id=68677837&width=800",
-      "url": "https://www.theblaze.com/shows/the-glenn-beck-program/we-have-survived-thank-you-god-glenn-beck-on-the-forgotten-heart-of-thanksgiving",
-      "image": "https://www.theblaze.com/media-library/image.jpg?id=68677837&width=800",
-      "source": "The Blaze \u00b7 Glenn Beck Program"
+      "x_video_poster": "https://i1.ytimg.com/vi/4Z0g-5xGI3E/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=4Z0g-5xGI3E",
+      "image": "https://i1.ytimg.com/vi/4Z0g-5xGI3E/hqdefault.jpg",
+      "source": "YouTube \u00b7 Glenn Beck"
     },
     {
-      "title": "Trump Is Building The Future, THIS Is What You Need To Know",
+      "title": "Trump Is Thinking DECADES Ahead And THIS Just Proved It",
       "host": "Glenn Beck",
       "kind": "video",
       "id": "Gh1FCYt5nQ0",
@@ -225,20 +239,6 @@
       "x_video_poster": "https://i1.ytimg.com/vi/8cMcb6zH8TI/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=8cMcb6zH8TI",
       "image": "https://i1.ytimg.com/vi/8cMcb6zH8TI/hqdefault.jpg",
-      "source": "YouTube \u00b7 Glenn Beck"
-    },
-    {
-      "title": "The NYC Subway Attack Is EXACTLY What The Bible Warned Us About",
-      "host": "Glenn Beck",
-      "kind": "video",
-      "id": "KdGanujzusc",
-      "youtube_id": "KdGanujzusc",
-      "youtube": "https://www.youtube.com/watch?v=KdGanujzusc",
-      "rumble": null,
-      "x_video_url": null,
-      "x_video_poster": "https://i4.ytimg.com/vi/KdGanujzusc/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=KdGanujzusc",
-      "image": "https://i4.ytimg.com/vi/KdGanujzusc/hqdefault.jpg",
       "source": "YouTube \u00b7 Glenn Beck"
     },
     {
@@ -327,7 +327,7 @@
       "youtube_id": "bS7CtHGEGjc",
       "youtube": "https://www.youtube.com/watch?v=bS7CtHGEGjc",
       "url": "https://traffic.megaphone.fm/GLT7834883458.mp3",
-      "image": "https://megaphone-images.spotifycdn.com/podcasts/a63fabe0-f2a2-11f1-ba9f-1b2f3f32dee1/image/e22970dc5fca9187c1e372129bd34c91.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/a63fabe0-f2a2-11f1-ba9f-1b2f3f32dee1/image/e22970dc5fca9187c1e372129bd34c91.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
       "source": "The Joe Rogan Experience"
     },
     {
@@ -338,7 +338,7 @@
       "youtube_id": "DvsrZqYxJBM",
       "youtube": "https://www.youtube.com/watch?v=DvsrZqYxJBM",
       "url": "https://traffic.megaphone.fm/GLT9754217744.mp3",
-      "image": "https://megaphone-images.spotifycdn.com/podcasts/9cfa3dd0-ef86-11f1-9cf3-0bb635701bd0/image/ec37e14da321f46fb09d43ac00675760.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/9cfa3dd0-ef86-11f1-9cf3-0bb635701bd0/image/ec37e14da321f46fb09d43ac00675760.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
       "source": "The Joe Rogan Experience"
     },
     {
@@ -349,7 +349,7 @@
       "youtube_id": "ffeQ-82vDyk",
       "youtube": "https://www.youtube.com/watch?v=ffeQ-82vDyk",
       "url": "https://traffic.megaphone.fm/GLT6030254032.mp3",
-      "image": "https://megaphone-images.spotifycdn.com/podcasts/9ec8db8c-eecb-11f1-b33e-5f3e3111b1fc/image/46bbc3871dbb43585ffa5a21f0a19a2a.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/9ec8db8c-eecb-11f1-b33e-5f3e3111b1fc/image/46bbc3871dbb43585ffa5a21f0a19a2a.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
       "source": "The Joe Rogan Experience"
     },
     {
@@ -395,6 +395,20 @@
       "source": "YouTube \u00b7 Joe Rogan Experience"
     },
     {
+      "title": "The French have lost it \ud83c\udf46\ud83d\udca6",
+      "host": "Nick Shirley",
+      "kind": "video",
+      "id": "71akKxtV14E",
+      "youtube_id": "71akKxtV14E",
+      "youtube": "https://www.youtube.com/watch?v=71akKxtV14E",
+      "rumble": null,
+      "x_video_url": null,
+      "x_video_poster": "https://i.ytimg.com/vi/71akKxtV14E/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/71akKxtV14E",
+      "image": "https://i.ytimg.com/vi/71akKxtV14E/hqdefault.jpg",
+      "source": "YouTube Shorts \u00b7 Nick Shirley"
+    },
+    {
       "title": "French Protester ATTACKS Nick Shirley",
       "host": "Nick Shirley",
       "kind": "video",
@@ -420,20 +434,6 @@
       "x_video_poster": "https://i.ytimg.com/vi/7MC_nFmLTDk/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/7MC_nFmLTDk",
       "image": "https://i.ytimg.com/vi/7MC_nFmLTDk/hqdefault.jpg",
-      "source": "YouTube Shorts \u00b7 Nick Shirley"
-    },
-    {
-      "title": "Protesters set Paris on FIRE",
-      "host": "Nick Shirley",
-      "kind": "video",
-      "id": "IHMs8OFj65M",
-      "youtube_id": "IHMs8OFj65M",
-      "youtube": "https://www.youtube.com/watch?v=IHMs8OFj65M",
-      "rumble": null,
-      "x_video_url": null,
-      "x_video_poster": "https://i.ytimg.com/vi/IHMs8OFj65M/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/IHMs8OFj65M",
-      "image": "https://i.ytimg.com/vi/IHMs8OFj65M/hqdefault.jpg",
       "source": "YouTube Shorts \u00b7 Nick Shirley"
     },
     {
@@ -479,6 +479,20 @@
       "source": "YouTube \u00b7 Nick Shirley"
     },
     {
+      "title": "Tune in tomorrow for Part 1 of My Price Is My Life: Setting Sail with Joby Weeks.",
+      "host": "James O'Keefe",
+      "kind": "video",
+      "id": "1lzuckCNKl8",
+      "youtube_id": "1lzuckCNKl8",
+      "youtube": "https://www.youtube.com/watch?v=1lzuckCNKl8",
+      "rumble": null,
+      "x_video_url": null,
+      "x_video_poster": "https://i2.ytimg.com/vi/1lzuckCNKl8/hqdefault.jpg",
+      "url": "https://okeefemediagroup.com/",
+      "image": "https://i2.ytimg.com/vi/1lzuckCNKl8/hqdefault.jpg",
+      "source": "YouTube \u00b7 O'Keefe Media Group"
+    },
+    {
       "title": "CALIFORNIA\u2019S DEADLY SWEATSHOPS EXPOSED: Stone-Cutting Businesses Caught on Hidden Camera Dry-Cutting",
       "host": "James O'Keefe",
       "kind": "video",
@@ -504,20 +518,6 @@
       "x_video_poster": "https://i1.ytimg.com/vi/0fiFEvKA4XI/hqdefault.jpg",
       "url": "https://okeefemediagroup.com/",
       "image": "https://i1.ytimg.com/vi/0fiFEvKA4XI/hqdefault.jpg",
-      "source": "YouTube \u00b7 O'Keefe Media Group"
-    },
-    {
-      "title": "Absolutely no one was safe from getting roasted. \ud83d\ude06",
-      "host": "James O'Keefe",
-      "kind": "video",
-      "id": "CI6v_9wolhM",
-      "youtube_id": "CI6v_9wolhM",
-      "youtube": "https://www.youtube.com/watch?v=CI6v_9wolhM",
-      "rumble": null,
-      "x_video_url": null,
-      "x_video_poster": "https://i4.ytimg.com/vi/CI6v_9wolhM/hqdefault.jpg",
-      "url": "https://okeefemediagroup.com/",
-      "image": "https://i4.ytimg.com/vi/CI6v_9wolhM/hqdefault.jpg",
       "source": "YouTube \u00b7 O'Keefe Media Group"
     },
     {
