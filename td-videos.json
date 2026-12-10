@@ -1,19 +1,17 @@
 {
-  "updated": "2026-12-09T20:45:55.393468+00:00",
+  "updated": "2026-12-10T01:19:38.421135+00:00",
   "items": [
     {
       "title": "Alex Jones 2026-Dec-09 Wednesday",
       "host": "Alex Jones",
-      "kind": "video",
-      "id": "v7jnec6",
+      "kind": "audio",
+      "id": null,
       "youtube_id": null,
       "youtube": null,
-      "rumble": "https://rumble.com/v7jnec6-the-alex-jones-show-120926-hour-1-general-flynn-breaks-major-news.html",
-      "x_video_url": null,
-      "x_video_poster": null,
-      "url": "https://rumble.com/v7jnec6-the-alex-jones-show-120926-hour-1-general-flynn-breaks-major-news.html",
+      "rumble": "https://rumble.com/v7jnnm4-the-alex-jones-show-120926-full-show-general-flynn-breaks-major-news-cia-ha.html",
+      "url": "https://www.spreaker.com/episode/alex-jones-2026-dec-09-wednesday--76955926",
       "image": null,
-      "source": "Rumble \u00b7 Alex Jones Show"
+      "source": "Alex Jones Show (Spreaker)"
     },
     {
       "title": "Alex Jones 2026-Dec-08 Tuesday",
@@ -34,10 +32,24 @@
       "id": null,
       "youtube_id": null,
       "youtube": null,
-      "rumble": "https://rumble.com/v7jjp5m-the-alex-jones-show-120726-full-show-america-lost-if-gop-loses-midterms-ant.html",
+      "rumble": "https://rumble.com/v7jjzum-full-alex-jones-show-12726.html",
       "url": "https://www.spreaker.com/episode/alex-jones-2026-dec-07-monday--76904557",
       "image": null,
       "source": "Alex Jones Show (Spreaker)"
+    },
+    {
+      "title": "General Flynn Breaks Major News + CIA Havana Coverup",
+      "host": "Alex Jones",
+      "kind": "video",
+      "id": "v7jnnm4",
+      "youtube_id": null,
+      "youtube": null,
+      "rumble": "https://rumble.com/v7jnnm4-the-alex-jones-show-120926-full-show-general-flynn-breaks-major-news-cia-ha.html",
+      "x_video_url": null,
+      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fww1/4b/s8/1/m/z/K/m/mzKmB.OvCc-small-The-Alex-Jones-Show-120926-..jpg",
+      "url": "https://rumble.com/v7jnnm4-the-alex-jones-show-120926-full-show-general-flynn-breaks-major-news-cia-ha.html",
+      "image": "https://hugh.cdn.rumble.cloud/video/fww1/4b/s8/1/m/z/K/m/mzKmB.OvCc-small-The-Alex-Jones-Show-120926-..jpg",
+      "source": "Rumble \u00b7 Alex Jones Show"
     },
     {
       "title": "AI Out Of Control Neuralese + Pentagon Papers On Iran",
@@ -54,31 +66,17 @@
       "source": "Rumble \u00b7 Alex Jones Show"
     },
     {
-      "title": "America Lost If GOP Loses Midterms + Anthropic AI Push",
+      "title": "Alex Jones 2026-Dec-07 Monday",
       "host": "Alex Jones",
       "kind": "video",
-      "id": "v7jjp5m",
+      "id": "v7jjzum",
       "youtube_id": null,
       "youtube": null,
-      "rumble": "https://rumble.com/v7jjp5m-the-alex-jones-show-120726-full-show-america-lost-if-gop-loses-midterms-ant.html",
+      "rumble": "https://rumble.com/v7jjzum-full-alex-jones-show-12726.html",
       "x_video_url": null,
-      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fww1/70/s8/1/E/z/5/l/Ez5lB.OvCc-small-War-Room-120726-FULL-SHOW-U..jpg",
-      "url": "https://rumble.com/v7jjp5m-the-alex-jones-show-120726-full-show-america-lost-if-gop-loses-midterms-ant.html",
-      "image": "https://hugh.cdn.rumble.cloud/video/fww1/70/s8/1/E/z/5/l/Ez5lB.OvCc-small-War-Room-120726-FULL-SHOW-U..jpg",
-      "source": "Rumble \u00b7 Alex Jones Show"
-    },
-    {
-      "title": "Alex Jones 2026-Dec-04 Friday",
-      "host": "Alex Jones",
-      "kind": "video",
-      "id": "v7jeh32",
-      "youtube_id": null,
-      "youtube": null,
-      "rumble": "https://rumble.com/v7jeh32-full-alex-jones-show-12426.html",
-      "x_video_url": null,
-      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fww1/a8/s8/1/e/g/r/l/egrlB.OvCc-small-Good-Ole-Boys-Believe-Since..jpg",
-      "url": "https://rumble.com/v7jeh32-full-alex-jones-show-12426.html",
-      "image": "https://hugh.cdn.rumble.cloud/video/fww1/a8/s8/1/e/g/r/l/egrlB.OvCc-small-Good-Ole-Boys-Believe-Since..jpg",
+      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fww1/53/s8/1/g/o/7/l/go7lB.OvCc-small-Survivor-Of-The-USS-Liberty..jpg",
+      "url": "https://rumble.com/v7jjzum-full-alex-jones-show-12726.html",
+      "image": "https://hugh.cdn.rumble.cloud/video/fww1/53/s8/1/g/o/7/l/go7lB.OvCc-small-Survivor-Of-The-USS-Liberty..jpg",
       "source": "Rumble \u00b7 Alex Jones Show"
     },
     {
@@ -202,7 +200,21 @@
       "source": "The Blaze \u00b7 Glenn Beck Program"
     },
     {
-      "title": "The One Word Mamdani Used That Should Alarm Every American",
+      "title": "Why Are USAID Employees Terrified of You Seeing Their Work?",
+      "host": "Glenn Beck",
+      "kind": "video",
+      "id": "fZnNmJbjNA8",
+      "youtube_id": "fZnNmJbjNA8",
+      "youtube": "https://www.youtube.com/watch?v=fZnNmJbjNA8",
+      "rumble": null,
+      "x_video_url": null,
+      "x_video_poster": "https://i3.ytimg.com/vi/fZnNmJbjNA8/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=fZnNmJbjNA8",
+      "image": "https://i3.ytimg.com/vi/fZnNmJbjNA8/hqdefault.jpg",
+      "source": "YouTube \u00b7 Glenn Beck"
+    },
+    {
+      "title": "Nobody in That Crowd Realized What Mamdani Just Threatened",
       "host": "Glenn Beck",
       "kind": "video",
       "id": "Y3Joksn-23A",
@@ -230,20 +242,6 @@
       "source": "YouTube \u00b7 Glenn Beck"
     },
     {
-      "title": "Trump Is Thinking DECADES Ahead And THIS Just Proved It",
-      "host": "Glenn Beck",
-      "kind": "video",
-      "id": "Gh1FCYt5nQ0",
-      "youtube_id": "Gh1FCYt5nQ0",
-      "youtube": "https://www.youtube.com/watch?v=Gh1FCYt5nQ0",
-      "rumble": null,
-      "x_video_url": null,
-      "x_video_poster": "https://i4.ytimg.com/vi/Gh1FCYt5nQ0/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=Gh1FCYt5nQ0",
-      "image": "https://i4.ytimg.com/vi/Gh1FCYt5nQ0/hqdefault.jpg",
-      "source": "YouTube \u00b7 Glenn Beck"
-    },
-    {
       "title": "#363 Johnny Chang - Wah Ching Gang Member on 13 Years in Prison and Preaching on Death Row",
       "host": "Shawn Ryan",
       "kind": "audio",
@@ -252,7 +250,7 @@
       "youtube": null,
       "rumble": null,
       "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pdrl.fm/55dc8e/pscrb.fm/rss/p/mgln.ai/e/433/www.claritaspod.com/measure/arttrk.com/p/QCDM1/traffic.megaphone.fm/QCD2083642956.mp3",
-      "image": "https://i2.ytimg.com/vi/iD8ODpQgh28/hqdefault.jpg",
+      "image": "https://i2.ytimg.com/vi/1uRu63UbCc0/hqdefault.jpg",
       "source": "The Shawn Ryan Show"
     },
     {
