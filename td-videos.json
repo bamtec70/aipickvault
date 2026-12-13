@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T01:18:33.627512+00:00",
+  "updated": "2026-12-13T16:35:44.534123+00:00",
   "items": [
     {
       "title": "Alex Jones 2026-Dec-12 Saturday",
@@ -46,9 +46,9 @@
       "youtube": null,
       "rumble": "https://rumble.com/v7jtmy4-the-alex-jones-show-121226-full-show-mosque-shooting-debate-jake-lang-in-st.html",
       "x_video_url": null,
-      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fwe2/cc/s8/1/m/U/O/n/mUOnB.OvCc-small-Col-Ivan-Raiklin-Joins-Alex..jpg",
+      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fww1/12/s8/1/S/H/O/n/SHOnB.OvCc-small-The-Alex-Jones-Show-121226-..jpg",
       "url": "https://rumble.com/v7jtmy4-the-alex-jones-show-121226-full-show-mosque-shooting-debate-jake-lang-in-st.html",
-      "image": "https://hugh.cdn.rumble.cloud/video/fwe2/cc/s8/1/m/U/O/n/mUOnB.OvCc-small-Col-Ivan-Raiklin-Joins-Alex..jpg",
+      "image": "https://hugh.cdn.rumble.cloud/video/fww1/12/s8/1/S/H/O/n/SHOnB.OvCc-small-The-Alex-Jones-Show-121226-..jpg",
       "source": "Rumble \u00b7 Alex Jones Show"
     },
     {
@@ -200,7 +200,21 @@
       "source": "The Blaze \u00b7 Glenn Beck Program"
     },
     {
-      "title": "'Men Are Lost': Jocko Willink On How To Raise \u2018Warrior Kids\u2019",
+      "title": "I Can\u2019t Believe This Just Happened In America",
+      "host": "Glenn Beck",
+      "kind": "video",
+      "id": "FNF6MIQgF4w",
+      "youtube_id": "FNF6MIQgF4w",
+      "youtube": "https://www.youtube.com/watch?v=FNF6MIQgF4w",
+      "rumble": null,
+      "x_video_url": null,
+      "x_video_poster": "https://i3.ytimg.com/vi/FNF6MIQgF4w/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=FNF6MIQgF4w",
+      "image": "https://i3.ytimg.com/vi/FNF6MIQgF4w/hqdefault.jpg",
+      "source": "YouTube \u00b7 Glenn Beck"
+    },
+    {
+      "title": "\u2018We\u2019re Making This Movie\u2019: The Moment Chris Pratt Was ALL IN...",
       "host": "Glenn Beck",
       "kind": "video",
       "id": "uRPx5UTqK3g",
@@ -225,20 +239,6 @@
       "x_video_poster": "https://i2.ytimg.com/vi/AOvfIo8_K0o/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=AOvfIo8_K0o",
       "image": "https://i2.ytimg.com/vi/AOvfIo8_K0o/hqdefault.jpg",
-      "source": "YouTube \u00b7 Glenn Beck"
-    },
-    {
-      "title": "The Government And Top AI Companies JUST Made A Shady Deal, Here\u2019s How It Hurts You",
-      "host": "Glenn Beck",
-      "kind": "video",
-      "id": "VKKe-y2aaQg",
-      "youtube_id": "VKKe-y2aaQg",
-      "youtube": "https://www.youtube.com/watch?v=VKKe-y2aaQg",
-      "rumble": null,
-      "x_video_url": null,
-      "x_video_poster": "https://i3.ytimg.com/vi/VKKe-y2aaQg/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=VKKe-y2aaQg",
-      "image": "https://i3.ytimg.com/vi/VKKe-y2aaQg/hqdefault.jpg",
       "source": "YouTube \u00b7 Glenn Beck"
     },
     {
