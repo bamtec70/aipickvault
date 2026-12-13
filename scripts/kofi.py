@@ -8,14 +8,14 @@ the header, footer, or support block.
 KOFI_URL = "https://ko-fi.com/bamtx"
 KOFI_GOAL_TITLE = "Help Kellie help seniors and churches"
 KOFI_GOAL_TEXT = (
-    "If a guide or pick helped you, a tip on Ko-fi goes toward an $800, 16GB "
-    "graphics card so Kellie can keep helping seniors who live alone learn AI safely, "
+    "If a guide or pick helped you, a tip on Ko-fi goes toward a 96GB "
+    "graphics card (NVIDIA or AMD) so Kellie can keep helping seniors who live alone learn AI safely, "
     "and so Blake can test a private local AI for churches. That church AI runs on "
     "the church's own computer and can answer deeper questions about God, the Bible, "
     "and spiritual matters that cloud AI often dodges."
 )
 KOFI_FOOTER_TEXT = (
-    "Tips go toward an $800, 16GB graphics card so Kellie can keep helping seniors "
+    "Tips go toward a 96GB graphics card (NVIDIA or AMD) so Kellie can keep helping seniors "
     "who live alone learn AI safely, and so Blake can test a private local AI for churches."
 )
 KOFI_BTN_LABEL = "Support this site on Ko-fi"
