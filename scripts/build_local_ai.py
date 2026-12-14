@@ -500,7 +500,15 @@ def answer_html(fn):
     if not a:
         return ""
     para, note = a
-    return f'<p>{html.escape(para)}</p>\n<p class="meta">{html.escape(note)}</p>\n'
+    return f'<p>{html.escape(para)}</p>\n' + TOP_TABLE.get(fn, "") + f'<p class="meta">{html.escape(note)}</p>\n'
+
+# Compact summary tables placed right under the direct answer (Dec 14 2026 SEO fix), so the
+# comparison answers the search on the first screen. Facts copied from each page's own tables/tiers.
+TOP_TABLE = {
+ "best-budget-gpu-for-ollama.html": '<div class="tbl" id="top-compare"><table><caption style="text-align:left;font-weight:700;padding:6px 8px">Best budget GPU for Ollama: quick comparison</caption><thead><tr><th>Card</th><th>VRAM</th><th>Runs well</th><th>Power</th></tr></thead><tbody><tr><td><b>RTX 3060 12GB</b> (best value)</td><td>12GB</td><td>8B to 14B</td><td>170W</td></tr><tr><td><b>RTX 5060 Ti 16GB</b> (best new card)</td><td>16GB</td><td>14B to 20B</td><td>180W</td></tr><tr><td><b>RTX 4060 Ti 16GB</b></td><td>16GB</td><td>14B to 20B (slower)</td><td>165W</td></tr><tr><td><b>RTX 3090 24GB (used)</b> (big models)</td><td>24GB</td><td>30B to 32B</td><td>350W</td></tr></tbody></table></div>\n',
+ "best-ollama-models-16gb-ram.html": '<div class="tbl" id="top-compare"><table><caption style="text-align:left;font-weight:700;padding:6px 8px">Best Ollama models for 16GB RAM: quick comparison</caption><thead><tr><th>Tier</th><th>Models (Q4)</th><th>On 16GB RAM</th></tr></thead><tbody><tr><td><b>A: Daily driver (start here)</b></td><td>Qwen2.5 / Qwen3 ~7B-8B, or Llama 3.1/3.2 ~8B</td><td>Best balance of speed and usefulness</td></tr><tr><td><b>B: Smarter / coding lean</b></td><td>Mistral / Mixtral-small ~7B-12B, or DeepSeek-Coder / Qwen-Coder ~7B</td><td>Workable if you close Chrome tabs and avoid huge contexts</td></tr><tr><td><b>C: Stretch</b></td><td>~14B Q4 (some Qwen / Llama / Mistral variants)</td><td>Only with headroom; often slow and swap-prone</td></tr><tr><td><b>Skip</b></td><td>70B / 72B full models</td><td>Not on 16GB</td></tr></tbody></table></div>\n',
+}
+UPDATED_OVERRIDE = {fn: "Dec 14, 2026" for fn in TOP_TABLE}
 
 def memory_links(fn):
     return _aside("GPU, VRAM and RAM guides", MEMORY_PAGES, skip=fn) if fn in MEMORY_ON else ""
@@ -546,13 +554,15 @@ def build_guide(fn, g):
     lds.append(json.dumps({"@context":"https://schema.org","@type":"ItemList","name":g["short"]+": quick picks","itemListElement":items}))
     # refresh headline/description inside Article schema
     lds = [re.sub(r'"headline": "[^"]*"', '"headline": '+json.dumps(g["title"]), b) for b in lds]
+    if fn in TOP_TABLE:
+        lds = [re.sub(r'"dateModified": "\d{4}-\d{2}-\d{2}"', lambda m: m.group(0) if m.group(0)[-11:-1] >= "2026-12-14" else '"dateModified": "2026-12-14"', b) for b in lds]
     if "yt" in g: lds.append(json.dumps(video_ld()))
     ld = "\n".join(f'<script type="application/ld+json">{b}</script>' for b in lds)
     h1 = html.unescape(re.search(r'<h1[^>]*>(.*?)</h1>', s, re.S).group(1)).strip()
     v = g.get("video")
     out = head(g.get("seo", g["title"])+" | AI Pick Vault", g["desc"], canon, ld, f"https://aipickvault.com/videos/{v}.jpg" if v else None, keep_suffix=g.get("keep_suffix", False))
     others = "".join(f'<li><a href="/local-ai/{o}">{html.escape(GUIDES[o]["short"])}</a></li>' for o in ORDER if o != fn)
-    upd_date = "Dec 7, 2026" if fn in ANSWER else (upd.group(1) if upd else "Oct 23, 2026")
+    upd_date = UPDATED_OVERRIDE.get(fn) or ("Dec 7, 2026" if fn in ANSWER else (upd.group(1) if upd else "Oct 23, 2026"))
     extras = [x for x in (memory_links(fn), new_pages_aside(skip=fn) if fn in ANSWER else "") if x]
     mid = "".join(x + "\n" for x in extras)
     out += f"""<section class="hero sm"><div class="wrap narrow">
