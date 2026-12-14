@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-13T16:35:44.534123+00:00",
+  "updated": "2026-12-14T01:19:12.596544+00:00",
   "items": [
+    {
+      "title": "Alex Jones 2026-Dec-13 Sunday",
+      "host": "Alex Jones",
+      "kind": "audio",
+      "id": null,
+      "youtube_id": null,
+      "youtube": null,
+      "rumble": null,
+      "url": "https://archive.alexjoneslive.com/rss/20261213_Sun_Alex.mp3",
+      "image": null,
+      "source": "Alex Jones Show (AlexJones.media)"
+    },
     {
       "title": "Alex Jones 2026-Dec-12 Saturday",
       "host": "Alex Jones",
@@ -22,18 +34,6 @@
       "youtube": null,
       "rumble": "https://rumble.com/v7jrn4o-the-alex-jones-show-121126-full-show-ai-apocalypse-gates-un-control-netanya.html",
       "url": "https://www.spreaker.com/episode/alex-jones-2026-dec-11-friday--76994652",
-      "image": null,
-      "source": "Alex Jones Show (Spreaker)"
-    },
-    {
-      "title": "Alex Jones 2026-Dec-10 Thursday",
-      "host": "Alex Jones",
-      "kind": "audio",
-      "id": null,
-      "youtube_id": null,
-      "youtube": null,
-      "rumble": "https://rumble.com/v7jpnkc-the-alex-jones-show-121026-full-show-ndaa-section-219-shell-game-netanyahu-.html",
-      "url": "https://www.spreaker.com/episode/alex-jones-2026-dec-10-thursday--76973255",
       "image": null,
       "source": "Alex Jones Show (Spreaker)"
     },
@@ -479,6 +479,20 @@
       "source": "YouTube \u00b7 Nick Shirley"
     },
     {
+      "title": "Merry Christmas: THANK YOU, SHOP WITH A COP!",
+      "host": "James O'Keefe",
+      "kind": "video",
+      "id": "tkGBRdMu5bw",
+      "youtube_id": "tkGBRdMu5bw",
+      "youtube": "https://www.youtube.com/watch?v=tkGBRdMu5bw",
+      "rumble": null,
+      "x_video_url": null,
+      "x_video_poster": "https://i1.ytimg.com/vi/tkGBRdMu5bw/hqdefault.jpg",
+      "url": "https://okeefemediagroup.com/",
+      "image": "https://i1.ytimg.com/vi/tkGBRdMu5bw/hqdefault.jpg",
+      "source": "YouTube \u00b7 O'Keefe Media Group"
+    },
+    {
       "title": "There\u2019s nothing like a party with O\u2019Keefe!",
       "host": "James O'Keefe",
       "kind": "video",
@@ -504,20 +518,6 @@
       "x_video_poster": "https://i1.ytimg.com/vi/DAoOZrPFTZ4/hqdefault.jpg",
       "url": "https://okeefemediagroup.com/",
       "image": "https://i1.ytimg.com/vi/DAoOZrPFTZ4/hqdefault.jpg",
-      "source": "YouTube \u00b7 O'Keefe Media Group"
-    },
-    {
-      "title": "My Price is My Life | Part 1: Setting Sail with Joby Weeks and James O\u2019Keefe",
-      "host": "James O'Keefe",
-      "kind": "video",
-      "id": "D8q8m9gqkHc",
-      "youtube_id": "D8q8m9gqkHc",
-      "youtube": "https://www.youtube.com/watch?v=D8q8m9gqkHc",
-      "rumble": null,
-      "x_video_url": null,
-      "x_video_poster": "https://i1.ytimg.com/vi/D8q8m9gqkHc/hqdefault.jpg",
-      "url": "https://okeefemediagroup.com/",
-      "image": "https://i1.ytimg.com/vi/D8q8m9gqkHc/hqdefault.jpg",
       "source": "YouTube \u00b7 O'Keefe Media Group"
     },
     {
