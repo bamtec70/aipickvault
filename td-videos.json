@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T16:37:15.745172+00:00",
+  "updated": "2026-12-17T18:19:21.056551+00:00",
   "items": [
     {
       "title": "Alex Jones 2026-Dec-16 Wednesday",
@@ -320,6 +320,17 @@
       "source": "Shawn Ryan Show \u00b7 full episode"
     },
     {
+      "title": "#2598 - Dave Smith",
+      "host": "Joe Rogan",
+      "kind": "video",
+      "id": "0TmGbz-qYeo",
+      "youtube_id": "0TmGbz-qYeo",
+      "youtube": "https://www.youtube.com/watch?v=0TmGbz-qYeo",
+      "url": "https://traffic.megaphone.fm/GLT7935167962.mp3",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/f8324736-f9ba-11f1-906c-774e437b400e/image/a36c41b94576277bcd892c24ce52927d.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "source": "The Joe Rogan Experience"
+    },
+    {
       "title": "#2597 - Timothy Alberino",
       "host": "Joe Rogan",
       "kind": "video",
@@ -342,15 +353,18 @@
       "source": "The Joe Rogan Experience"
     },
     {
-      "title": "JRE MMA Show #190 with Arman Tsarukyan",
+      "title": "Joe Rogan Experience #2598 - Dave Smith",
       "host": "Joe Rogan",
       "kind": "video",
-      "id": "zBhEoGRhM0s",
-      "youtube_id": "zBhEoGRhM0s",
-      "youtube": "https://www.youtube.com/watch?v=zBhEoGRhM0s",
-      "url": "https://traffic.megaphone.fm/GLT9590839885.mp3",
-      "image": "https://megaphone-images.spotifycdn.com/podcasts/62b8337a-f4f4-11f1-94ab-ffd1bba9fe2e/image/ac99970bf1b14af3d1f7c56fc664a937.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-      "source": "The Joe Rogan Experience"
+      "id": "0TmGbz-qYeo",
+      "youtube_id": "0TmGbz-qYeo",
+      "youtube": "https://www.youtube.com/watch?v=0TmGbz-qYeo",
+      "rumble": null,
+      "x_video_url": null,
+      "x_video_poster": "https://i1.ytimg.com/vi/0TmGbz-qYeo/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=0TmGbz-qYeo",
+      "image": "https://i1.ytimg.com/vi/0TmGbz-qYeo/hqdefault.jpg",
+      "source": "YouTube \u00b7 Joe Rogan Experience"
     },
     {
       "title": "Joe Rogan Experience #2597 - Timothy Alberino",
@@ -378,20 +392,6 @@
       "x_video_poster": "https://i1.ytimg.com/vi/pnnw0oOLBJU/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=pnnw0oOLBJU",
       "image": "https://i1.ytimg.com/vi/pnnw0oOLBJU/hqdefault.jpg",
-      "source": "YouTube \u00b7 Joe Rogan Experience"
-    },
-    {
-      "title": "Joe Rogan Experience #2595 - Jessica Jackson & Josh Dubin",
-      "host": "Joe Rogan",
-      "kind": "video",
-      "id": "3SgEFvDzIxs",
-      "youtube_id": "3SgEFvDzIxs",
-      "youtube": "https://www.youtube.com/watch?v=3SgEFvDzIxs",
-      "rumble": null,
-      "x_video_url": null,
-      "x_video_poster": "https://i4.ytimg.com/vi/3SgEFvDzIxs/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=3SgEFvDzIxs",
-      "image": "https://i4.ytimg.com/vi/3SgEFvDzIxs/hqdefault.jpg",
       "source": "YouTube \u00b7 Joe Rogan Experience"
     },
     {
