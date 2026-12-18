@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T23:15:35.864647+00:00",
+  "updated": "2026-12-18T01:29:54.931268+00:00",
   "items": [
     {
       "title": "Alex Jones 2026-Dec-17 Thursday",
@@ -8,7 +8,7 @@
       "id": null,
       "youtube_id": null,
       "youtube": null,
-      "rumble": "https://rumble.com/v7k3c26-the-alex-jones-show-121726-hour-1-state-of-emergency-troops-mobilize-for-ma.html",
+      "rumble": "https://rumble.com/v7k3jbu-the-alex-jones-show-121726-full-show-state-of-emergency-cyberattacks-trump-.html",
       "url": "https://www.spreaker.com/episode/alex-jones-2026-dec-17-thursday--77120226",
       "image": null,
       "source": "Alex Jones Show (Spreaker)"
@@ -32,10 +32,24 @@
       "id": null,
       "youtube_id": null,
       "youtube": null,
-      "rumble": "https://rumble.com/v7jzf4k-the-alex-jones-show-121526-full-show-ai-bubble-collapsing-trump-torches-lea.html",
+      "rumble": "https://rumble.com/v7jztga-full-alex-jones-show-121526.html",
       "url": "https://www.spreaker.com/episode/alex-jones-2026-dec-15-tuesday--77082799",
       "image": null,
       "source": "Alex Jones Show (Spreaker)"
+    },
+    {
+      "title": "State Of Emergency Cyberattacks + Trump Blocks Epstein",
+      "host": "Alex Jones",
+      "kind": "video",
+      "id": "v7k3jbu",
+      "youtube_id": null,
+      "youtube": null,
+      "rumble": "https://rumble.com/v7k3jbu-the-alex-jones-show-121726-full-show-state-of-emergency-cyberattacks-trump-.html",
+      "x_video_url": null,
+      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fww1/6c/s8/1/A/s/z/p/AszpB.OvCc-small-The-Alex-Jones-Show-121726-..jpg",
+      "url": "https://rumble.com/v7k3jbu-the-alex-jones-show-121726-full-show-state-of-emergency-cyberattacks-trump-.html",
+      "image": "https://hugh.cdn.rumble.cloud/video/fww1/6c/s8/1/A/s/z/p/AszpB.OvCc-small-The-Alex-Jones-Show-121726-..jpg",
+      "source": "Rumble \u00b7 Alex Jones Show"
     },
     {
       "title": "Stock Market Sinks + Trump Faces Epstein Deadline Tonight",
@@ -52,31 +66,17 @@
       "source": "Rumble \u00b7 Alex Jones Show"
     },
     {
-      "title": "AI Bubble Collapsing + Trump Torches Leaders At G20",
+      "title": "Alex Jones 2026-Dec-15 Tuesday",
       "host": "Alex Jones",
       "kind": "video",
-      "id": "v7jzf4k",
+      "id": "v7jztga",
       "youtube_id": null,
       "youtube": null,
-      "rumble": "https://rumble.com/v7jzf4k-the-alex-jones-show-121526-full-show-ai-bubble-collapsing-trump-torches-lea.html",
+      "rumble": "https://rumble.com/v7jztga-full-alex-jones-show-121526.html",
       "x_video_url": null,
-      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fww1/32/s8/1/i/N/S/o/iNSoB.OvCc-small-War-Room-121526-FULL-SHOW-A..jpg",
-      "url": "https://rumble.com/v7jzf4k-the-alex-jones-show-121526-full-show-ai-bubble-collapsing-trump-torches-lea.html",
-      "image": "https://hugh.cdn.rumble.cloud/video/fww1/32/s8/1/i/N/S/o/iNSoB.OvCc-small-War-Room-121526-FULL-SHOW-A..jpg",
-      "source": "Rumble \u00b7 Alex Jones Show"
-    },
-    {
-      "title": "Alex Jones 2026-Dec-14 Monday",
-      "host": "Alex Jones",
-      "kind": "video",
-      "id": "v7jxoee",
-      "youtube_id": null,
-      "youtube": null,
-      "rumble": "https://rumble.com/v7jxoee-full-alex-jones-show-121426.html",
-      "x_video_url": null,
-      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fwe2/fc/s8/1/S/s/N/o/SsNoB.OvCc-small-EXCLUSIVE-WARNING-Canada-Is..jpg",
-      "url": "https://rumble.com/v7jxoee-full-alex-jones-show-121426.html",
-      "image": "https://hugh.cdn.rumble.cloud/video/fwe2/fc/s8/1/S/s/N/o/SsNoB.OvCc-small-EXCLUSIVE-WARNING-Canada-Is..jpg",
+      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fwe2/4a/s8/1/0/b/_/o/0b_oB.OvCc-small-BOMBSHELL-EXCLUSIVE-Fmr.-He..jpg",
+      "url": "https://rumble.com/v7jztga-full-alex-jones-show-121526.html",
+      "image": "https://hugh.cdn.rumble.cloud/video/fwe2/4a/s8/1/0/b/_/o/0b_oB.OvCc-small-BOMBSHELL-EXCLUSIVE-Fmr.-He..jpg",
       "source": "Rumble \u00b7 Alex Jones Show"
     },
     {
@@ -200,6 +200,20 @@
       "source": "The Blaze \u00b7 Glenn Beck Program"
     },
     {
+      "title": "The Internet as You Know It Ends in 2027",
+      "host": "Glenn Beck",
+      "kind": "video",
+      "id": "CbH75ZPVwFM",
+      "youtube_id": "CbH75ZPVwFM",
+      "youtube": "https://www.youtube.com/watch?v=CbH75ZPVwFM",
+      "rumble": null,
+      "x_video_url": null,
+      "x_video_poster": "https://i4.ytimg.com/vi/CbH75ZPVwFM/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=CbH75ZPVwFM",
+      "image": "https://i4.ytimg.com/vi/CbH75ZPVwFM/hqdefault.jpg",
+      "source": "YouTube \u00b7 Glenn Beck"
+    },
+    {
       "title": "Both Parties Just Sold Out Your Rights Before Christmas",
       "host": "Glenn Beck",
       "kind": "video",
@@ -225,20 +239,6 @@
       "x_video_poster": "https://i1.ytimg.com/vi/X66pJrlCtOI/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=X66pJrlCtOI",
       "image": "https://i1.ytimg.com/vi/X66pJrlCtOI/hqdefault.jpg",
-      "source": "YouTube \u00b7 Glenn Beck"
-    },
-    {
-      "title": "Hollywood Doesn\u2019t Realize What it Just Did To Narnia",
-      "host": "Glenn Beck",
-      "kind": "video",
-      "id": "Bssj1x_fMJ8",
-      "youtube_id": "Bssj1x_fMJ8",
-      "youtube": "https://www.youtube.com/watch?v=Bssj1x_fMJ8",
-      "rumble": null,
-      "x_video_url": null,
-      "x_video_poster": "https://i3.ytimg.com/vi/Bssj1x_fMJ8/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=Bssj1x_fMJ8",
-      "image": "https://i3.ytimg.com/vi/Bssj1x_fMJ8/hqdefault.jpg",
       "source": "YouTube \u00b7 Glenn Beck"
     },
     {
