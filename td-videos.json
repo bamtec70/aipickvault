@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T14:01:18.651569+00:00",
+  "updated": "2026-12-18T18:18:01.116497+00:00",
   "items": [
     {
       "title": "Alex Jones 2026-Dec-17 Thursday",
@@ -320,6 +320,17 @@
       "source": "Shawn Ryan Show \u00b7 full episode"
     },
     {
+      "title": "#2599 - Lucy Biggers",
+      "host": "Joe Rogan",
+      "kind": "video",
+      "id": "BEKh_IK_lMA",
+      "youtube_id": "BEKh_IK_lMA",
+      "youtube": "https://www.youtube.com/watch?v=BEKh_IK_lMA",
+      "url": "https://traffic.megaphone.fm/GLT8696999775.mp3",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/e6e1350e-faa6-11f1-a831-bfbcf18fe36b/image/bb91aa6a254de73ccc1c4168b9a33ecd.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "source": "The Joe Rogan Experience"
+    },
+    {
       "title": "#2598 - Dave Smith",
       "host": "Joe Rogan",
       "kind": "video",
@@ -339,17 +350,6 @@
       "youtube": "https://www.youtube.com/watch?v=N89O4mRcFa0",
       "url": "https://traffic.megaphone.fm/GLT3401464324.mp3",
       "image": "https://i.ytimg.com/vi/N89O4mRcFa0/hqdefault.jpg",
-      "source": "The Joe Rogan Experience"
-    },
-    {
-      "title": "#2596 - William Shatner",
-      "host": "Joe Rogan",
-      "kind": "video",
-      "id": "pnnw0oOLBJU",
-      "youtube_id": "pnnw0oOLBJU",
-      "youtube": "https://www.youtube.com/watch?v=pnnw0oOLBJU",
-      "url": "https://traffic.megaphone.fm/GLT7379383758.mp3",
-      "image": "https://megaphone-images.spotifycdn.com/podcasts/d094be70-f820-11f1-a55b-830b27c3ed42/image/acde6c8878927c5ae4a596d588635174.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
       "source": "The Joe Rogan Experience"
     },
     {
@@ -530,7 +530,7 @@
       "rumble": null,
       "x_video_url": null,
       "x_video_poster": "https://i4.ytimg.com/vi/oeClRIP2xXQ/hqdefault.jpg",
-      "url": "https://www.prometheanaction.com/they-think-its-over-when-trump-leaves-vance-derangement-syndrome/",
+      "url": "https://www.prometheanaction.com/they-think-its-over-when-trump-leaves-vance-derangement-syndrome-2/",
       "image": "https://i4.ytimg.com/vi/oeClRIP2xXQ/hqdefault.jpg",
       "source": "YouTube \u00b7 Susan Kokinda (Promethean Action)"
     },
@@ -544,7 +544,7 @@
       "rumble": null,
       "x_video_url": null,
       "x_video_poster": "https://i3.ytimg.com/vi/VsZ8hkF5O1Y/hqdefault.jpg",
-      "url": "https://www.prometheanaction.com/they-think-its-over-when-trump-leaves-vance-derangement-syndrome/",
+      "url": "https://www.prometheanaction.com/they-think-its-over-when-trump-leaves-vance-derangement-syndrome-2/",
       "image": "https://i3.ytimg.com/vi/VsZ8hkF5O1Y/hqdefault.jpg",
       "source": "YouTube \u00b7 Susan Kokinda (Promethean Action)"
     },
@@ -561,6 +561,20 @@
       "url": "https://www.prometheanaction.com/",
       "image": "https://i4.ytimg.com/vi/seZZm4uDgVs/hqdefault.jpg",
       "source": "YouTube \u00b7 Susan Kokinda (Promethean Action)"
+    },
+    {
+      "title": "Bones of the Gods: The Hidden History of Dragons",
+      "host": "The Why Files",
+      "kind": "video",
+      "id": "Ry9ABV9qFQk",
+      "youtube_id": "Ry9ABV9qFQk",
+      "youtube": "https://www.youtube.com/watch?v=Ry9ABV9qFQk",
+      "rumble": null,
+      "x_video_url": null,
+      "x_video_poster": "https://i3.ytimg.com/vi/Ry9ABV9qFQk/hqdefault.jpg",
+      "url": "https://www.youtube.com/@TheWhyFiles",
+      "image": "https://i3.ytimg.com/vi/Ry9ABV9qFQk/hqdefault.jpg",
+      "source": "YouTube \u00b7 The Why Files"
     },
     {
       "title": "We Are Not the First Advanced Civilization on Earth | Ben van Kerkwyk",
@@ -588,20 +602,6 @@
       "x_video_poster": "https://i3.ytimg.com/vi/fq-kGlaVagQ/hqdefault.jpg",
       "url": "https://www.youtube.com/@TheWhyFiles",
       "image": "https://i3.ytimg.com/vi/fq-kGlaVagQ/hqdefault.jpg",
-      "source": "YouTube \u00b7 The Why Files"
-    },
-    {
-      "title": "GATE Program: Were You Chosen Too?",
-      "host": "The Why Files",
-      "kind": "video",
-      "id": "uY4_N5mjHus",
-      "youtube_id": "uY4_N5mjHus",
-      "youtube": "https://www.youtube.com/watch?v=uY4_N5mjHus",
-      "rumble": null,
-      "x_video_url": null,
-      "x_video_poster": "https://i2.ytimg.com/vi/uY4_N5mjHus/hqdefault.jpg",
-      "url": "https://www.youtube.com/@TheWhyFiles",
-      "image": "https://i2.ytimg.com/vi/uY4_N5mjHus/hqdefault.jpg",
       "source": "YouTube \u00b7 The Why Files"
     }
   ]
