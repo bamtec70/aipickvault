@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-18T18:18:01.116497+00:00",
+  "updated": "2026-12-18T22:50:51.980874+00:00",
   "items": [
+    {
+      "title": "Alex Jones 2026-Dec-18 Friday",
+      "host": "Alex Jones",
+      "kind": "audio",
+      "id": null,
+      "youtube_id": null,
+      "youtube": null,
+      "rumble": "https://rumble.com/v7k59o4-the-alex-jones-show-121826-hour-1-trump-shocked-when-epstein-act-ii-passed.html",
+      "url": "https://www.spreaker.com/episode/alex-jones-2026-dec-18-friday--77140369",
+      "image": null,
+      "source": "Alex Jones Show (Spreaker)"
+    },
     {
       "title": "Alex Jones 2026-Dec-17 Thursday",
       "host": "Alex Jones",
@@ -26,18 +38,6 @@
       "source": "Alex Jones Show (Spreaker)"
     },
     {
-      "title": "Alex Jones 2026-Dec-15 Tuesday",
-      "host": "Alex Jones",
-      "kind": "audio",
-      "id": null,
-      "youtube_id": null,
-      "youtube": null,
-      "rumble": "https://rumble.com/v7jztga-full-alex-jones-show-121526.html",
-      "url": "https://www.spreaker.com/episode/alex-jones-2026-dec-15-tuesday--77082799",
-      "image": null,
-      "source": "Alex Jones Show (Spreaker)"
-    },
-    {
       "title": "State Of Emergency Cyberattacks + Trump Blocks Epstein",
       "host": "Alex Jones",
       "kind": "video",
@@ -46,9 +46,9 @@
       "youtube": null,
       "rumble": "https://rumble.com/v7k3jbu-the-alex-jones-show-121726-full-show-state-of-emergency-cyberattacks-trump-.html",
       "x_video_url": null,
-      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fww1/6c/s8/1/A/s/z/p/AszpB.OvCc-small-The-Alex-Jones-Show-121726-..jpg",
+      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fww1/4d/s8/1/O/s/B/p/OsBpB.OvCc-small-War-Room-121726-FULL-SHOW-T..jpg",
       "url": "https://rumble.com/v7k3jbu-the-alex-jones-show-121726-full-show-state-of-emergency-cyberattacks-trump-.html",
-      "image": "https://hugh.cdn.rumble.cloud/video/fww1/6c/s8/1/A/s/z/p/AszpB.OvCc-small-The-Alex-Jones-Show-121726-..jpg",
+      "image": "https://hugh.cdn.rumble.cloud/video/fww1/4d/s8/1/O/s/B/p/OsBpB.OvCc-small-War-Room-121726-FULL-SHOW-T..jpg",
       "source": "Rumble \u00b7 Alex Jones Show"
     },
     {
@@ -80,6 +80,18 @@
       "source": "Rumble \u00b7 Alex Jones Show"
     },
     {
+      "title": "The Real Reason Trump Vetoed the Epstein Bill | 12/18/26",
+      "host": "Glenn Beck",
+      "kind": "audio",
+      "id": null,
+      "youtube_id": null,
+      "youtube": null,
+      "rumble": null,
+      "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pfx.vpixl.com/4V6da/arttrk.com/p/BLZM1/verifi.podscribe.com/rss/p/mgln.ai/e/285/pscrb.fm/rss/p/prfx.byspotify.com/e/claritaspod.com/measure/traffic.megaphone.fm/BMDC7363687476.mp3",
+      "image": null,
+      "source": "The Glenn Beck Program"
+    },
+    {
       "title": "FISA Extension: Both Parties Just Agreed to Violate Your Rights | 12/17/26",
       "host": "Glenn Beck",
       "kind": "audio",
@@ -104,16 +116,18 @@
       "source": "The Glenn Beck Program"
     },
     {
-      "title": "Obama Just Perfectly Described Where He Failed\u2026 But Didn\u2019t Realize It | 12/15/26",
+      "title": "\u2018The dismantling of our stories\u2019: From Netflix\u2019s rainbow Aslan to California classrooms, PragerU CEO sounds the alarm",
       "host": "Glenn Beck",
-      "kind": "audio",
-      "id": null,
-      "youtube_id": null,
-      "youtube": null,
+      "kind": "video",
+      "id": "8JC2igwi62o",
+      "youtube_id": "8JC2igwi62o",
+      "youtube": "https://www.youtube.com/watch?v=8JC2igwi62o",
       "rumble": null,
-      "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pfx.vpixl.com/4V6da/arttrk.com/p/BLZM1/verifi.podscribe.com/rss/p/mgln.ai/e/285/pscrb.fm/rss/p/prfx.byspotify.com/e/claritaspod.com/measure/traffic.megaphone.fm/BMDC1097801864.mp3",
-      "image": null,
-      "source": "The Glenn Beck Program"
+      "x_video_url": null,
+      "x_video_poster": "https://www.theblaze.com/media-library/image.jpg?id=68952745&width=800",
+      "url": "https://www.theblaze.com/shows/the-glenn-beck-program/the-dismantling-of-our-stories-from-netflixs-rainbow-aslan-to-california-classrooms-prageru-ceo-sounds-the-alarm",
+      "image": "https://www.theblaze.com/media-library/image.jpg?id=68952745&width=800",
+      "source": "The Blaze \u00b7 Glenn Beck Program"
     },
     {
       "title": "Glenn Beck: NYC subway attack was NOT a 'hate crime' \u2014 it was something MUCH worse",
@@ -186,18 +200,18 @@
       "source": "The Blaze \u00b7 Glenn Beck Program"
     },
     {
-      "title": "Glenn Beck asks the question nobody wants to answer after NYC subway killing: Where was everyone BEFORE?",
+      "title": "Kamala Harris Reaches New Intellectual Low With THIS Policy Proposal",
       "host": "Glenn Beck",
       "kind": "video",
-      "id": "HEqC8_im8Ac",
-      "youtube_id": "HEqC8_im8Ac",
-      "youtube": "https://www.youtube.com/watch?v=HEqC8_im8Ac",
+      "id": "OnFcboBVZrY",
+      "youtube_id": "OnFcboBVZrY",
+      "youtube": "https://www.youtube.com/watch?v=OnFcboBVZrY",
       "rumble": null,
       "x_video_url": null,
-      "x_video_poster": "https://www.theblaze.com/media-library/image.jpg?id=68863664&width=800",
-      "url": "https://www.theblaze.com/shows/the-glenn-beck-program/glenn-beck-asks-the-question-nobody-wants-to-answer-after-nyc-subway-killing-where-was-everyone-before",
-      "image": "https://www.theblaze.com/media-library/image.jpg?id=68863664&width=800",
-      "source": "The Blaze \u00b7 Glenn Beck Program"
+      "x_video_poster": "https://i4.ytimg.com/vi/OnFcboBVZrY/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=OnFcboBVZrY",
+      "image": "https://i4.ytimg.com/vi/OnFcboBVZrY/hqdefault.jpg",
+      "source": "YouTube \u00b7 Glenn Beck"
     },
     {
       "title": "The Internet as You Know It Ends in 2027",
@@ -225,20 +239,6 @@
       "x_video_poster": "https://i1.ytimg.com/vi/xvm6FQ6wrsQ/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=xvm6FQ6wrsQ",
       "image": "https://i1.ytimg.com/vi/xvm6FQ6wrsQ/hqdefault.jpg",
-      "source": "YouTube \u00b7 Glenn Beck"
-    },
-    {
-      "title": "The Hidden Theme Of 2026 Tells Us A Lot About What\u2019s Coming Next",
-      "host": "Glenn Beck",
-      "kind": "video",
-      "id": "X66pJrlCtOI",
-      "youtube_id": "X66pJrlCtOI",
-      "youtube": "https://www.youtube.com/watch?v=X66pJrlCtOI",
-      "rumble": null,
-      "x_video_url": null,
-      "x_video_poster": "https://i1.ytimg.com/vi/X66pJrlCtOI/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=X66pJrlCtOI",
-      "image": "https://i1.ytimg.com/vi/X66pJrlCtOI/hqdefault.jpg",
       "source": "YouTube \u00b7 Glenn Beck"
     },
     {
@@ -353,6 +353,20 @@
       "source": "The Joe Rogan Experience"
     },
     {
+      "title": "Joe Rogan Experience #2599 - Lucy Biggers",
+      "host": "Joe Rogan",
+      "kind": "video",
+      "id": "BEKh_IK_lMA",
+      "youtube_id": "BEKh_IK_lMA",
+      "youtube": "https://www.youtube.com/watch?v=BEKh_IK_lMA",
+      "rumble": null,
+      "x_video_url": null,
+      "x_video_poster": "https://i3.ytimg.com/vi/BEKh_IK_lMA/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=BEKh_IK_lMA",
+      "image": "https://i3.ytimg.com/vi/BEKh_IK_lMA/hqdefault.jpg",
+      "source": "YouTube \u00b7 Joe Rogan Experience"
+    },
+    {
       "title": "Joe Rogan Experience #2598 - Dave Smith",
       "host": "Joe Rogan",
       "kind": "video",
@@ -378,20 +392,6 @@
       "x_video_poster": "https://i3.ytimg.com/vi/N89O4mRcFa0/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=N89O4mRcFa0",
       "image": "https://i3.ytimg.com/vi/N89O4mRcFa0/hqdefault.jpg",
-      "source": "YouTube \u00b7 Joe Rogan Experience"
-    },
-    {
-      "title": "Joe Rogan Experience #2596 - William Shatner",
-      "host": "Joe Rogan",
-      "kind": "video",
-      "id": "pnnw0oOLBJU",
-      "youtube_id": "pnnw0oOLBJU",
-      "youtube": "https://www.youtube.com/watch?v=pnnw0oOLBJU",
-      "rumble": null,
-      "x_video_url": null,
-      "x_video_poster": "https://i1.ytimg.com/vi/pnnw0oOLBJU/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=pnnw0oOLBJU",
-      "image": "https://i1.ytimg.com/vi/pnnw0oOLBJU/hqdefault.jpg",
       "source": "YouTube \u00b7 Joe Rogan Experience"
     },
     {
@@ -437,6 +437,20 @@
       "source": "YouTube Shorts \u00b7 Nick Shirley"
     },
     {
+      "title": "Inside Canada's Deadly Billion Dollar Addiction Industry",
+      "host": "Nick Shirley",
+      "kind": "video",
+      "id": "1-XqAypPQVw",
+      "youtube_id": "1-XqAypPQVw",
+      "youtube": "https://www.youtube.com/watch?v=1-XqAypPQVw",
+      "rumble": null,
+      "x_video_url": null,
+      "x_video_poster": "https://i2.ytimg.com/vi/1-XqAypPQVw/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=1-XqAypPQVw",
+      "image": "https://i2.ytimg.com/vi/1-XqAypPQVw/hqdefault.jpg",
+      "source": "YouTube \u00b7 Nick Shirley"
+    },
+    {
       "title": "Inside the Gen Z Protest Taking Over Europe | Paris",
       "host": "Nick Shirley",
       "kind": "video",
@@ -465,18 +479,18 @@
       "source": "YouTube \u00b7 Nick Shirley"
     },
     {
-      "title": "Inside San Francisco's Deadly Fentanyl Crisis",
-      "host": "Nick Shirley",
+      "title": "SPEAKING TRUTH TO POWER: OMG REPORTERS CONFRONT CAL/OSHA BOARD WITH OUR EXPLOSIVE FINDINGS",
+      "host": "James O'Keefe",
       "kind": "video",
-      "id": "6xwVr2R5vCo",
-      "youtube_id": "6xwVr2R5vCo",
-      "youtube": "https://www.youtube.com/watch?v=6xwVr2R5vCo",
+      "id": "ucisKaJ3aFY",
+      "youtube_id": "ucisKaJ3aFY",
+      "youtube": "https://www.youtube.com/watch?v=ucisKaJ3aFY",
       "rumble": null,
       "x_video_url": null,
-      "x_video_poster": "https://i.ytimg.com/vi/6xwVr2R5vCo/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=6xwVr2R5vCo",
-      "image": "https://i.ytimg.com/vi/6xwVr2R5vCo/hqdefault.jpg",
-      "source": "YouTube \u00b7 Nick Shirley"
+      "x_video_poster": "https://i2.ytimg.com/vi/ucisKaJ3aFY/hqdefault.jpg",
+      "url": "https://okeefemediagroup.com/",
+      "image": "https://i2.ytimg.com/vi/ucisKaJ3aFY/hqdefault.jpg",
+      "source": "YouTube \u00b7 O'Keefe Media Group"
     },
     {
       "title": "Chris Hansen | My Price is My Life with James O'Keefe",
@@ -504,20 +518,6 @@
       "x_video_poster": "https://i4.ytimg.com/vi/_eOJX9VPm6U/hqdefault.jpg",
       "url": "https://okeefemediagroup.com/",
       "image": "https://i4.ytimg.com/vi/_eOJX9VPm6U/hqdefault.jpg",
-      "source": "YouTube \u00b7 O'Keefe Media Group"
-    },
-    {
-      "title": "LEGAL UPDATE: Another Case Dismissed!",
-      "host": "James O'Keefe",
-      "kind": "video",
-      "id": "RvQaadP86KE",
-      "youtube_id": "RvQaadP86KE",
-      "youtube": "https://www.youtube.com/watch?v=RvQaadP86KE",
-      "rumble": null,
-      "x_video_url": null,
-      "x_video_poster": "https://i3.ytimg.com/vi/RvQaadP86KE/hqdefault.jpg",
-      "url": "https://okeefemediagroup.com/",
-      "image": "https://i3.ytimg.com/vi/RvQaadP86KE/hqdefault.jpg",
       "source": "YouTube \u00b7 O'Keefe Media Group"
     },
     {
@@ -563,7 +563,7 @@
       "source": "YouTube \u00b7 Susan Kokinda (Promethean Action)"
     },
     {
-      "title": "Bones of the Gods: The Hidden History of Dragons",
+      "title": "The Battle History Forgot: Rome vs. a Dragon",
       "host": "The Why Files",
       "kind": "video",
       "id": "Ry9ABV9qFQk",
