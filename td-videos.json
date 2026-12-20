@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T01:15:35.164442+00:00",
+  "updated": "2026-12-20T18:20:27.338248+00:00",
   "items": [
     {
       "title": "Alex Jones 2026-Dec-19 Saturday",
@@ -46,9 +46,9 @@
       "youtube": null,
       "rumble": "https://rumble.com/v7k79f0-the-alex-jones-show-121926-full-show-trump-says-didnt-lose-midterms-big-tec.html",
       "x_video_url": null,
-      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fwe2/96/s8/1/S/T/d/q/STdqB.OvCc-small-The-Alex-Jones-Show-121926-..jpg",
+      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fwe2/c9/s8/1/I/h/h/q/IhhqB.OvCc-small-The-Leo-Zagami-Show-121926-..jpg",
       "url": "https://rumble.com/v7k79f0-the-alex-jones-show-121926-full-show-trump-says-didnt-lose-midterms-big-tec.html",
-      "image": "https://hugh.cdn.rumble.cloud/video/fwe2/96/s8/1/S/T/d/q/STdqB.OvCc-small-The-Alex-Jones-Show-121926-..jpg",
+      "image": "https://hugh.cdn.rumble.cloud/video/fwe2/c9/s8/1/I/h/h/q/IhhqB.OvCc-small-The-Leo-Zagami-Show-121926-..jpg",
       "source": "Rumble \u00b7 Alex Jones Show"
     },
     {
@@ -60,9 +60,9 @@
       "youtube": null,
       "rumble": "https://rumble.com/v7k5h5w-the-alex-jones-show-121826-full-show-trump-shocked-epstein-act-passed-ai-ca.html",
       "x_video_url": null,
-      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fwe2/cb/s8/1/Y/H/W/p/YHWpB.OvCc-small-War-Room-121826-FULL-SHOW-G..jpg",
+      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fww1/2f/s8/1/K/y/V/p/KyVpB.OvCc-small-The-Alex-Jones-Show-121826-..jpg",
       "url": "https://rumble.com/v7k5h5w-the-alex-jones-show-121826-full-show-trump-shocked-epstein-act-passed-ai-ca.html",
-      "image": "https://hugh.cdn.rumble.cloud/video/fwe2/cb/s8/1/Y/H/W/p/YHWpB.OvCc-small-War-Room-121826-FULL-SHOW-G..jpg",
+      "image": "https://hugh.cdn.rumble.cloud/video/fww1/2f/s8/1/K/y/V/p/KyVpB.OvCc-small-The-Alex-Jones-Show-121826-..jpg",
       "source": "Rumble \u00b7 Alex Jones Show"
     },
     {
@@ -200,6 +200,20 @@
       "source": "The Blaze \u00b7 Glenn Beck Program"
     },
     {
+      "title": "I Wasn\u2019t Ready For This Comment",
+      "host": "Glenn Beck",
+      "kind": "video",
+      "id": "mij7WYB_hR4",
+      "youtube_id": "mij7WYB_hR4",
+      "youtube": "https://www.youtube.com/watch?v=mij7WYB_hR4",
+      "rumble": null,
+      "x_video_url": null,
+      "x_video_poster": "https://i2.ytimg.com/vi/mij7WYB_hR4/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=mij7WYB_hR4",
+      "image": "https://i2.ytimg.com/vi/mij7WYB_hR4/hqdefault.jpg",
+      "source": "YouTube \u00b7 Glenn Beck"
+    },
+    {
       "title": "Prepare NOW: Glenn\u2019s Top Predictions For 2027",
       "host": "Glenn Beck",
       "kind": "video",
@@ -225,20 +239,6 @@
       "x_video_poster": "https://i1.ytimg.com/vi/hdjOqwHzAPI/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=hdjOqwHzAPI",
       "image": "https://i1.ytimg.com/vi/hdjOqwHzAPI/hqdefault.jpg",
-      "source": "YouTube \u00b7 Glenn Beck"
-    },
-    {
-      "title": "Kamala Harris Reaches New Intellectual Low With THIS Policy Proposal",
-      "host": "Glenn Beck",
-      "kind": "video",
-      "id": "OnFcboBVZrY",
-      "youtube_id": "OnFcboBVZrY",
-      "youtube": "https://www.youtube.com/watch?v=OnFcboBVZrY",
-      "rumble": null,
-      "x_video_url": null,
-      "x_video_poster": "https://i4.ytimg.com/vi/OnFcboBVZrY/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=OnFcboBVZrY",
-      "image": "https://i4.ytimg.com/vi/OnFcboBVZrY/hqdefault.jpg",
       "source": "YouTube \u00b7 Glenn Beck"
     },
     {
@@ -465,6 +465,20 @@
       "source": "YouTube \u00b7 Nick Shirley"
     },
     {
+      "title": "Independent journalism means being willing to break new ground, take risks, and go the distance.",
+      "host": "James O'Keefe",
+      "kind": "video",
+      "id": "sVTvhheh81M",
+      "youtube_id": "sVTvhheh81M",
+      "youtube": "https://www.youtube.com/watch?v=sVTvhheh81M",
+      "rumble": null,
+      "x_video_url": null,
+      "x_video_poster": "https://i4.ytimg.com/vi/sVTvhheh81M/hqdefault.jpg",
+      "url": "https://okeefemediagroup.com/",
+      "image": "https://i4.ytimg.com/vi/sVTvhheh81M/hqdefault.jpg",
+      "source": "YouTube \u00b7 O'Keefe Media Group"
+    },
+    {
       "title": "BREAKING: O\u2019Keefe & Higby Announce Smoking-Gun Evidence in MN Case | AMFEST 2026",
       "host": "James O'Keefe",
       "kind": "video",
@@ -490,20 +504,6 @@
       "x_video_poster": "https://i3.ytimg.com/vi/nP5z8GIL514/hqdefault.jpg",
       "url": "https://okeefemediagroup.com/",
       "image": "https://i3.ytimg.com/vi/nP5z8GIL514/hqdefault.jpg",
-      "source": "YouTube \u00b7 O'Keefe Media Group"
-    },
-    {
-      "title": "\u201cDO NOT ALLOW FOR THEM TO CONTINUE KILLING US\u201d",
-      "host": "James O'Keefe",
-      "kind": "video",
-      "id": "WsgeMOFyUcM",
-      "youtube_id": "WsgeMOFyUcM",
-      "youtube": "https://www.youtube.com/watch?v=WsgeMOFyUcM",
-      "rumble": null,
-      "x_video_url": null,
-      "x_video_poster": "https://i4.ytimg.com/vi/WsgeMOFyUcM/hqdefault.jpg",
-      "url": "https://okeefemediagroup.com/",
-      "image": "https://i4.ytimg.com/vi/WsgeMOFyUcM/hqdefault.jpg",
       "source": "YouTube \u00b7 O'Keefe Media Group"
     },
     {
