@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T22:13:37.543664+00:00",
+  "updated": "2026-12-20T01:15:35.164442+00:00",
   "items": [
     {
       "title": "Alex Jones 2026-Dec-19 Saturday",
@@ -8,10 +8,10 @@
       "id": null,
       "youtube_id": null,
       "youtube": null,
-      "rumble": null,
-      "url": "https://archive.alexjoneslive.com/rss/20261219_Sat_Alex-Special.mp3",
+      "rumble": "https://rumble.com/v7k79f0-the-alex-jones-show-121926-full-show-trump-says-didnt-lose-midterms-big-tec.html",
+      "url": "https://www.spreaker.com/episode/alex-jones-2026-dec-19-saturday--77152346",
       "image": null,
-      "source": "Alex Jones Show (AlexJones.media)"
+      "source": "Alex Jones Show (Spreaker)"
     },
     {
       "title": "Alex Jones 2026-Dec-18 Friday",
@@ -36,6 +36,20 @@
       "url": "https://www.spreaker.com/episode/alex-jones-2026-dec-17-thursday--77120226",
       "image": null,
       "source": "Alex Jones Show (Spreaker)"
+    },
+    {
+      "title": "Trump Says Didn\u2019t Lose Midterms + Big Tech Hyping Doom",
+      "host": "Alex Jones",
+      "kind": "video",
+      "id": "v7k79f0",
+      "youtube_id": null,
+      "youtube": null,
+      "rumble": "https://rumble.com/v7k79f0-the-alex-jones-show-121926-full-show-trump-says-didnt-lose-midterms-big-tec.html",
+      "x_video_url": null,
+      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fwe2/96/s8/1/S/T/d/q/STdqB.OvCc-small-The-Alex-Jones-Show-121926-..jpg",
+      "url": "https://rumble.com/v7k79f0-the-alex-jones-show-121926-full-show-trump-says-didnt-lose-midterms-big-tec.html",
+      "image": "https://hugh.cdn.rumble.cloud/video/fwe2/96/s8/1/S/T/d/q/STdqB.OvCc-small-The-Alex-Jones-Show-121926-..jpg",
+      "source": "Rumble \u00b7 Alex Jones Show"
     },
     {
       "title": "Trump Shocked Epstein Act Passed + AI Catastrophe Weeks",
@@ -63,20 +77,6 @@
       "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fww1/4d/s8/1/O/s/B/p/OsBpB.OvCc-small-War-Room-121726-FULL-SHOW-T..jpg",
       "url": "https://rumble.com/v7k3jbu-the-alex-jones-show-121726-full-show-state-of-emergency-cyberattacks-trump-.html",
       "image": "https://hugh.cdn.rumble.cloud/video/fww1/4d/s8/1/O/s/B/p/OsBpB.OvCc-small-War-Room-121726-FULL-SHOW-T..jpg",
-      "source": "Rumble \u00b7 Alex Jones Show"
-    },
-    {
-      "title": "Stock Market Sinks + Trump Faces Epstein Deadline Tonight",
-      "host": "Alex Jones",
-      "kind": "video",
-      "id": "v7k1nzi",
-      "youtube_id": null,
-      "youtube": null,
-      "rumble": "https://rumble.com/v7k1nzi-the-alex-jones-show-121626-full-show-stock-market-sinks-trump-faces-epstein.html",
-      "x_video_url": null,
-      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fwe2/89/s8/1/W/F/g/p/WFgpB.OvCc-small-War-Room-121626-FULL-SHOW-U..jpg",
-      "url": "https://rumble.com/v7k1nzi-the-alex-jones-show-121626-full-show-stock-market-sinks-trump-faces-epstein.html",
-      "image": "https://hugh.cdn.rumble.cloud/video/fwe2/89/s8/1/W/F/g/p/WFgpB.OvCc-small-War-Room-121626-FULL-SHOW-U..jpg",
       "source": "Rumble \u00b7 Alex Jones Show"
     },
     {
@@ -423,20 +423,6 @@
       "source": "YouTube Shorts \u00b7 Nick Shirley"
     },
     {
-      "title": "Nick Shirley Stop President Trump \ud83d\ude02\ud83d\udc80",
-      "host": "Nick Shirley",
-      "kind": "video",
-      "id": "9m-6wOtRKSs",
-      "youtube_id": "9m-6wOtRKSs",
-      "youtube": "https://www.youtube.com/watch?v=9m-6wOtRKSs",
-      "rumble": null,
-      "x_video_url": null,
-      "x_video_poster": "https://i.ytimg.com/vi/9m-6wOtRKSs/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/9m-6wOtRKSs",
-      "image": "https://i.ytimg.com/vi/9m-6wOtRKSs/hqdefault.jpg",
-      "source": "YouTube Shorts \u00b7 Nick Shirley"
-    },
-    {
       "title": "Inside Canada's Deadly Billion Dollar Addiction Industry",
       "host": "Nick Shirley",
       "kind": "video",
@@ -479,6 +465,20 @@
       "source": "YouTube \u00b7 Nick Shirley"
     },
     {
+      "title": "BREAKING: O\u2019Keefe & Higby Announce Smoking-Gun Evidence in MN Case | AMFEST 2026",
+      "host": "James O'Keefe",
+      "kind": "video",
+      "id": "MFhhRb8kGfw",
+      "youtube_id": "MFhhRb8kGfw",
+      "youtube": "https://www.youtube.com/watch?v=MFhhRb8kGfw",
+      "rumble": null,
+      "x_video_url": null,
+      "x_video_poster": "https://i2.ytimg.com/vi/MFhhRb8kGfw/hqdefault.jpg",
+      "url": "https://okeefemediagroup.com/",
+      "image": "https://i2.ytimg.com/vi/MFhhRb8kGfw/hqdefault.jpg",
+      "source": "YouTube \u00b7 O'Keefe Media Group"
+    },
+    {
       "title": "Truth Without Permission: The Rise of Independent Journalism",
       "host": "James O'Keefe",
       "kind": "video",
@@ -504,20 +504,6 @@
       "x_video_poster": "https://i4.ytimg.com/vi/WsgeMOFyUcM/hqdefault.jpg",
       "url": "https://okeefemediagroup.com/",
       "image": "https://i4.ytimg.com/vi/WsgeMOFyUcM/hqdefault.jpg",
-      "source": "YouTube \u00b7 O'Keefe Media Group"
-    },
-    {
-      "title": "SPEAKING TRUTH TO POWER: OMG REPORTERS CONFRONT CAL/OSHA BOARD WITH OUR EXPLOSIVE FINDINGS",
-      "host": "James O'Keefe",
-      "kind": "video",
-      "id": "ucisKaJ3aFY",
-      "youtube_id": "ucisKaJ3aFY",
-      "youtube": "https://www.youtube.com/watch?v=ucisKaJ3aFY",
-      "rumble": null,
-      "x_video_url": null,
-      "x_video_poster": "https://i2.ytimg.com/vi/ucisKaJ3aFY/hqdefault.jpg",
-      "url": "https://okeefemediagroup.com/",
-      "image": "https://i2.ytimg.com/vi/ucisKaJ3aFY/hqdefault.jpg",
       "source": "YouTube \u00b7 O'Keefe Media Group"
     },
     {
