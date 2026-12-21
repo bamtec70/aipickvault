@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-21T01:19:18.115338+00:00",
+  "updated": "2026-12-21T18:17:58.217804+00:00",
   "items": [
+    {
+      "title": "Alex Jones 2026-Dec-20 Sunday",
+      "host": "Alex Jones",
+      "kind": "audio",
+      "id": null,
+      "youtube_id": null,
+      "youtube": null,
+      "rumble": "https://rumble.com/v7k9d8i-the-alex-jones-show-122026-full-show-joe-kent-on-dni-report-claim-states-su.html",
+      "url": "https://www.spreaker.com/episode/alex-jones-2026-dec-20-sunday--77169500",
+      "image": null,
+      "source": "Alex Jones Show (Spreaker)"
+    },
     {
       "title": "Alex Jones 2026-Dec-19 Saturday",
       "host": "Alex Jones",
@@ -26,16 +38,18 @@
       "source": "Alex Jones Show (Spreaker)"
     },
     {
-      "title": "Alex Jones 2026-Dec-17 Thursday",
+      "title": "Joe Kent On DNI Report Claim + States Sue DOJ On Epstein",
       "host": "Alex Jones",
-      "kind": "audio",
-      "id": null,
+      "kind": "video",
+      "id": "v7k9d8i",
       "youtube_id": null,
       "youtube": null,
-      "rumble": "https://rumble.com/v7k3jbu-the-alex-jones-show-121726-full-show-state-of-emergency-cyberattacks-trump-.html",
-      "url": "https://www.spreaker.com/episode/alex-jones-2026-dec-17-thursday--77120226",
-      "image": null,
-      "source": "Alex Jones Show (Spreaker)"
+      "rumble": "https://rumble.com/v7k9d8i-the-alex-jones-show-122026-full-show-joe-kent-on-dni-report-claim-states-su.html",
+      "x_video_url": null,
+      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fwe2/c4/s8/1/8/E/D/q/8EDqB.OvCc-small-Sunday-Night-Live-122026-FU..jpg",
+      "url": "https://rumble.com/v7k9d8i-the-alex-jones-show-122026-full-show-joe-kent-on-dni-report-claim-states-su.html",
+      "image": "https://hugh.cdn.rumble.cloud/video/fwe2/c4/s8/1/8/E/D/q/8EDqB.OvCc-small-Sunday-Night-Live-122026-FU..jpg",
+      "source": "Rumble \u00b7 Alex Jones Show"
     },
     {
       "title": "Trump Says Didn\u2019t Lose Midterms + Big Tech Hyping Doom",
@@ -60,23 +74,9 @@
       "youtube": null,
       "rumble": "https://rumble.com/v7k5h5w-the-alex-jones-show-121826-full-show-trump-shocked-epstein-act-passed-ai-ca.html",
       "x_video_url": null,
-      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fww1/2f/s8/1/K/y/V/p/KyVpB.OvCc-small-The-Alex-Jones-Show-121826-..jpg",
+      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fwe2/cb/s8/1/Y/H/W/p/YHWpB.OvCc-small-War-Room-121826-FULL-SHOW-G..jpg",
       "url": "https://rumble.com/v7k5h5w-the-alex-jones-show-121826-full-show-trump-shocked-epstein-act-passed-ai-ca.html",
-      "image": "https://hugh.cdn.rumble.cloud/video/fww1/2f/s8/1/K/y/V/p/KyVpB.OvCc-small-The-Alex-Jones-Show-121826-..jpg",
-      "source": "Rumble \u00b7 Alex Jones Show"
-    },
-    {
-      "title": "State Of Emergency Cyberattacks + Trump Blocks Epstein",
-      "host": "Alex Jones",
-      "kind": "video",
-      "id": "v7k3jbu",
-      "youtube_id": null,
-      "youtube": null,
-      "rumble": "https://rumble.com/v7k3jbu-the-alex-jones-show-121726-full-show-state-of-emergency-cyberattacks-trump-.html",
-      "x_video_url": null,
-      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fww1/4d/s8/1/O/s/B/p/OsBpB.OvCc-small-War-Room-121726-FULL-SHOW-T..jpg",
-      "url": "https://rumble.com/v7k3jbu-the-alex-jones-show-121726-full-show-state-of-emergency-cyberattacks-trump-.html",
-      "image": "https://hugh.cdn.rumble.cloud/video/fww1/4d/s8/1/O/s/B/p/OsBpB.OvCc-small-War-Room-121726-FULL-SHOW-T..jpg",
+      "image": "https://hugh.cdn.rumble.cloud/video/fwe2/cb/s8/1/Y/H/W/p/YHWpB.OvCc-small-War-Room-121826-FULL-SHOW-G..jpg",
       "source": "Rumble \u00b7 Alex Jones Show"
     },
     {
@@ -242,6 +242,18 @@
       "source": "YouTube \u00b7 Glenn Beck"
     },
     {
+      "title": "#367 Taylor Sheridan - Yellowstone Director: \u201cI\u2019m Never Compromising Again\u201d",
+      "host": "Shawn Ryan",
+      "kind": "audio",
+      "id": null,
+      "youtube_id": null,
+      "youtube": null,
+      "rumble": null,
+      "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pdrl.fm/55dc8e/pscrb.fm/rss/p/mgln.ai/e/433/www.claritaspod.com/measure/arttrk.com/p/QCDM1/traffic.megaphone.fm/QCD3914749314.mp3",
+      "image": null,
+      "source": "The Shawn Ryan Show"
+    },
+    {
       "title": "The Book of Exodus",
       "host": "Shawn Ryan",
       "kind": "audio",
@@ -263,18 +275,6 @@
       "rumble": null,
       "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pdrl.fm/55dc8e/pscrb.fm/rss/p/mgln.ai/e/433/www.claritaspod.com/measure/arttrk.com/p/QCDM1/traffic.megaphone.fm/QCD1208211399.mp3",
       "image": "https://i2.ytimg.com/vi/EdoCxDlP1rM/hqdefault.jpg",
-      "source": "The Shawn Ryan Show"
-    },
-    {
-      "title": "#364 Alex White - NSA Engineer's Account of Snowden and the Biggest Leak in US History",
-      "host": "Shawn Ryan",
-      "kind": "audio",
-      "id": null,
-      "youtube_id": null,
-      "youtube": null,
-      "rumble": null,
-      "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pdrl.fm/55dc8e/pscrb.fm/rss/p/mgln.ai/e/433/www.claritaspod.com/measure/arttrk.com/p/QCDM1/traffic.megaphone.fm/QCD3384500823.mp3",
-      "image": "https://i2.ytimg.com/vi/Yb2y2oRFJcE/hqdefault.jpg",
       "source": "The Shawn Ryan Show"
     },
     {
@@ -423,20 +423,6 @@
       "source": "YouTube Shorts \u00b7 Nick Shirley"
     },
     {
-      "title": "2nd POV: Nick Shirley Stops President Trump",
-      "host": "Nick Shirley",
-      "kind": "video",
-      "id": "eQuppChgn-E",
-      "youtube_id": "eQuppChgn-E",
-      "youtube": "https://www.youtube.com/watch?v=eQuppChgn-E",
-      "rumble": null,
-      "x_video_url": null,
-      "x_video_poster": "https://i.ytimg.com/vi/eQuppChgn-E/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/eQuppChgn-E",
-      "image": "https://i.ytimg.com/vi/eQuppChgn-E/hqdefault.jpg",
-      "source": "YouTube Shorts \u00b7 Nick Shirley"
-    },
-    {
       "title": "Inside Canada's Deadly Billion Dollar Addiction Industry",
       "host": "Nick Shirley",
       "kind": "video",
@@ -563,6 +549,20 @@
       "source": "YouTube \u00b7 Susan Kokinda (Promethean Action)"
     },
     {
+      "title": "From Lost Civilizations to Quantum Physics, He Has Answers | Joe Scott",
+      "host": "The Why Files",
+      "kind": "video",
+      "id": "ViK4pgFBFcE",
+      "youtube_id": "ViK4pgFBFcE",
+      "youtube": "https://www.youtube.com/watch?v=ViK4pgFBFcE",
+      "rumble": null,
+      "x_video_url": null,
+      "x_video_poster": "https://i3.ytimg.com/vi/ViK4pgFBFcE/hqdefault.jpg",
+      "url": "https://www.youtube.com/@TheWhyFiles",
+      "image": "https://i3.ytimg.com/vi/ViK4pgFBFcE/hqdefault.jpg",
+      "source": "YouTube \u00b7 The Why Files"
+    },
+    {
       "title": "The Battle History Forgot: Rome vs. a Dragon",
       "host": "The Why Files",
       "kind": "video",
@@ -588,20 +588,6 @@
       "x_video_poster": "https://i2.ytimg.com/vi/ews3L8Y6DwU/hqdefault.jpg",
       "url": "https://www.youtube.com/@TheWhyFiles",
       "image": "https://i2.ytimg.com/vi/ews3L8Y6DwU/hqdefault.jpg",
-      "source": "YouTube \u00b7 The Why Files"
-    },
-    {
-      "title": "After Files Live Stream! Mall World and the GATE Program",
-      "host": "The Why Files",
-      "kind": "video",
-      "id": "fq-kGlaVagQ",
-      "youtube_id": "fq-kGlaVagQ",
-      "youtube": "https://www.youtube.com/watch?v=fq-kGlaVagQ",
-      "rumble": null,
-      "x_video_url": null,
-      "x_video_poster": "https://i3.ytimg.com/vi/fq-kGlaVagQ/hqdefault.jpg",
-      "url": "https://www.youtube.com/@TheWhyFiles",
-      "image": "https://i3.ytimg.com/vi/fq-kGlaVagQ/hqdefault.jpg",
       "source": "YouTube \u00b7 The Why Files"
     }
   ]
