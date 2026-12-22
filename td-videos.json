@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-21T18:17:58.217804+00:00",
+  "updated": "2026-12-22T01:23:32.316175+00:00",
   "items": [
+    {
+      "title": "Alex Jones 2026-Dec-21 Monday",
+      "host": "Alex Jones",
+      "kind": "audio",
+      "id": null,
+      "youtube_id": null,
+      "youtube": null,
+      "rumble": "https://rumble.com/v7kb6s2-the-alex-jones-show-122126-full-show-trump-faces-impeachment-openai-funding.html",
+      "url": "https://www.spreaker.com/episode/alex-jones-2026-dec-21-monday--77182020",
+      "image": null,
+      "source": "Alex Jones Show (Spreaker)"
+    },
     {
       "title": "Alex Jones 2026-Dec-20 Sunday",
       "host": "Alex Jones",
@@ -26,16 +38,18 @@
       "source": "Alex Jones Show (Spreaker)"
     },
     {
-      "title": "Alex Jones 2026-Dec-18 Friday",
+      "title": "Trump Faces Impeachment + OpenAI Funding AI Control Grid",
       "host": "Alex Jones",
-      "kind": "audio",
-      "id": null,
+      "kind": "video",
+      "id": "v7kb6s2",
       "youtube_id": null,
       "youtube": null,
-      "rumble": "https://rumble.com/v7k5h5w-the-alex-jones-show-121826-full-show-trump-shocked-epstein-act-passed-ai-ca.html",
-      "url": "https://www.spreaker.com/episode/alex-jones-2026-dec-18-friday--77140369",
-      "image": null,
-      "source": "Alex Jones Show (Spreaker)"
+      "rumble": "https://rumble.com/v7kb6s2-the-alex-jones-show-122126-full-show-trump-faces-impeachment-openai-funding.html",
+      "x_video_url": null,
+      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fwe2/88/s8/1/s/C/W/q/sCWqB.OvCc-small-The-Alex-Jones-Show-122126-..jpg",
+      "url": "https://rumble.com/v7kb6s2-the-alex-jones-show-122126-full-show-trump-faces-impeachment-openai-funding.html",
+      "image": "https://hugh.cdn.rumble.cloud/video/fwe2/88/s8/1/s/C/W/q/sCWqB.OvCc-small-The-Alex-Jones-Show-122126-..jpg",
+      "source": "Rumble \u00b7 Alex Jones Show"
     },
     {
       "title": "Joe Kent On DNI Report Claim + States Sue DOJ On Epstein",
@@ -66,18 +80,16 @@
       "source": "Rumble \u00b7 Alex Jones Show"
     },
     {
-      "title": "Trump Shocked Epstein Act Passed + AI Catastrophe Weeks",
-      "host": "Alex Jones",
-      "kind": "video",
-      "id": "v7k5h5w",
+      "title": "What Trump\u2019s Cryptic Election Interference Message Could Mean | Guest Host: Chris Salcedo | 12/21/26",
+      "host": "Glenn Beck",
+      "kind": "audio",
+      "id": null,
       "youtube_id": null,
       "youtube": null,
-      "rumble": "https://rumble.com/v7k5h5w-the-alex-jones-show-121826-full-show-trump-shocked-epstein-act-passed-ai-ca.html",
-      "x_video_url": null,
-      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fwe2/cb/s8/1/Y/H/W/p/YHWpB.OvCc-small-War-Room-121826-FULL-SHOW-G..jpg",
-      "url": "https://rumble.com/v7k5h5w-the-alex-jones-show-121826-full-show-trump-shocked-epstein-act-passed-ai-ca.html",
-      "image": "https://hugh.cdn.rumble.cloud/video/fwe2/cb/s8/1/Y/H/W/p/YHWpB.OvCc-small-War-Room-121826-FULL-SHOW-G..jpg",
-      "source": "Rumble \u00b7 Alex Jones Show"
+      "rumble": null,
+      "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pfx.vpixl.com/4V6da/arttrk.com/p/BLZM1/verifi.podscribe.com/rss/p/mgln.ai/e/285/pscrb.fm/rss/p/prfx.byspotify.com/e/claritaspod.com/measure/traffic.megaphone.fm/BMDC1909250107.mp3",
+      "image": null,
+      "source": "The Glenn Beck Program"
     },
     {
       "title": "Ep 294 | Buckle Up: Glenn\u2019s Top Predictions For 2027 | The Glenn Beck Podcast",
@@ -100,18 +112,6 @@
       "youtube": null,
       "rumble": null,
       "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pfx.vpixl.com/4V6da/arttrk.com/p/BLZM1/verifi.podscribe.com/rss/p/mgln.ai/e/285/pscrb.fm/rss/p/prfx.byspotify.com/e/claritaspod.com/measure/traffic.megaphone.fm/BMDC7363687476.mp3",
-      "image": null,
-      "source": "The Glenn Beck Program"
-    },
-    {
-      "title": "FISA Extension: Both Parties Just Agreed to Violate Your Rights | 12/17/26",
-      "host": "Glenn Beck",
-      "kind": "audio",
-      "id": null,
-      "youtube_id": null,
-      "youtube": null,
-      "rumble": null,
-      "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pfx.vpixl.com/4V6da/arttrk.com/p/BLZM1/verifi.podscribe.com/rss/p/mgln.ai/e/285/pscrb.fm/rss/p/prfx.byspotify.com/e/claritaspod.com/measure/traffic.megaphone.fm/BMDC1420915934.mp3",
       "image": null,
       "source": "The Glenn Beck Program"
     },
@@ -200,6 +200,34 @@
       "source": "The Blaze \u00b7 Glenn Beck Program"
     },
     {
+      "title": "You\u2019re Not Alone In This\u2026",
+      "host": "Glenn Beck",
+      "kind": "video",
+      "id": "B1Zq_QZ5KmU",
+      "youtube_id": "B1Zq_QZ5KmU",
+      "youtube": "https://www.youtube.com/watch?v=B1Zq_QZ5KmU",
+      "rumble": null,
+      "x_video_url": null,
+      "x_video_poster": "https://i3.ytimg.com/vi/B1Zq_QZ5KmU/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=B1Zq_QZ5KmU",
+      "image": "https://i3.ytimg.com/vi/B1Zq_QZ5KmU/hqdefault.jpg",
+      "source": "YouTube \u00b7 Glenn Beck"
+    },
+    {
+      "title": "California Just Passed The Dumbest Law Ever\u2026",
+      "host": "Glenn Beck",
+      "kind": "video",
+      "id": "q8SfhRnG-bw",
+      "youtube_id": "q8SfhRnG-bw",
+      "youtube": "https://www.youtube.com/watch?v=q8SfhRnG-bw",
+      "rumble": null,
+      "x_video_url": null,
+      "x_video_poster": "https://i2.ytimg.com/vi/q8SfhRnG-bw/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=q8SfhRnG-bw",
+      "image": "https://i2.ytimg.com/vi/q8SfhRnG-bw/hqdefault.jpg",
+      "source": "YouTube \u00b7 Glenn Beck"
+    },
+    {
       "title": "I Wasn\u2019t Ready For This Comment",
       "host": "Glenn Beck",
       "kind": "video",
@@ -214,34 +242,6 @@
       "source": "YouTube \u00b7 Glenn Beck"
     },
     {
-      "title": "Prepare NOW: Glenn\u2019s Top Predictions For 2027",
-      "host": "Glenn Beck",
-      "kind": "video",
-      "id": "f0b0-EcsEqI",
-      "youtube_id": "f0b0-EcsEqI",
-      "youtube": "https://www.youtube.com/watch?v=f0b0-EcsEqI",
-      "rumble": null,
-      "x_video_url": null,
-      "x_video_poster": "https://i3.ytimg.com/vi/f0b0-EcsEqI/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=f0b0-EcsEqI",
-      "image": "https://i3.ytimg.com/vi/f0b0-EcsEqI/hqdefault.jpg",
-      "source": "YouTube \u00b7 Glenn Beck"
-    },
-    {
-      "title": "Agree With Him Or Not, THIS Is Why Trump Vetoed the Epstein Bill",
-      "host": "Glenn Beck",
-      "kind": "video",
-      "id": "hdjOqwHzAPI",
-      "youtube_id": "hdjOqwHzAPI",
-      "youtube": "https://www.youtube.com/watch?v=hdjOqwHzAPI",
-      "rumble": null,
-      "x_video_url": null,
-      "x_video_poster": "https://i1.ytimg.com/vi/hdjOqwHzAPI/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=hdjOqwHzAPI",
-      "image": "https://i1.ytimg.com/vi/hdjOqwHzAPI/hqdefault.jpg",
-      "source": "YouTube \u00b7 Glenn Beck"
-    },
-    {
       "title": "#367 Taylor Sheridan - Yellowstone Director: \u201cI\u2019m Never Compromising Again\u201d",
       "host": "Shawn Ryan",
       "kind": "audio",
@@ -250,7 +250,7 @@
       "youtube": null,
       "rumble": null,
       "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pdrl.fm/55dc8e/pscrb.fm/rss/p/mgln.ai/e/433/www.claritaspod.com/measure/arttrk.com/p/QCDM1/traffic.megaphone.fm/QCD3914749314.mp3",
-      "image": null,
+      "image": "https://i1.ytimg.com/vi/DoznWzff4vg/hqdefault.jpg",
       "source": "The Shawn Ryan Show"
     },
     {
@@ -278,6 +278,20 @@
       "source": "The Shawn Ryan Show"
     },
     {
+      "title": "SRS #367 Taylor Sheridan - Yellowstone Director: \u201cI\u2019m Never Compromising Again\u201d",
+      "host": "Shawn Ryan",
+      "kind": "video",
+      "id": "H5vbd-BMEYQ",
+      "youtube_id": "H5vbd-BMEYQ",
+      "youtube": "https://www.youtube.com/watch?v=H5vbd-BMEYQ",
+      "rumble": null,
+      "x_video_url": null,
+      "x_video_poster": "http://shawnryanshow.com/cdn/shop/articles/Taylor_Sheridan_Cover-Website.jpg?v=1797617046",
+      "url": "https://shawnryanshow.com/blogs/the-shawn-ryan-show/srs-367-taylor-sheridan-yellowstone-director-i-m-never-compromising-again",
+      "image": "http://shawnryanshow.com/cdn/shop/articles/Taylor_Sheridan_Cover-Website.jpg?v=1797617046",
+      "source": "Shawn Ryan Show \u00b7 full episode"
+    },
+    {
       "title": "SRS #365 Kyle Vowinkel - Inside America\u2019s Most Elite Law Enforcement Unit: FBI HRT",
       "host": "Shawn Ryan",
       "kind": "video",
@@ -303,20 +317,6 @@
       "x_video_poster": "http://shawnryanshow.com/cdn/shop/articles/Alex_White_Cover-Website.jpg?v=1796773932",
       "url": "https://shawnryanshow.com/blogs/the-shawn-ryan-show/srs-364-alex-white-nsa-engineers-account-of-snowden-and-the-biggest-leak-in-us-history",
       "image": "http://shawnryanshow.com/cdn/shop/articles/Alex_White_Cover-Website.jpg?v=1796773932",
-      "source": "Shawn Ryan Show \u00b7 full episode"
-    },
-    {
-      "title": "SRS #363 Johnny Chang - Wah Ching Gang Member on 13 Years in Prison and Preaching on Death Row",
-      "host": "Shawn Ryan",
-      "kind": "video",
-      "id": "bgtArBJXPcQ",
-      "youtube_id": "bgtArBJXPcQ",
-      "youtube": "https://www.youtube.com/watch?v=bgtArBJXPcQ",
-      "rumble": null,
-      "x_video_url": null,
-      "x_video_poster": "http://shawnryanshow.com/cdn/shop/articles/Johnny_Chang_Cover-Website.jpg?v=1796422704",
-      "url": "https://shawnryanshow.com/blogs/the-shawn-ryan-show/srs-363-johnny-chang-wah-ching-gang-member-on-13-years-in-prison-and-preaching-on-death-row",
-      "image": "http://shawnryanshow.com/cdn/shop/articles/Johnny_Chang_Cover-Website.jpg?v=1796422704",
       "source": "Shawn Ryan Show \u00b7 full episode"
     },
     {
@@ -465,6 +465,34 @@
       "source": "YouTube \u00b7 Nick Shirley"
     },
     {
+      "title": "LISTEN: Courage is contagious.",
+      "host": "James O'Keefe",
+      "kind": "video",
+      "id": "PWWrwNS9Z2k",
+      "youtube_id": "PWWrwNS9Z2k",
+      "youtube": "https://www.youtube.com/watch?v=PWWrwNS9Z2k",
+      "rumble": null,
+      "x_video_url": null,
+      "x_video_poster": "https://i1.ytimg.com/vi/PWWrwNS9Z2k/hqdefault.jpg",
+      "url": "https://okeefemediagroup.com/",
+      "image": "https://i1.ytimg.com/vi/PWWrwNS9Z2k/hqdefault.jpg",
+      "source": "YouTube \u00b7 O'Keefe Media Group"
+    },
+    {
+      "title": "WATCH: FULL AMERICAFEST 2026 PANEL",
+      "host": "James O'Keefe",
+      "kind": "video",
+      "id": "p3zUYSHTx0s",
+      "youtube_id": "p3zUYSHTx0s",
+      "youtube": "https://www.youtube.com/watch?v=p3zUYSHTx0s",
+      "rumble": null,
+      "x_video_url": null,
+      "x_video_poster": "https://i1.ytimg.com/vi/p3zUYSHTx0s/hqdefault.jpg",
+      "url": "https://okeefemediagroup.com/",
+      "image": "https://i1.ytimg.com/vi/p3zUYSHTx0s/hqdefault.jpg",
+      "source": "YouTube \u00b7 O'Keefe Media Group"
+    },
+    {
       "title": "Independent journalism means being willing to break new ground, take risks, and go the distance.",
       "host": "James O'Keefe",
       "kind": "video",
@@ -479,32 +507,18 @@
       "source": "YouTube \u00b7 O'Keefe Media Group"
     },
     {
-      "title": "BREAKING: O\u2019Keefe & Higby Announce Smoking-Gun Evidence in MN Case | AMFEST 2026",
-      "host": "James O'Keefe",
+      "title": "I Was in the Room: What They Tried to Silence at AmFest",
+      "host": "Susan Kokinda",
       "kind": "video",
-      "id": "MFhhRb8kGfw",
-      "youtube_id": "MFhhRb8kGfw",
-      "youtube": "https://www.youtube.com/watch?v=MFhhRb8kGfw",
+      "id": "7yycTtSLPhg",
+      "youtube_id": "7yycTtSLPhg",
+      "youtube": "https://www.youtube.com/watch?v=7yycTtSLPhg",
       "rumble": null,
       "x_video_url": null,
-      "x_video_poster": "https://i2.ytimg.com/vi/MFhhRb8kGfw/hqdefault.jpg",
-      "url": "https://okeefemediagroup.com/",
-      "image": "https://i2.ytimg.com/vi/MFhhRb8kGfw/hqdefault.jpg",
-      "source": "YouTube \u00b7 O'Keefe Media Group"
-    },
-    {
-      "title": "Truth Without Permission: The Rise of Independent Journalism",
-      "host": "James O'Keefe",
-      "kind": "video",
-      "id": "nP5z8GIL514",
-      "youtube_id": "nP5z8GIL514",
-      "youtube": "https://www.youtube.com/watch?v=nP5z8GIL514",
-      "rumble": null,
-      "x_video_url": null,
-      "x_video_poster": "https://i3.ytimg.com/vi/nP5z8GIL514/hqdefault.jpg",
-      "url": "https://okeefemediagroup.com/",
-      "image": "https://i3.ytimg.com/vi/nP5z8GIL514/hqdefault.jpg",
-      "source": "YouTube \u00b7 O'Keefe Media Group"
+      "x_video_poster": "https://i4.ytimg.com/vi/7yycTtSLPhg/hqdefault.jpg",
+      "url": "https://www.prometheanaction.com/",
+      "image": "https://i4.ytimg.com/vi/7yycTtSLPhg/hqdefault.jpg",
+      "source": "YouTube \u00b7 Susan Kokinda (Promethean Action)"
     },
     {
       "title": "The Senate Tries to Kill Nvidia; They're Covering Up for the UK and Taiwan",
@@ -532,20 +546,6 @@
       "x_video_poster": "https://i4.ytimg.com/vi/oeClRIP2xXQ/hqdefault.jpg",
       "url": "https://www.prometheanaction.com/",
       "image": "https://i4.ytimg.com/vi/oeClRIP2xXQ/hqdefault.jpg",
-      "source": "YouTube \u00b7 Susan Kokinda (Promethean Action)"
-    },
-    {
-      "title": "\ud83d\udd34 They Think It's Over When Trump Leaves: Vance Derangement Syndrome",
-      "host": "Susan Kokinda",
-      "kind": "video",
-      "id": "VsZ8hkF5O1Y",
-      "youtube_id": "VsZ8hkF5O1Y",
-      "youtube": "https://www.youtube.com/watch?v=VsZ8hkF5O1Y",
-      "rumble": null,
-      "x_video_url": null,
-      "x_video_poster": "https://i3.ytimg.com/vi/VsZ8hkF5O1Y/hqdefault.jpg",
-      "url": "https://www.prometheanaction.com/",
-      "image": "https://i3.ytimg.com/vi/VsZ8hkF5O1Y/hqdefault.jpg",
       "source": "YouTube \u00b7 Susan Kokinda (Promethean Action)"
     },
     {
