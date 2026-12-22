@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T16:37:06.614824+00:00",
+  "updated": "2026-12-22T18:17:42.442427+00:00",
   "items": [
     {
       "title": "Alex Jones 2026-Dec-21 Monday",
@@ -320,6 +320,17 @@
       "source": "Shawn Ryan Show \u00b7 full episode"
     },
     {
+      "title": "#2600 - Matt McCusker",
+      "host": "Joe Rogan",
+      "kind": "video",
+      "id": "PRnW9EGr7Rk",
+      "youtube_id": "PRnW9EGr7Rk",
+      "youtube": "https://www.youtube.com/watch?v=PRnW9EGr7Rk",
+      "url": "https://traffic.megaphone.fm/GLT7726486199.mp3",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/67424ec4-fdb1-11f1-a69b-7f8895deb00e/image/fc600af9503baa93962c9a16a13dbc41.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "source": "The Joe Rogan Experience"
+    },
+    {
       "title": "#2599 - Lucy Biggers",
       "host": "Joe Rogan",
       "kind": "video",
@@ -342,15 +353,18 @@
       "source": "The Joe Rogan Experience"
     },
     {
-      "title": "#2597 - Timothy Alberino",
+      "title": "Joe Rogan Experience #2600 - Matt McCusker",
       "host": "Joe Rogan",
       "kind": "video",
-      "id": "N89O4mRcFa0",
-      "youtube_id": "N89O4mRcFa0",
-      "youtube": "https://www.youtube.com/watch?v=N89O4mRcFa0",
-      "url": "https://traffic.megaphone.fm/GLT3401464324.mp3",
-      "image": "https://i.ytimg.com/vi/N89O4mRcFa0/hqdefault.jpg",
-      "source": "The Joe Rogan Experience"
+      "id": "PRnW9EGr7Rk",
+      "youtube_id": "PRnW9EGr7Rk",
+      "youtube": "https://www.youtube.com/watch?v=PRnW9EGr7Rk",
+      "rumble": null,
+      "x_video_url": null,
+      "x_video_poster": "https://i1.ytimg.com/vi/PRnW9EGr7Rk/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=PRnW9EGr7Rk",
+      "image": "https://i1.ytimg.com/vi/PRnW9EGr7Rk/hqdefault.jpg",
+      "source": "YouTube \u00b7 Joe Rogan Experience"
     },
     {
       "title": "Joe Rogan Experience #2599 - Lucy Biggers",
@@ -378,20 +392,6 @@
       "x_video_poster": "https://i1.ytimg.com/vi/0TmGbz-qYeo/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=0TmGbz-qYeo",
       "image": "https://i1.ytimg.com/vi/0TmGbz-qYeo/hqdefault.jpg",
-      "source": "YouTube \u00b7 Joe Rogan Experience"
-    },
-    {
-      "title": "Joe Rogan Experience #2597 - Timothy Alberino",
-      "host": "Joe Rogan",
-      "kind": "video",
-      "id": "N89O4mRcFa0",
-      "youtube_id": "N89O4mRcFa0",
-      "youtube": "https://www.youtube.com/watch?v=N89O4mRcFa0",
-      "rumble": null,
-      "x_video_url": null,
-      "x_video_poster": "https://i3.ytimg.com/vi/N89O4mRcFa0/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=N89O4mRcFa0",
-      "image": "https://i3.ytimg.com/vi/N89O4mRcFa0/hqdefault.jpg",
       "source": "YouTube \u00b7 Joe Rogan Experience"
     },
     {
