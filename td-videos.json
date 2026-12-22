@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T03:20:47.217706+00:00",
+  "updated": "2026-12-22T16:37:06.614824+00:00",
   "items": [
     {
       "title": "Alex Jones 2026-Dec-21 Monday",
@@ -46,9 +46,9 @@
       "youtube": null,
       "rumble": "https://rumble.com/v7kb6s2-the-alex-jones-show-122126-full-show-trump-faces-impeachment-openai-funding.html",
       "x_video_url": null,
-      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fwe2/ef/s8/1/K/e/0/q/Ke0qB.OvCc-small-War-Room-122126-FULL-SHOW-N..jpg",
+      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fwe2/0b/s8/1/E/5/0/q/E50qB.OvCc-small-Nicolas-Hulscher-On-Bill-Ga..jpg",
       "url": "https://rumble.com/v7kb6s2-the-alex-jones-show-122126-full-show-trump-faces-impeachment-openai-funding.html",
-      "image": "https://hugh.cdn.rumble.cloud/video/fwe2/ef/s8/1/K/e/0/q/Ke0qB.OvCc-small-War-Room-122126-FULL-SHOW-N..jpg",
+      "image": "https://hugh.cdn.rumble.cloud/video/fwe2/0b/s8/1/E/5/0/q/E50qB.OvCc-small-Nicolas-Hulscher-On-Bill-Ga..jpg",
       "source": "Rumble \u00b7 Alex Jones Show"
     },
     {
@@ -465,6 +465,20 @@
       "source": "YouTube \u00b7 Nick Shirley"
     },
     {
+      "title": "Anthony Rubin (Re-Release) | My Price is My Life with James O\u2019Keefe",
+      "host": "James O'Keefe",
+      "kind": "video",
+      "id": "W5AUUVH75SA",
+      "youtube_id": "W5AUUVH75SA",
+      "youtube": "https://www.youtube.com/watch?v=W5AUUVH75SA",
+      "rumble": null,
+      "x_video_url": null,
+      "x_video_poster": "https://i4.ytimg.com/vi/W5AUUVH75SA/hqdefault.jpg",
+      "url": "https://okeefemediagroup.com/",
+      "image": "https://i4.ytimg.com/vi/W5AUUVH75SA/hqdefault.jpg",
+      "source": "YouTube \u00b7 O'Keefe Media Group"
+    },
+    {
       "title": "LISTEN: Courage is contagious.",
       "host": "James O'Keefe",
       "kind": "video",
@@ -490,20 +504,6 @@
       "x_video_poster": "https://i1.ytimg.com/vi/p3zUYSHTx0s/hqdefault.jpg",
       "url": "https://okeefemediagroup.com/",
       "image": "https://i1.ytimg.com/vi/p3zUYSHTx0s/hqdefault.jpg",
-      "source": "YouTube \u00b7 O'Keefe Media Group"
-    },
-    {
-      "title": "Independent journalism means being willing to break new ground, take risks, and go the distance.",
-      "host": "James O'Keefe",
-      "kind": "video",
-      "id": "sVTvhheh81M",
-      "youtube_id": "sVTvhheh81M",
-      "youtube": "https://www.youtube.com/watch?v=sVTvhheh81M",
-      "rumble": null,
-      "x_video_url": null,
-      "x_video_poster": "https://i4.ytimg.com/vi/sVTvhheh81M/hqdefault.jpg",
-      "url": "https://okeefemediagroup.com/",
-      "image": "https://i4.ytimg.com/vi/sVTvhheh81M/hqdefault.jpg",
       "source": "YouTube \u00b7 O'Keefe Media Group"
     },
     {
@@ -549,7 +549,7 @@
       "source": "YouTube \u00b7 Susan Kokinda (Promethean Action)"
     },
     {
-      "title": "From Lost Civilizations to Quantum Physics, He Has Answers | Joe Scott",
+      "title": "Ghost Hunting, Bigfoot, and D\u00e9j\u00e0 Vu | Joe Scott",
       "host": "The Why Files",
       "kind": "video",
       "id": "ViK4pgFBFcE",
