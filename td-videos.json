@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-24T18:18:35.038734+00:00",
+  "updated": "2026-12-24T23:28:10.647808+00:00",
   "items": [
+    {
+      "title": "Alex Jones 2026-Dec-24 Thursday",
+      "host": "Alex Jones",
+      "kind": "audio",
+      "id": null,
+      "youtube_id": null,
+      "youtube": null,
+      "rumble": "https://rumble.com/v7khd9m-the-alex-jones-show-122426-full-showrbcyber-crisis-australia-banks-hit-altm.html",
+      "url": "https://www.spreaker.com/episode/alex-jones-2026-dec-24-thursday--77238085",
+      "image": null,
+      "source": "Alex Jones Show (Spreaker)"
+    },
     {
       "title": "Alex Jones 2026-Dec-23 Wednesday",
       "host": "Alex Jones",
@@ -26,16 +38,18 @@
       "source": "Alex Jones Show (Spreaker)"
     },
     {
-      "title": "Alex Jones 2026-Dec-21 Monday",
+      "title": "(RB)\u2013Cyber Crisis Australia Banks Hit+Altman Says AI Smarter",
       "host": "Alex Jones",
-      "kind": "audio",
-      "id": null,
+      "kind": "video",
+      "id": "v7khd9m",
       "youtube_id": null,
       "youtube": null,
-      "rumble": "https://rumble.com/v7kbi0s-full-alex-jones-show-122126.html",
-      "url": "https://www.spreaker.com/episode/alex-jones-2026-dec-21-monday--77182020",
-      "image": null,
-      "source": "Alex Jones Show (Spreaker)"
+      "rumble": "https://rumble.com/v7khd9m-the-alex-jones-show-122426-full-showrbcyber-crisis-australia-banks-hit-altm.html",
+      "x_video_url": null,
+      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fwe2/36/s8/1/Q/1/2/r/Q12rB.OvCc-small-The-Alex-Jones-Show-122426-..jpg",
+      "url": "https://rumble.com/v7khd9m-the-alex-jones-show-122426-full-showrbcyber-crisis-australia-banks-hit-altm.html",
+      "image": "https://hugh.cdn.rumble.cloud/video/fwe2/36/s8/1/Q/1/2/r/Q12rB.OvCc-small-The-Alex-Jones-Show-122426-..jpg",
+      "source": "Rumble \u00b7 Alex Jones Show"
     },
     {
       "title": "Alex Jones 2026-Dec-23 Wednesday",
@@ -63,20 +77,6 @@
       "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fwe2/78/s8/1/Q/V/k/r/QVkrB.OvCc-small-New-American-Journal-122226..jpg",
       "url": "https://rumble.com/v7kd824-the-alex-jones-show-122226-full-show-trump-threatens-pull-out-nato-ai-apoca.html",
       "image": "https://hugh.cdn.rumble.cloud/video/fwe2/78/s8/1/Q/V/k/r/QVkrB.OvCc-small-New-American-Journal-122226..jpg",
-      "source": "Rumble \u00b7 Alex Jones Show"
-    },
-    {
-      "title": "Alex Jones 2026-Dec-21 Monday",
-      "host": "Alex Jones",
-      "kind": "video",
-      "id": "v7kbi0s",
-      "youtube_id": null,
-      "youtube": null,
-      "rumble": "https://rumble.com/v7kbi0s-full-alex-jones-show-122126.html",
-      "x_video_url": null,
-      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fww1/27/s8/1/a/e/c/r/aecrB.OvCc-small-WATCH-ISRAEL-BOILS-OVER..jpg",
-      "url": "https://rumble.com/v7kbi0s-full-alex-jones-show-122126.html",
-      "image": "https://hugh.cdn.rumble.cloud/video/fww1/27/s8/1/a/e/c/r/aecrB.OvCc-small-WATCH-ISRAEL-BOILS-OVER..jpg",
       "source": "Rumble \u00b7 Alex Jones Show"
     },
     {
@@ -395,6 +395,20 @@
       "source": "YouTube \u00b7 Joe Rogan Experience"
     },
     {
+      "title": "Asking a Canadian if Welfare Can Buy Fentanyl",
+      "host": "Nick Shirley",
+      "kind": "video",
+      "id": "qQs6AX6X1rs",
+      "youtube_id": "qQs6AX6X1rs",
+      "youtube": "https://www.youtube.com/watch?v=qQs6AX6X1rs",
+      "rumble": null,
+      "x_video_url": null,
+      "x_video_poster": "https://i.ytimg.com/vi/qQs6AX6X1rs/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/qQs6AX6X1rs",
+      "image": "https://i.ytimg.com/vi/qQs6AX6X1rs/hqdefault.jpg",
+      "source": "YouTube Shorts \u00b7 Nick Shirley"
+    },
+    {
       "title": "\ud83c\uddfa\ud83c\uddf8Nick Shirley Vs Canada\ud83c\udde8\ud83c\udde6",
       "host": "Nick Shirley",
       "kind": "video",
@@ -420,20 +434,6 @@
       "x_video_poster": "https://i.ytimg.com/vi/V6FqCwxIkuk/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/V6FqCwxIkuk",
       "image": "https://i.ytimg.com/vi/V6FqCwxIkuk/hqdefault.jpg",
-      "source": "YouTube Shorts \u00b7 Nick Shirley"
-    },
-    {
-      "title": "Canada Government is scared of Nick Shirley",
-      "host": "Nick Shirley",
-      "kind": "video",
-      "id": "ASUomEyLN5U",
-      "youtube_id": "ASUomEyLN5U",
-      "youtube": "https://www.youtube.com/watch?v=ASUomEyLN5U",
-      "rumble": null,
-      "x_video_url": null,
-      "x_video_poster": "https://i.ytimg.com/vi/ASUomEyLN5U/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/ASUomEyLN5U",
-      "image": "https://i.ytimg.com/vi/ASUomEyLN5U/hqdefault.jpg",
       "source": "YouTube Shorts \u00b7 Nick Shirley"
     },
     {
