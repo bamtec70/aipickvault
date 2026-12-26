@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-25T18:19:47.976623+00:00",
+  "updated": "2026-12-26T01:20:50.756018+00:00",
   "items": [
+    {
+      "title": "Alex Jones 2026-Dec-25 Friday",
+      "host": "Alex Jones",
+      "kind": "audio",
+      "id": null,
+      "youtube_id": null,
+      "youtube": null,
+      "rumble": "https://rumble.com/v7kjiww-the-alex-jones-show-122526-full-show-best-oftrump-warns-iran-china-threaten.html",
+      "url": "https://www.spreaker.com/episode/alex-jones-2026-dec-25-friday--77248935",
+      "image": null,
+      "source": "Alex Jones Show (Spreaker)"
+    },
     {
       "title": "Alex Jones 2026-Dec-24 Thursday",
       "host": "Alex Jones",
@@ -26,16 +38,18 @@
       "source": "Alex Jones Show (Spreaker)"
     },
     {
-      "title": "Alex Jones 2026-Dec-22 Tuesday",
+      "title": "(Best Of)\u2013Trump Warns Iran+China Threatens Chip Retaliation",
       "host": "Alex Jones",
-      "kind": "audio",
-      "id": null,
+      "kind": "video",
+      "id": "v7kjiww",
       "youtube_id": null,
       "youtube": null,
-      "rumble": "https://rumble.com/v7kdi0y-full-alex-jones-show-122226.html",
-      "url": "https://www.spreaker.com/episode/alex-jones-2026-dec-22-tuesday--77199967",
-      "image": null,
-      "source": "Alex Jones Show (Spreaker)"
+      "rumble": "https://rumble.com/v7kjiww-the-alex-jones-show-122526-full-show-best-oftrump-warns-iran-china-threaten.html",
+      "x_video_url": null,
+      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fww1/9f/s8/1/a/A/p/s/aApsB.OvCc-small-The-Alex-Jones-Show-122526-..jpg",
+      "url": "https://rumble.com/v7kjiww-the-alex-jones-show-122526-full-show-best-oftrump-warns-iran-china-threaten.html",
+      "image": "https://hugh.cdn.rumble.cloud/video/fww1/9f/s8/1/a/A/p/s/aApsB.OvCc-small-The-Alex-Jones-Show-122526-..jpg",
+      "source": "Rumble \u00b7 Alex Jones Show"
     },
     {
       "title": "(RB)\u2013Cyber Crisis Australia Banks Hit+Altman Says AI Smarter",
@@ -60,23 +74,9 @@
       "youtube": null,
       "rumble": "https://rumble.com/v7kffni-full-alex-jones-show-122326.html",
       "x_video_url": null,
-      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fwe2/de/s8/1/A/n/Y/r/AnYrB.OvCc-small-Where-Is-The-Justice-For-Ja..jpg",
+      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fww1/82/s8/1/-/Z/G/r/-ZGrB.OvCc-small-FULL-ALEX-JONES-SHOW-122326..jpg",
       "url": "https://rumble.com/v7kffni-full-alex-jones-show-122326.html",
-      "image": "https://hugh.cdn.rumble.cloud/video/fwe2/de/s8/1/A/n/Y/r/AnYrB.OvCc-small-Where-Is-The-Justice-For-Ja..jpg",
-      "source": "Rumble \u00b7 Alex Jones Show"
-    },
-    {
-      "title": "Alex Jones 2026-Dec-22 Tuesday",
-      "host": "Alex Jones",
-      "kind": "video",
-      "id": "v7kdi0y",
-      "youtube_id": null,
-      "youtube": null,
-      "rumble": "https://rumble.com/v7kdi0y-full-alex-jones-show-122226.html",
-      "x_video_url": null,
-      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fwe2/60/s8/1/k/R/m/r/kRmrB.OvCc-small-EXCLUSIVE-Is-Jake-Lang-A-Ch..jpg",
-      "url": "https://rumble.com/v7kdi0y-full-alex-jones-show-122226.html",
-      "image": "https://hugh.cdn.rumble.cloud/video/fwe2/60/s8/1/k/R/m/r/kRmrB.OvCc-small-EXCLUSIVE-Is-Jake-Lang-A-Ch..jpg",
+      "image": "https://hugh.cdn.rumble.cloud/video/fww1/82/s8/1/-/Z/G/r/-ZGrB.OvCc-small-FULL-ALEX-JONES-SHOW-122326..jpg",
       "source": "Rumble \u00b7 Alex Jones Show"
     },
     {
@@ -250,7 +250,7 @@
       "youtube": null,
       "rumble": null,
       "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pdrl.fm/55dc8e/pscrb.fm/rss/p/mgln.ai/e/433/www.claritaspod.com/measure/arttrk.com/p/QCDM1/traffic.megaphone.fm/QCD2753211340.mp3",
-      "image": "https://i4.ytimg.com/vi/oJsu_xQV3Do/hqdefault.jpg",
+      "image": "https://i2.ytimg.com/vi/5Jax-XTHZ0I/hqdefault.jpg",
       "source": "The Shawn Ryan Show"
     },
     {
@@ -395,6 +395,20 @@
       "source": "YouTube \u00b7 Joe Rogan Experience"
     },
     {
+      "title": "We donated 15,000 meals to the kids!",
+      "host": "Nick Shirley",
+      "kind": "video",
+      "id": "ogVIDHj3e9U",
+      "youtube_id": "ogVIDHj3e9U",
+      "youtube": "https://www.youtube.com/watch?v=ogVIDHj3e9U",
+      "rumble": null,
+      "x_video_url": null,
+      "x_video_poster": "https://i.ytimg.com/vi/ogVIDHj3e9U/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/ogVIDHj3e9U",
+      "image": "https://i.ytimg.com/vi/ogVIDHj3e9U/hqdefault.jpg",
+      "source": "YouTube Shorts \u00b7 Nick Shirley"
+    },
+    {
       "title": "They Handed Nick Shirley a Warning About HIMSELF \ud83d\udc80",
       "host": "Nick Shirley",
       "kind": "video",
@@ -420,20 +434,6 @@
       "x_video_poster": "https://i.ytimg.com/vi/t1-SK0YdWuM/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/t1-SK0YdWuM",
       "image": "https://i.ytimg.com/vi/t1-SK0YdWuM/hqdefault.jpg",
-      "source": "YouTube Shorts \u00b7 Nick Shirley"
-    },
-    {
-      "title": "Inside Canada\u2019s $797 MILLION Addiction Crisis",
-      "host": "Nick Shirley",
-      "kind": "video",
-      "id": "B-XOPBl9FNw",
-      "youtube_id": "B-XOPBl9FNw",
-      "youtube": "https://www.youtube.com/watch?v=B-XOPBl9FNw",
-      "rumble": null,
-      "x_video_url": null,
-      "x_video_poster": "https://i.ytimg.com/vi/B-XOPBl9FNw/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/B-XOPBl9FNw",
-      "image": "https://i.ytimg.com/vi/B-XOPBl9FNw/hqdefault.jpg",
       "source": "YouTube Shorts \u00b7 Nick Shirley"
     },
     {
@@ -563,6 +563,20 @@
       "source": "YouTube \u00b7 Susan Kokinda (Promethean Action)"
     },
     {
+      "title": "After Files Live from my Ho-Ho-Home!",
+      "host": "The Why Files",
+      "kind": "video",
+      "id": "22Eg10E3ovE",
+      "youtube_id": "22Eg10E3ovE",
+      "youtube": "https://www.youtube.com/watch?v=22Eg10E3ovE",
+      "rumble": null,
+      "x_video_url": null,
+      "x_video_poster": "https://i3.ytimg.com/vi/22Eg10E3ovE/hqdefault.jpg",
+      "url": "https://www.youtube.com/@TheWhyFiles",
+      "image": "https://i3.ytimg.com/vi/22Eg10E3ovE/hqdefault.jpg",
+      "source": "YouTube \u00b7 The Why Files"
+    },
+    {
       "title": "The Why Files: You'll Log | 10 Hours of Crackling Fire",
       "host": "The Why Files",
       "kind": "video",
@@ -588,20 +602,6 @@
       "x_video_poster": "https://i3.ytimg.com/vi/ViK4pgFBFcE/hqdefault.jpg",
       "url": "https://www.youtube.com/@TheWhyFiles",
       "image": "https://i3.ytimg.com/vi/ViK4pgFBFcE/hqdefault.jpg",
-      "source": "YouTube \u00b7 The Why Files"
-    },
-    {
-      "title": "The Battle History Forgot: Rome vs. a Dragon",
-      "host": "The Why Files",
-      "kind": "video",
-      "id": "Ry9ABV9qFQk",
-      "youtube_id": "Ry9ABV9qFQk",
-      "youtube": "https://www.youtube.com/watch?v=Ry9ABV9qFQk",
-      "rumble": null,
-      "x_video_url": null,
-      "x_video_poster": "https://i3.ytimg.com/vi/Ry9ABV9qFQk/hqdefault.jpg",
-      "url": "https://www.youtube.com/@TheWhyFiles",
-      "image": "https://i3.ytimg.com/vi/Ry9ABV9qFQk/hqdefault.jpg",
       "source": "YouTube \u00b7 The Why Files"
     }
   ]
