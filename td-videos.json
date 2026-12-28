@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-27T22:52:13.543613+00:00",
+  "updated": "2026-12-28T02:14:37.782660+00:00",
   "items": [
+    {
+      "title": "Alex Jones 2026-Dec-27 Sunday",
+      "host": "Alex Jones",
+      "kind": "audio",
+      "id": null,
+      "youtube_id": null,
+      "youtube": null,
+      "rumble": "https://rumble.com/v7knul6-the-alex-jones-show-122726-full-show-ai-apocalypse-hysteria-cuban-missile-c.html",
+      "url": "https://www.spreaker.com/episode/alex-jones-2026-dec-27-sunday--77270879",
+      "image": null,
+      "source": "Alex Jones Show (Spreaker)"
+    },
     {
       "title": "Alex Jones 2026-Dec-25 Friday",
       "host": "Alex Jones",
@@ -26,16 +38,18 @@
       "source": "Alex Jones Show (Spreaker)"
     },
     {
-      "title": "Alex Jones 2026-Dec-23 Wednesday",
+      "title": "AI Apocalypse Hysteria + Cuban Missile Crisis 2.0",
       "host": "Alex Jones",
-      "kind": "audio",
-      "id": null,
+      "kind": "video",
+      "id": "v7knul6",
       "youtube_id": null,
       "youtube": null,
-      "rumble": "https://rumble.com/v7kffni-full-alex-jones-show-122326.html",
-      "url": "https://www.spreaker.com/episode/alex-jones-2026-dec-23-wednesday--77220618",
-      "image": null,
-      "source": "Alex Jones Show (Spreaker)"
+      "rumble": "https://rumble.com/v7knul6-the-alex-jones-show-122726-full-show-ai-apocalypse-hysteria-cuban-missile-c.html",
+      "x_video_url": null,
+      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fwe2/de/s8/1/A/Q/a/t/AQatB.OvCc-small-The-Alex-Jones-Show-122726-..jpg",
+      "url": "https://rumble.com/v7knul6-the-alex-jones-show-122726-full-show-ai-apocalypse-hysteria-cuban-missile-c.html",
+      "image": "https://hugh.cdn.rumble.cloud/video/fwe2/de/s8/1/A/Q/a/t/AQatB.OvCc-small-The-Alex-Jones-Show-122726-..jpg",
+      "source": "Rumble \u00b7 Alex Jones Show"
     },
     {
       "title": "Trump Warns Iran+China Threatens Chip Retaliation",
@@ -60,23 +74,9 @@
       "youtube": null,
       "rumble": "https://rumble.com/v7khd9m-the-alex-jones-show-122426-full-showrbcyber-crisis-australia-banks-hit-altm.html",
       "x_video_url": null,
-      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fwe2/4e/s8/1/O/W/3/r/OW3rB.OvCc-small-War-Room-122426-FULL-SHOW-B..jpg",
+      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fww1/be/s8/1/u/2/1/r/u21rB.OvCc-small-The-Alex-Jones-Show-122426-..jpg",
       "url": "https://rumble.com/v7khd9m-the-alex-jones-show-122426-full-showrbcyber-crisis-australia-banks-hit-altm.html",
-      "image": "https://hugh.cdn.rumble.cloud/video/fwe2/4e/s8/1/O/W/3/r/OW3rB.OvCc-small-War-Room-122426-FULL-SHOW-B..jpg",
-      "source": "Rumble \u00b7 Alex Jones Show"
-    },
-    {
-      "title": "Alex Jones 2026-Dec-23 Wednesday",
-      "host": "Alex Jones",
-      "kind": "video",
-      "id": "v7kffni",
-      "youtube_id": null,
-      "youtube": null,
-      "rumble": "https://rumble.com/v7kffni-full-alex-jones-show-122326.html",
-      "x_video_url": null,
-      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fwe2/de/s8/1/A/n/Y/r/AnYrB.OvCc-small-Where-Is-The-Justice-For-Ja..jpg",
-      "url": "https://rumble.com/v7kffni-full-alex-jones-show-122326.html",
-      "image": "https://hugh.cdn.rumble.cloud/video/fwe2/de/s8/1/A/n/Y/r/AnYrB.OvCc-small-Where-Is-The-Justice-For-Ja..jpg",
+      "image": "https://hugh.cdn.rumble.cloud/video/fww1/be/s8/1/u/2/1/r/u21rB.OvCc-small-The-Alex-Jones-Show-122426-..jpg",
       "source": "Rumble \u00b7 Alex Jones Show"
     },
     {
@@ -395,6 +395,34 @@
       "source": "YouTube \u00b7 Joe Rogan Experience"
     },
     {
+      "title": "We Saw a Man Waving a SWORD in Vancouver \ud83c\udde8\ud83c\udde6",
+      "host": "Nick Shirley",
+      "kind": "video",
+      "id": "pxmR1vPfjes",
+      "youtube_id": "pxmR1vPfjes",
+      "youtube": "https://www.youtube.com/watch?v=pxmR1vPfjes",
+      "rumble": null,
+      "x_video_url": null,
+      "x_video_poster": "https://i.ytimg.com/vi/pxmR1vPfjes/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/pxmR1vPfjes",
+      "image": "https://i.ytimg.com/vi/pxmR1vPfjes/hqdefault.jpg",
+      "source": "YouTube Shorts \u00b7 Nick Shirley"
+    },
+    {
+      "title": "Why Are 30 Nonprofits in ONE Vancouver Building? \ud83c\udde8\ud83c\udde6",
+      "host": "Nick Shirley",
+      "kind": "video",
+      "id": "8ysE3RBn2Rw",
+      "youtube_id": "8ysE3RBn2Rw",
+      "youtube": "https://www.youtube.com/watch?v=8ysE3RBn2Rw",
+      "rumble": null,
+      "x_video_url": null,
+      "x_video_poster": "https://i.ytimg.com/vi/8ysE3RBn2Rw/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/8ysE3RBn2Rw",
+      "image": "https://i.ytimg.com/vi/8ysE3RBn2Rw/hqdefault.jpg",
+      "source": "YouTube Shorts \u00b7 Nick Shirley"
+    },
+    {
       "title": "Inside a Downtown Vancouver Corner Store \ud83c\udde8\ud83c\udde6",
       "host": "Nick Shirley",
       "kind": "video",
@@ -406,34 +434,6 @@
       "x_video_poster": "https://i.ytimg.com/vi/y0OKU6Qeykk/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/y0OKU6Qeykk",
       "image": "https://i.ytimg.com/vi/y0OKU6Qeykk/hqdefault.jpg",
-      "source": "YouTube Shorts \u00b7 Nick Shirley"
-    },
-    {
-      "title": "We donated 15,000 meals to the kids!",
-      "host": "Nick Shirley",
-      "kind": "video",
-      "id": "ogVIDHj3e9U",
-      "youtube_id": "ogVIDHj3e9U",
-      "youtube": "https://www.youtube.com/watch?v=ogVIDHj3e9U",
-      "rumble": null,
-      "x_video_url": null,
-      "x_video_poster": "https://i.ytimg.com/vi/ogVIDHj3e9U/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/ogVIDHj3e9U",
-      "image": "https://i.ytimg.com/vi/ogVIDHj3e9U/hqdefault.jpg",
-      "source": "YouTube Shorts \u00b7 Nick Shirley"
-    },
-    {
-      "title": "They Handed Nick Shirley a Warning About HIMSELF \ud83d\udc80",
-      "host": "Nick Shirley",
-      "kind": "video",
-      "id": "lQrHDpcIkAE",
-      "youtube_id": "lQrHDpcIkAE",
-      "youtube": "https://www.youtube.com/watch?v=lQrHDpcIkAE",
-      "rumble": null,
-      "x_video_url": null,
-      "x_video_poster": "https://i.ytimg.com/vi/lQrHDpcIkAE/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/lQrHDpcIkAE",
-      "image": "https://i.ytimg.com/vi/lQrHDpcIkAE/hqdefault.jpg",
       "source": "YouTube Shorts \u00b7 Nick Shirley"
     },
     {
@@ -451,6 +451,20 @@
       "source": "YouTube \u00b7 Nick Shirley"
     },
     {
+      "title": "I Shouldn't Be Sharing this...",
+      "host": "Nick Shirley",
+      "kind": "video",
+      "id": "kzIgwzehsq8",
+      "youtube_id": "kzIgwzehsq8",
+      "youtube": "https://www.youtube.com/watch?v=kzIgwzehsq8",
+      "rumble": null,
+      "x_video_url": null,
+      "x_video_poster": "https://i.ytimg.com/vi/kzIgwzehsq8/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=kzIgwzehsq8",
+      "image": "https://i.ytimg.com/vi/kzIgwzehsq8/hqdefault.jpg",
+      "source": "YouTube \u00b7 Nick Shirley"
+    },
+    {
       "title": "Inside the Gen Z Protest Taking Over Europe | Paris",
       "host": "Nick Shirley",
       "kind": "video",
@@ -462,20 +476,6 @@
       "x_video_poster": "https://i.ytimg.com/vi/EbeDmFEaDwA/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=EbeDmFEaDwA",
       "image": "https://i.ytimg.com/vi/EbeDmFEaDwA/hqdefault.jpg",
-      "source": "YouTube \u00b7 Nick Shirley"
-    },
-    {
-      "title": "The Dangerous Cost of Taking Down The Somali Fraud Empire | David Hoch Interview",
-      "host": "Nick Shirley",
-      "kind": "video",
-      "id": "Rnd6ycB6xMU",
-      "youtube_id": "Rnd6ycB6xMU",
-      "youtube": "https://www.youtube.com/watch?v=Rnd6ycB6xMU",
-      "rumble": null,
-      "x_video_url": null,
-      "x_video_poster": "https://i.ytimg.com/vi/Rnd6ycB6xMU/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=Rnd6ycB6xMU",
-      "image": "https://i.ytimg.com/vi/Rnd6ycB6xMU/hqdefault.jpg",
       "source": "YouTube \u00b7 Nick Shirley"
     },
     {
