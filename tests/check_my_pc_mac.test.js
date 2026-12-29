@@ -12,7 +12,7 @@ r=E.recommend(m32,'reason');ok(r.verdict==='Ready now'&&/qwen3:14b/.test(r.why.j
 ok(E.recommend(m32,'chat').models[2].fit.level==='fast','mac 32 runs qwen3:30b fast (23 GB usable)');
 ok(mi.mac&&!mi.apple,'intel mac parsed');
 r=E.recommend(mi,'chat');ok(/Intel Mac/.test(r.why.join(' '))&&/slow/i.test(r.models[1].fit.label),'intel mac says slow');
-ok(/tag=wethepeopl0b9-20/.test(E.amz(r.links[0].q)),'mac links tagged');
+ok(/tag=wethepeoplepr-20/.test(E.amz(r.links[0].q)),'mac links tagged');
 var cmd=fs.readFileSync(__dirname+'/../scripts/check_my_pc_cmd_mac.sh','utf8'),msg='';try{E.parseResult(cmd)}catch(e){msg=e.message}ok(/Terminal window/.test(msg),'pasted mac command detected');
 console.log(n+' mac tests passed');
 
@@ -33,7 +33,7 @@ ok(/<section class="step only-mac" id="macbuy">/.test(html) && /Which Mac for AI
 ok(/<div class="sticky only-win">/.test(html) && /<div class="sticky only-mac">/.test(html), 'sticky bars split by OS');
 ok(/<div data-os="win"><details class="alt" id="manual">/.test(html), 'msinfo32 is Windows-only');
 var macLinks = html.match(/<section class="step only-mac" id="macbuy">[\s\S]*?<\/section>/)[0].match(/<a [^>]*amazon[^>]*>/g);
-ok(macLinks.length === 3 && macLinks.every(function (a) { return /tag=wethepeopl0b9-20/.test(a) && /rel="nofollow sponsored noopener"/.test(a); }), 'Mac Amazon links tagged + rel');
+ok(macLinks.length === 3 && macLinks.every(function (a) { return /tag=wethepeoplepr-20/.test(a) && /rel="nofollow sponsored noopener"/.test(a); }), 'Mac Amazon links tagged + rel');
 ok(!/\$\d/.test(html.match(/id="macbuy"[\s\S]*?<\/section>/)[0]), 'no static prices in Mac section');
 console.log(n + ' mac tests passed (total)');
 

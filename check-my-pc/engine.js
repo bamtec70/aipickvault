@@ -1,7 +1,7 @@
 /* AI Pick Vault "Check My PC" engine. Runs 100% in your browser. Nothing is uploaded. */
 (function (root) {
   "use strict";
-  var TAG = "wethepeopl0b9-20";
+  var TAG = "wethepeoplepr-20";
   function amz(q) { return "https://www.amazon.com/s?k=" + encodeURIComponent(q).replace(/%20/g, "+") + "&tag=" + TAG; }
 
   var DDR = { 20: "DDR", 21: "DDR2", 24: "DDR3", 26: "DDR4", 27: "LPDDR", 28: "LPDDR2", 29: "LPDDR3", 30: "LPDDR4", 34: "DDR5", 35: "LPDDR5" };

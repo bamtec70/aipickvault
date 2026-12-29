@@ -1,6 +1,6 @@
 # AI Pick Vault
 
-> Plain-words guides for running AI on your own Windows PC on a budget (Ollama, RAM/VRAM, budget GPUs, mini PCs, setup) and a gentle AI for Beginners section. Amazon Associate site (tag wethepeopl0b9-20); we do not list prices, check the retailer for current pricing.
+> Plain-words guides for running AI on your own Windows PC on a budget (Ollama, RAM/VRAM, budget GPUs, mini PCs, setup) and a gentle AI for Beginners section. Amazon Associate site (tag wethepeoplepr-20); we do not list prices, check the retailer for current pricing.
 
 ## Start here
 - [Run AI on Your Own Windows PC on a Budget](https://aipickvault.com/): Run AI like ChatGPT on your own Windows PC without a pricey workstation: what your PC can run, the cheapest upgrades and free setup guides.

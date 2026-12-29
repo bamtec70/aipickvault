@@ -7,7 +7,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from yt_video import yt_embed, video_ld
 from kofi import KOFI_NAV, KOFI_BLOCK, KOFI_FOOTER_INNER, KOFI_BTN_SM
 ROOT = Path(__file__).resolve().parent.parent
-TAG = "wethepeopl0b9-20"
+TAG = "wethepeoplepr-20"
 REL = 'target="_blank" rel="nofollow sponsored noopener"'
 def amz(q):
     # "dp:ASIN" links straight to one confirmed Amazon listing; anything else is a search.

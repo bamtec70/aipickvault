@@ -25,7 +25,7 @@ t("16GB no GPU desktop docs -> ready slower or add mem", () => { const s = E.fro
 t("manual gpu name guess", () => { const s = E.fromManual({ ram: 16, gpu: "NVIDIA GeForce RTX 3060", type: "desktop" }); assert.equal(s.gpus[0].vramGB, 12); });
 t("bad input", () => assert.throws(() => E.parseResult("hello"), /does not look/));
 t("truncated input", () => assert.throws(() => E.parseResult('{"apv":1,"cpu":"x"'), /does not look|cut off/));
-t("links tagged", () => { const r = E.recommend(P.gtx1650, "image"); r.links.forEach(l => assert.ok(E.amz(l.q).includes("tag=wethepeopl0b9-20"))); });
+t("links tagged", () => { const r = E.recommend(P.gtx1650, "image"); r.links.forEach(l => assert.ok(E.amz(l.q).includes("tag=wethepeoplepr-20"))); });
 t("browser quick", () => { const s = E.fromBrowser({ gpu: "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Direct3D11)", memory: 8, threads: 12 }); assert.equal(s.gpus[0].vramGB, 12); assert.ok(s.ram.capped); });
 for (const k of Object.keys(P)) for (const g of Object.keys(E.GOALS)) { const r = E.recommend(P[k], g); assert.ok(r.verdict); console.log("  ", k.padEnd(8), g.padEnd(7), "=>", r.verdict); }
 console.log(pass + " tests passed");

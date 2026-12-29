@@ -132,7 +132,7 @@ Amazon does **not** allow scraping. You need free **Product Advertising API** ac
 
 1. Go to [Associates Central](https://affiliate-program.amazon.com/) → **Tools** → **Product Advertising API**  
 2. Request/create credentials (Access Key + Secret Key)  
-3. Partner tag is your store ID (site already uses `wethepeopl0b9-20`)  
+3. Partner tag is your store ID (site already uses `wethepeoplepr-20`)  
 4. Set secrets:
 
 ```powershell
@@ -140,7 +140,7 @@ cd C:\Users\bamte\aipickvault\ebay-worker
 npx wrangler secret put AMAZON_ACCESS_KEY
 npx wrangler secret put AMAZON_SECRET_KEY
 npx wrangler secret put AMAZON_PARTNER_TAG
-# paste wethepeopl0b9-20
+# paste wethepeoplepr-20
 npx wrangler deploy
 curl https://ebay-api.aipickvault.com/v1/refresh
 ```

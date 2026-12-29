@@ -103,7 +103,7 @@ def write_llms(ps):
         return ["", f"## {name}"] + [f"- [{p['title']}]({SITE}{p['url']})" + (f": {p['desc']}" if with_desc and p["desc"] else "") for p in rows]
     out = ["# AI Pick Vault", "",
            "> Plain-words guides for running AI on your own Windows PC on a budget (Ollama, RAM/VRAM, budget GPUs, mini PCs, setup) "
-           "and a gentle AI for Beginners section. Amazon Associate site (tag wethepeopl0b9-20); we do not list prices, check the retailer for current pricing."]
+           "and a gentle AI for Beginners section. Amazon Associate site (tag wethepeoplepr-20); we do not list prices, check the retailer for current pricing."]
     out += sec("Start here", lambda u: u == "/")
     out += sec("AI for Beginners", lambda u: u.startswith("/ai-for-beginners/"))
     out += sec("Local AI guides", lambda u: u.startswith("/local-ai/"))

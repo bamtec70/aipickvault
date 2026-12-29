@@ -25,7 +25,7 @@ JS = r"""() => {
   if (d>8) r.push(['off-center', desc(el)+' off by '+d.toFixed(0)+'px']);
  });
  document.querySelectorAll('img').forEach(i=>{ if(i.complete && i.naturalWidth===0 && i.getAttribute('loading')!=='lazy') r.push(['broken-img', i.src]); });
- document.querySelectorAll('a[href*="amazon."]').forEach(a=>{ if(!a.href.includes('tag=wethepeopl0b9-20')) r.push(['untagged-amazon', a.href]);
+ document.querySelectorAll('a[href*="amazon."]').forEach(a=>{ if(!a.href.includes('tag=wethepeoplepr-20')) r.push(['untagged-amazon', a.href]);
    const rel=(a.rel||''); if(!/nofollow/.test(rel)||!/sponsored/.test(rel)) r.push(['bad-rel', a.href]); });
  const path=location.pathname;
  if (path.indexOf('td-player')===-1) {
