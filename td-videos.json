@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T21:35:18.246996+00:00",
+  "updated": "2027-01-01T02:06:34.053476+00:00",
   "items": [
     {
       "title": "Alex Jones 2026-Dec-31 Thursday",
@@ -8,7 +8,7 @@
       "id": null,
       "youtube_id": null,
       "youtube": null,
-      "rumble": null,
+      "rumble": "https://rumble.com/v7kxru6-the-alex-jones-show-123126-full-show-trump-prepares-iran-strikes-explosive-.html",
       "url": "https://www.spreaker.com/episode/alex-jones-2026-dec-31-thursday--77330790",
       "image": null,
       "source": "Alex Jones Show (Spreaker)"
@@ -32,10 +32,24 @@
       "id": null,
       "youtube_id": null,
       "youtube": null,
-      "rumble": "https://rumble.com/v7ksqhy-the-alex-jones-show-122926-full-show-trump-threatens-mexico-fraudsters-bloc.html",
+      "rumble": "https://rumble.com/v7kt9ly-full-alex-jones-show-122926.html",
       "url": "https://www.spreaker.com/episode/alex-jones-2026-dec-29-tuesday--77302145",
       "image": null,
       "source": "Alex Jones Show (Spreaker)"
+    },
+    {
+      "title": "Trump Prepares Iran Strikes + Explosive Epstein Report",
+      "host": "Alex Jones",
+      "kind": "video",
+      "id": "v7kxru6",
+      "youtube_id": null,
+      "youtube": null,
+      "rumble": "https://rumble.com/v7kxru6-the-alex-jones-show-123126-full-show-trump-prepares-iran-strikes-explosive-.html",
+      "x_video_url": null,
+      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fww1/ed/s8/1/U/S/X/u/USXuB.OvCc.4-small-The-Alex-Jones-Show-123126-..jpg",
+      "url": "https://rumble.com/v7kxru6-the-alex-jones-show-123126-full-show-trump-prepares-iran-strikes-explosive-.html",
+      "image": "https://hugh.cdn.rumble.cloud/video/fww1/ed/s8/1/U/S/X/u/USXuB.OvCc.4-small-The-Alex-Jones-Show-123126-..jpg",
+      "source": "Rumble \u00b7 Alex Jones Show"
     },
     {
       "title": "AI Cyberattacks on Banks + Israeli Intel on Cuba",
@@ -46,37 +60,23 @@
       "youtube": null,
       "rumble": "https://rumble.com/v7kv8pk-the-alex-jones-show-123026-full-show-ai-cyberattacks-on-banks-israeli-intel.html",
       "x_video_url": null,
-      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fww1/50/s8/1/K/F/y/u/KFyuB.OvCc-small-War-Room-123026-FULL-SHOW-P..jpg",
+      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fww1/5e/s8/1/6/h/z/u/6hzuB.OvCc-small-Israeli-Drone-Intelligence-..jpg",
       "url": "https://rumble.com/v7kv8pk-the-alex-jones-show-123026-full-show-ai-cyberattacks-on-banks-israeli-intel.html",
-      "image": "https://hugh.cdn.rumble.cloud/video/fww1/50/s8/1/K/F/y/u/KFyuB.OvCc-small-War-Room-123026-FULL-SHOW-P..jpg",
+      "image": "https://hugh.cdn.rumble.cloud/video/fww1/5e/s8/1/6/h/z/u/6hzuB.OvCc-small-Israeli-Drone-Intelligence-..jpg",
       "source": "Rumble \u00b7 Alex Jones Show"
     },
     {
-      "title": "Trump Threatens Mexico + Fraudsters Block 12 Studies",
+      "title": "Alex Jones 2026-Dec-29 Tuesday",
       "host": "Alex Jones",
       "kind": "video",
-      "id": "v7ksqhy",
+      "id": "v7kt9ly",
       "youtube_id": null,
       "youtube": null,
-      "rumble": "https://rumble.com/v7ksqhy-the-alex-jones-show-122926-full-show-trump-threatens-mexico-fraudsters-bloc.html",
+      "rumble": "https://rumble.com/v7kt9ly-full-alex-jones-show-122926.html",
       "x_video_url": null,
-      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fwe2/14/s8/1/O/5/-/t/O5-tB.OvCc-small-Ian-Trottier-Exposes-Susie-..jpg",
-      "url": "https://rumble.com/v7ksqhy-the-alex-jones-show-122926-full-show-trump-threatens-mexico-fraudsters-bloc.html",
-      "image": "https://hugh.cdn.rumble.cloud/video/fwe2/14/s8/1/O/5/-/t/O5-tB.OvCc-small-Ian-Trottier-Exposes-Susie-..jpg",
-      "source": "Rumble \u00b7 Alex Jones Show"
-    },
-    {
-      "title": "Alex Jones 2026-Dec-28 Monday",
-      "host": "Alex Jones",
-      "kind": "video",
-      "id": "v7kqi48",
-      "youtube_id": null,
-      "youtube": null,
-      "rumble": "https://rumble.com/v7kqi48-full-alex-jones-show-122826.html",
-      "x_video_url": null,
-      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fww1/dc/s8/1/q/7/Y/t/q7YtB.OvCc-small-Trump-Now-Threatening-To-In..jpg",
-      "url": "https://rumble.com/v7kqi48-full-alex-jones-show-122826.html",
-      "image": "https://hugh.cdn.rumble.cloud/video/fww1/dc/s8/1/q/7/Y/t/q7YtB.OvCc-small-Trump-Now-Threatening-To-In..jpg",
+      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fww1/0d/s8/1/s/d/q/u/sdquB.OvCc-small-BREAKING-UPDATE-Israeli-Dro..jpg",
+      "url": "https://rumble.com/v7kt9ly-full-alex-jones-show-122926.html",
+      "image": "https://hugh.cdn.rumble.cloud/video/fww1/0d/s8/1/s/d/q/u/sdquB.OvCc-small-BREAKING-UPDATE-Israeli-Dro..jpg",
       "source": "Rumble \u00b7 Alex Jones Show"
     },
     {
@@ -488,7 +488,7 @@
       "rumble": null,
       "x_video_url": null,
       "x_video_poster": "https://i2.ytimg.com/vi/qnW-CoJ98pE/hqdefault.jpg",
-      "url": "https://www.prometheanaction.com/why-britain-cant-support-trumps-strike-on-cuba/",
+      "url": "https://www.prometheanaction.com/",
       "image": "https://i2.ytimg.com/vi/qnW-CoJ98pE/hqdefault.jpg",
       "source": "YouTube \u00b7 Susan Kokinda (Promethean Action)"
     },
@@ -502,7 +502,7 @@
       "rumble": null,
       "x_video_url": null,
       "x_video_poster": "https://i2.ytimg.com/vi/qYhHT6oYnj8/hqdefault.jpg",
-      "url": "https://www.prometheanaction.com/why-britain-cant-support-trumps-strike-on-cuba/",
+      "url": "https://www.prometheanaction.com/",
       "image": "https://i2.ytimg.com/vi/qYhHT6oYnj8/hqdefault.jpg",
       "source": "YouTube \u00b7 Susan Kokinda (Promethean Action)"
     },
@@ -521,18 +521,18 @@
       "source": "YouTube \u00b7 Susan Kokinda (Promethean Action)"
     },
     {
-      "title": "Short: Was Plato's Atlantis Inspired by Real Disasters?",
+      "title": "After Files: Let's Watch the Balls Drop Live!",
       "host": "The Why Files",
       "kind": "video",
-      "id": "HfSdre0ZOFs",
-      "youtube_id": "HfSdre0ZOFs",
-      "youtube": "https://www.youtube.com/watch?v=HfSdre0ZOFs",
+      "id": "ITAmN3aImsU",
+      "youtube_id": "ITAmN3aImsU",
+      "youtube": "https://www.youtube.com/watch?v=ITAmN3aImsU",
       "rumble": null,
       "x_video_url": null,
-      "x_video_poster": "https://i.ytimg.com/vi/HfSdre0ZOFs/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/HfSdre0ZOFs",
-      "image": "https://i.ytimg.com/vi/HfSdre0ZOFs/hqdefault.jpg",
-      "source": "YouTube Shorts \u00b7 The Why Files"
+      "x_video_poster": "https://i2.ytimg.com/vi/ITAmN3aImsU/hqdefault.jpg",
+      "url": "https://www.youtube.com/@TheWhyFiles",
+      "image": "https://i2.ytimg.com/vi/ITAmN3aImsU/hqdefault.jpg",
+      "source": "YouTube \u00b7 The Why Files"
     },
     {
       "title": "Lost Technology of the Ancients | Basement Compilation",
@@ -560,20 +560,6 @@
       "x_video_poster": "https://i3.ytimg.com/vi/22Eg10E3ovE/hqdefault.jpg",
       "url": "https://www.youtube.com/@TheWhyFiles",
       "image": "https://i3.ytimg.com/vi/22Eg10E3ovE/hqdefault.jpg",
-      "source": "YouTube \u00b7 The Why Files"
-    },
-    {
-      "title": "The Why Files: You'll Log | 10 Hours of Crackling Fire",
-      "host": "The Why Files",
-      "kind": "video",
-      "id": "JFM4dradzkg",
-      "youtube_id": "JFM4dradzkg",
-      "youtube": "https://www.youtube.com/watch?v=JFM4dradzkg",
-      "rumble": null,
-      "x_video_url": null,
-      "x_video_poster": "https://i3.ytimg.com/vi/JFM4dradzkg/hqdefault.jpg",
-      "url": "https://www.youtube.com/@TheWhyFiles",
-      "image": "https://i3.ytimg.com/vi/JFM4dradzkg/hqdefault.jpg",
       "source": "YouTube \u00b7 The Why Files"
     }
   ]
