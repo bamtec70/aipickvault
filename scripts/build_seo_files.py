@@ -74,7 +74,7 @@ def order(pg):
     u = pg["url"]
     if u == "/": return (0, u)
     if u in ("/local-ai/", "/ai-for-beginners/"): return (1, u)
-    if u.startswith(("/local-ai/", "/ai-for-beginners/")): return (2, u)
+    if u.startswith(("/local-ai/", "/ai-for-beginners/", "/grok-5-builds-browser-game-no-engine/")): return (2, u)
     if u.startswith("/picks/category/"): return (4, u)
     if u.startswith("/picks/"): return (5, u)
     return (3, u)
@@ -82,7 +82,7 @@ def order(pg):
 def prio(u):
     if u == "/": return "1.0"
     if u in ("/local-ai/", "/ai-for-beginners/"): return "0.9"
-    if u.startswith(("/local-ai/", "/ai-for-beginners/")): return "0.8"
+    if u.startswith(("/local-ai/", "/ai-for-beginners/", "/grok-5-builds-browser-game-no-engine/")): return "0.8"
     if u.startswith("/picks/"): return "0.5"
     return "0.3"
 
@@ -107,9 +107,10 @@ def write_llms(ps):
     out += sec("Start here", lambda u: u == "/")
     out += sec("AI for Beginners", lambda u: u.startswith("/ai-for-beginners/"))
     out += sec("Local AI guides", lambda u: u.startswith("/local-ai/"))
+    out += sec("AI news", lambda u: u.startswith("/grok-5-builds-browser-game-no-engine"))
     out += sec("Gear pick categories", lambda u: u.startswith("/picks/category/"))
     out += sec("Gear picks (older catalog)", lambda u: u.startswith("/picks/") and "/category/" not in u, with_desc=False)
-    out += sec("Other", lambda u: not u.startswith(("/picks/", "/local-ai/", "/ai-for-beginners/")) and u != "/")
+    out += sec("Other", lambda u: not u.startswith(("/picks/", "/local-ai/", "/ai-for-beginners/", "/grok-5-builds-browser-game-no-engine")) and u != "/")
     out += [f"- [Sitemap]({SITE}/sitemap.xml)", ""]
     (ROOT / "llms.txt").write_text("\n".join(out), encoding="utf-8")
 

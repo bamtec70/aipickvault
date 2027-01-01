@@ -157,5 +157,6 @@ footer .kofi-goal{color:var(--txt);font-size:.95rem}
 .kofi-official{display:inline-block;margin:4px 0}
 .kofi-official .btn-container{margin:0 auto}
 
+.twitter-tweet{margin:22px auto;max-width:550px}
 @media(max-width:640px){.sticky{flex-wrap:wrap;gap:8px}.sticky a.btn{flex:1 1 auto;min-width:0}}
 @media(max-width:400px){.kofi-nav{padding:5px 8px!important;font-size:.74rem!important}.nav .wrap{height:auto;min-height:62px;flex-wrap:wrap;padding:6px 0}.nav nav{flex-wrap:wrap;justify-content:flex-end}}

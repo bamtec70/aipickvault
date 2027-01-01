@@ -38,6 +38,9 @@
 - [Private AI for Small Business: One Server, Every Desk](https://aipickvault.com/local-ai/small-business-ai-server.html): Run private AI for your whole office on one local server. No per-seat fees, data stays in the building. GPU VRAM tiers, Ollama plus Open WebUI setup and security basics.
 - [Which RAM or GPU Upgrade Fits My PC? (2026)](https://aipickvault.com/local-ai/which-ram-gpu-upgrade-fits.html): Find out which RAM or graphics card will actually fit your CPU and motherboard. No download. Uses Windows Task Manager and msinfo32, with a Mac note.
 
+## AI news
+- [Grok 5 Built a Browser Game With No Engine](https://aipickvault.com/grok-5-builds-browser-game-no-engine/): According to Max Blade's post, Grok 5 built MAYDAY, a playable multiplayer browser game, live on stream in a couple of hours with no game engine. Play now.
+
 ## Gear pick categories
 - [Gig & Delivery picks](https://aipickvault.com/picks/category/gig/): Gig & Delivery gear picks on AI Pick Vault: Car mounts, dash cams, driver power
 - [Home & Lawn picks](https://aipickvault.com/picks/category/home/): Home & Lawn gear picks on AI Pick Vault: Cleaning, fitness, yard & home backup

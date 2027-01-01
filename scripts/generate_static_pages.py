@@ -49,6 +49,7 @@ from kofi import KOFI_NAV_TW, KOFI_BLOCK_TW
 SITE_FOOTER = (_SCRIPTS / "site_footer_tailwind.html").read_text(encoding="utf-8")
 
 EXTRA_SITEMAP_URLS = [
+    ("/grok-5-builds-browser-game-no-engine/", "weekly", "0.8"),
     ("/local-ai/", "weekly", "0.9"),
     ("/local-ai/best-ollama-models-16gb-ram.html", "weekly", "0.8"),
     ("/local-ai/install-ollama-open-webui-windows.html", "weekly", "0.8"),
