@@ -7,7 +7,13 @@
   <language>en-us</language>
   <lastBuildDate>Fri, 01 Jan 2027 16:58:28 +0000</lastBuildDate>
   <atom:link href="https://aipickvault.com/feed.xml" rel="self" type="application/rss+xml" />
-      <item>
+        <item>
+    <title>AI News in Plain English</title>
+    <link>https://aipickvault.com/ai-news/</link>
+    <guid isPermaLink="true">https://aipickvault.com/ai-news/</guid>
+    <description>Plain-English AI news for regular people: what happened, what it means for you, and a clear link to each story. Newest stories are listed first.</description>
+  </item>
+  <item>
     <title>Grok 5 Built a Browser Game With No Engine</title>
     <link>https://aipickvault.com/grok-5-builds-browser-game-no-engine/</link>
     <guid isPermaLink="true">https://aipickvault.com/grok-5-builds-browser-game-no-engine/</guid>

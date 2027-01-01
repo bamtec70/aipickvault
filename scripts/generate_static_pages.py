@@ -49,6 +49,7 @@ from kofi import KOFI_NAV_TW, KOFI_BLOCK_TW
 SITE_FOOTER = (_SCRIPTS / "site_footer_tailwind.html").read_text(encoding="utf-8")
 
 EXTRA_SITEMAP_URLS = [
+    ("/ai-news/", "weekly", "0.9"),
     ("/grok-5-builds-browser-game-no-engine/", "weekly", "0.8"),
     ("/local-ai/", "weekly", "0.9"),
     ("/local-ai/best-ollama-models-16gb-ram.html", "weekly", "0.8"),
@@ -374,6 +375,7 @@ def nav_header(active: str = "") -> str:
         AI Pick Vault
       </a>
       <nav class="flex items-center gap-3 sm:gap-4 text-sm text-slate-400 flex-wrap justify-end">
+        <a href="/ai-news/" class="hover:text-sky-400">AI News</a>
         <a href="/#featured" class="hover:text-sky-400">Featured</a>
         <a href="/#categories" class="hover:text-sky-400 {'text-sky-400' if active=='cats' else ''}">Categories</a>
         <a href="/#disclosures" class="hover:text-sky-400">Disclosures</a>

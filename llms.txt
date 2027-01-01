@@ -39,6 +39,7 @@
 - [Which RAM or GPU Upgrade Fits My PC? (2026)](https://aipickvault.com/local-ai/which-ram-gpu-upgrade-fits.html): Find out which RAM or graphics card will actually fit your CPU and motherboard. No download. Uses Windows Task Manager and msinfo32, with a Mac note.
 
 ## AI news
+- [AI News in Plain English](https://aipickvault.com/ai-news/): Plain-English AI news for regular people: what happened, what it means for you, and a clear link to each story. Newest stories are listed first.
 - [Grok 5 Built a Browser Game With No Engine](https://aipickvault.com/grok-5-builds-browser-game-no-engine/): According to Max Blade's post, Grok 5 built MAYDAY, a playable multiplayer browser game, live on stream in a couple of hours with no game engine. Play now.
 
 ## Gear pick categories

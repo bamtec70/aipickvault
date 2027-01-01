@@ -35,6 +35,7 @@ SUPPORT_BLOCK_PREFIXES = (
     "index.html",
     "contact.html",
     "grok-5-builds-browser-game-no-engine/",
+    "ai-news/",
 )
 
 
