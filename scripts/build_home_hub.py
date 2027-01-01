@@ -42,6 +42,9 @@ FIT_CTA = ('<a class="card feature" href="/local-ai/which-ram-gpu-upgrade-fits.h
 
 def beginners():
     return '<a class="card feature" href="/ai-for-beginners/"><div class="ico">'+svg("wrench")+'</div><div><p class="kicker">New section</p><h3>New to AI? Start here, gently.</h3><p>Plain-words guides on what AI really is, whether it is spying on you, free private AI, and tools that may help with vision, hearing and mobility.</p><span class="go">Start at your own pace &rarr;</span></div></a>'
+def grok5_game():
+    ico = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="12" rx="3"/><path d="M8 13h4M10 11v4M16 12h.01M18 14h.01"/></svg>'
+    return '<a class="card feature" href="/grok-5-builds-browser-game-no-engine/"><div class="ico">'+ico+'</div><div><p class="kicker">New: AI news</p><h3>Grok 5 built a browser game with no engine</h3><p>According to Max Blade\'s post, Grok 5 built MAYDAY, a playable multiplayer browser game, live on stream in a couple of hours. Play it in your browser.</p><span class="go">Read the plain-words story &rarr;</span></div></a>'
 def cards():
     return '<div class="grid">' + "".join(f'<a class="card" href="/local-ai/{o}"><div class="ico">{svg(ICON[o])}</div><p class="kicker" style="margin-top:8px">{GUIDES[o]["cat"]}</p><h3>{GUIDES[o]["short"]}</h3><p>{GUIDES[o]["desc"][:115].rsplit(" ",1)[0]}...</p><span class="go">Read guide &rarr;</span></a>' for o in ORDER if o != ROI) + "</div>"
 
@@ -85,7 +88,8 @@ def home():
 {FIT_CTA}
 {worth()}
 {beginners()}
-<p class="meta center">New for families: <a href="/ai-for-beginners/ai-helpers-for-seniors-living-alone.html">AI helpers for seniors who live alone (fall 2026)</a> &middot; New for low vision: <a href="/ai-for-beginners/ai-that-reads-for-you-low-vision-screen-readers.html">AI that reads for you (2026)</a></p>
+{grok5_game()}
+<p class="meta center">New: <a href="/grok-5-builds-browser-game-no-engine/">Grok 5 built a browser game with no engine</a> &middot; New for families: <a href="/ai-for-beginners/ai-helpers-for-seniors-living-alone.html">AI helpers for seniors who live alone (fall 2026)</a> &middot; New for low vision: <a href="/ai-for-beginners/ai-that-reads-for-you-low-vision-screen-readers.html">AI that reads for you (2026)</a></p>
 {topbox()}
 {START}
 {compare()}
