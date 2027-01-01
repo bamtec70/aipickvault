@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T02:06:34.053476+00:00",
+  "updated": "2027-01-01T19:06:56.686339+00:00",
   "items": [
     {
       "title": "Alex Jones 2026-Dec-31 Thursday",
@@ -46,9 +46,9 @@
       "youtube": null,
       "rumble": "https://rumble.com/v7kxru6-the-alex-jones-show-123126-full-show-trump-prepares-iran-strikes-explosive-.html",
       "x_video_url": null,
-      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fww1/ed/s8/1/U/S/X/u/USXuB.OvCc.4-small-The-Alex-Jones-Show-123126-..jpg",
+      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fwe2/29/s8/1/e/B/Z/u/eBZuB.OvCc-small-War-Room-123126-FULL-SHOW-E..jpg",
       "url": "https://rumble.com/v7kxru6-the-alex-jones-show-123126-full-show-trump-prepares-iran-strikes-explosive-.html",
-      "image": "https://hugh.cdn.rumble.cloud/video/fww1/ed/s8/1/U/S/X/u/USXuB.OvCc.4-small-The-Alex-Jones-Show-123126-..jpg",
+      "image": "https://hugh.cdn.rumble.cloud/video/fwe2/29/s8/1/e/B/Z/u/eBZuB.OvCc-small-War-Room-123126-FULL-SHOW-E..jpg",
       "source": "Rumble \u00b7 Alex Jones Show"
     },
     {
@@ -242,6 +242,18 @@
       "source": "YouTube \u00b7 Glenn Beck"
     },
     {
+      "title": "#370 Rob Luna - Will AI Take Your Job in the Next 2 Years?",
+      "host": "Shawn Ryan",
+      "kind": "audio",
+      "id": null,
+      "youtube_id": null,
+      "youtube": null,
+      "rumble": null,
+      "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pdrl.fm/55dc8e/pscrb.fm/rss/p/mgln.ai/e/433/www.claritaspod.com/measure/arttrk.com/p/QCDM1/traffic.megaphone.fm/QCD6216522923.mp3",
+      "image": null,
+      "source": "The Shawn Ryan Show"
+    },
+    {
       "title": "#369 Bryon Hargis - Former SpaceX Exec: \u201cWe\u2019ve Lost the World War II Mentality\u201d",
       "host": "Shawn Ryan",
       "kind": "audio",
@@ -266,58 +278,15 @@
       "source": "The Shawn Ryan Show"
     },
     {
-      "title": "#367 Taylor Sheridan - Yellowstone Director: \u201cI\u2019m Never Compromising Again\u201d",
-      "host": "Shawn Ryan",
-      "kind": "audio",
-      "id": null,
-      "youtube_id": null,
-      "youtube": null,
-      "rumble": null,
-      "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pdrl.fm/55dc8e/pscrb.fm/rss/p/mgln.ai/e/433/www.claritaspod.com/measure/arttrk.com/p/QCDM1/traffic.megaphone.fm/QCD3914749314.mp3",
-      "image": "https://i3.ytimg.com/vi/B4uDPMhT4FA/hqdefault.jpg",
-      "source": "The Shawn Ryan Show"
-    },
-    {
-      "title": "SRS #369 Bryon Hargis - Former SpaceX Exec: \u201cWe\u2019ve Lost the World War II Mentality\u201d",
-      "host": "Shawn Ryan",
+      "title": "#2604 - Joey Diaz",
+      "host": "Joe Rogan",
       "kind": "video",
-      "id": "3SbfGHycjY4",
-      "youtube_id": "3SbfGHycjY4",
-      "youtube": "https://www.youtube.com/watch?v=3SbfGHycjY4",
-      "rumble": null,
-      "x_video_url": null,
-      "x_video_poster": "http://shawnryanshow.com/cdn/shop/articles/Bryon_Hargis_Cover-Website_c137b97b-016c-4327-8ae3-9be276d41b32.jpg?v=1798043472",
-      "url": "https://shawnryanshow.com/blogs/the-shawn-ryan-show/srs-369-bryon-hargis-former-spacex-exec-we-ve-lost-the-world-war-ii-mentality",
-      "image": "http://shawnryanshow.com/cdn/shop/articles/Bryon_Hargis_Cover-Website_c137b97b-016c-4327-8ae3-9be276d41b32.jpg?v=1798043472",
-      "source": "Shawn Ryan Show \u00b7 full episode"
-    },
-    {
-      "title": "SRS #368 Matty Roberts - Navy SEAL Recounts Operation Red Wings & Seeing Marcus Luttrell Alive",
-      "host": "Shawn Ryan",
-      "kind": "video",
-      "id": "AJFQ3GlSNEI",
-      "youtube_id": "AJFQ3GlSNEI",
-      "youtube": "https://www.youtube.com/watch?v=AJFQ3GlSNEI",
-      "rumble": null,
-      "x_video_url": null,
-      "x_video_poster": "http://shawnryanshow.com/cdn/shop/articles/Matty_Roberts_Cover-Website.jpg?v=1798040325",
-      "url": "https://shawnryanshow.com/blogs/the-shawn-ryan-show/srs-368-matty-roberts-navy-seal-recounts-operation-red-wings-seeing-marcus-luttrell-alive",
-      "image": "http://shawnryanshow.com/cdn/shop/articles/Matty_Roberts_Cover-Website.jpg?v=1798040325",
-      "source": "Shawn Ryan Show \u00b7 full episode"
-    },
-    {
-      "title": "SRS #367 Taylor Sheridan - Yellowstone Director: \u201cI\u2019m Never Compromising Again\u201d",
-      "host": "Shawn Ryan",
-      "kind": "video",
-      "id": "H5vbd-BMEYQ",
-      "youtube_id": "H5vbd-BMEYQ",
-      "youtube": "https://www.youtube.com/watch?v=H5vbd-BMEYQ",
-      "rumble": null,
-      "x_video_url": null,
-      "x_video_poster": "http://shawnryanshow.com/cdn/shop/articles/Taylor_Sheridan_Cover-Website.jpg?v=1797617046",
-      "url": "https://shawnryanshow.com/blogs/the-shawn-ryan-show/srs-367-taylor-sheridan-yellowstone-director-i-m-never-compromising-again",
-      "image": "http://shawnryanshow.com/cdn/shop/articles/Taylor_Sheridan_Cover-Website.jpg?v=1797617046",
-      "source": "Shawn Ryan Show \u00b7 full episode"
+      "id": "tB7-3CLeG20",
+      "youtube_id": "tB7-3CLeG20",
+      "youtube": "https://www.youtube.com/watch?v=tB7-3CLeG20",
+      "url": "https://traffic.megaphone.fm/GLT9384942284.mp3",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/db931366-0578-11f2-b4cd-af9aed695881/image/4d169f6caebe4dac4c39e00ff801cee9.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "source": "The Joe Rogan Experience"
     },
     {
       "title": "#2603 - Brian Simpson",
@@ -342,15 +311,18 @@
       "source": "The Joe Rogan Experience"
     },
     {
-      "title": "#2602 - Brian Cory Dobbs",
+      "title": "Joe Rogan Experience #2604 - Joey Diaz",
       "host": "Joe Rogan",
       "kind": "video",
-      "id": "gkJM4dHATmQ",
-      "youtube_id": "gkJM4dHATmQ",
-      "youtube": "https://www.youtube.com/watch?v=gkJM4dHATmQ",
-      "url": "https://traffic.megaphone.fm/GLT8908141753.mp3",
-      "image": "https://megaphone-images.spotifycdn.com/podcasts/cb9c837a-0320-11f2-ad3c-075590be1dc5/image/4045e5f589ed07162b3c696aea4a2ad3.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-      "source": "The Joe Rogan Experience"
+      "id": "tB7-3CLeG20",
+      "youtube_id": "tB7-3CLeG20",
+      "youtube": "https://www.youtube.com/watch?v=tB7-3CLeG20",
+      "rumble": null,
+      "x_video_url": null,
+      "x_video_poster": "https://i1.ytimg.com/vi/tB7-3CLeG20/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=tB7-3CLeG20",
+      "image": "https://i1.ytimg.com/vi/tB7-3CLeG20/hqdefault.jpg",
+      "source": "YouTube \u00b7 Joe Rogan Experience"
     },
     {
       "title": "Joe Rogan Experience #2603 - Brian Simpson",
@@ -378,20 +350,6 @@
       "x_video_poster": "https://i4.ytimg.com/vi/gkJM4dHATmQ/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=gkJM4dHATmQ",
       "image": "https://i4.ytimg.com/vi/gkJM4dHATmQ/hqdefault.jpg",
-      "source": "YouTube \u00b7 Joe Rogan Experience"
-    },
-    {
-      "title": "Joe Rogan Experience #2601 - Brian Redban",
-      "host": "Joe Rogan",
-      "kind": "video",
-      "id": "gocI1srVc04",
-      "youtube_id": "gocI1srVc04",
-      "youtube": "https://www.youtube.com/watch?v=gocI1srVc04",
-      "rumble": null,
-      "x_video_url": null,
-      "x_video_poster": "https://i4.ytimg.com/vi/gocI1srVc04/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=gocI1srVc04",
-      "image": "https://i4.ytimg.com/vi/gocI1srVc04/hqdefault.jpg",
       "source": "YouTube \u00b7 Joe Rogan Experience"
     },
     {
@@ -435,6 +393,20 @@
       "url": "https://www.youtube.com/watch?v=1-XqAypPQVw",
       "image": "https://i2.ytimg.com/vi/1-XqAypPQVw/hqdefault.jpg",
       "source": "YouTube \u00b7 Nick Shirley"
+    },
+    {
+      "title": "Short: Best of My Price is My Life \"Setting Sail\" Podcast",
+      "host": "James O'Keefe",
+      "kind": "video",
+      "id": "A2J_kJtincM",
+      "youtube_id": "A2J_kJtincM",
+      "youtube": "https://www.youtube.com/watch?v=A2J_kJtincM",
+      "rumble": null,
+      "x_video_url": null,
+      "x_video_poster": "https://i.ytimg.com/vi/A2J_kJtincM/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/A2J_kJtincM",
+      "image": "https://i.ytimg.com/vi/A2J_kJtincM/hqdefault.jpg",
+      "source": "YouTube Shorts \u00b7 James O'Keefe"
     },
     {
       "title": "My Price is My Life with James O\u2019Keefe | Best of \u201cSetting Sail\u201d 2026",
