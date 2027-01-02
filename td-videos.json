@@ -1,6 +1,18 @@
 {
-  "updated": "2027-01-01T19:06:56.686339+00:00",
+  "updated": "2027-01-01T23:08:10.603088+00:00",
   "items": [
+    {
+      "title": "Alex Jones 2027-Jan-01 Friday",
+      "host": "Alex Jones",
+      "kind": "audio",
+      "id": null,
+      "youtube_id": null,
+      "youtube": null,
+      "rumble": "https://rumble.com/v7kzt8i-the-alex-jones-show-010127-full-show-trump-ground-troops-in-cuba-democrats-.html",
+      "url": "https://www.spreaker.com/episode/alex-jones-2027-jan-01-friday--77347779",
+      "image": null,
+      "source": "Alex Jones Show (Spreaker)"
+    },
     {
       "title": "Alex Jones 2026-Dec-31 Thursday",
       "host": "Alex Jones",
@@ -26,16 +38,18 @@
       "source": "Alex Jones Show (Spreaker)"
     },
     {
-      "title": "Alex Jones 2026-Dec-29 Tuesday",
+      "title": "Trump Ground Troops in Cuba + Democrats Seize Congress",
       "host": "Alex Jones",
-      "kind": "audio",
-      "id": null,
+      "kind": "video",
+      "id": "v7kzt8i",
       "youtube_id": null,
       "youtube": null,
-      "rumble": "https://rumble.com/v7kt9ly-full-alex-jones-show-122926.html",
-      "url": "https://www.spreaker.com/episode/alex-jones-2026-dec-29-tuesday--77302145",
-      "image": null,
-      "source": "Alex Jones Show (Spreaker)"
+      "rumble": "https://rumble.com/v7kzt8i-the-alex-jones-show-010127-full-show-trump-ground-troops-in-cuba-democrats-.html",
+      "x_video_url": null,
+      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fww1/a0/s8/1/c/7/i/v/c7ivB.OvCc-small-The-Alex-Jones-Show-010127-..jpg",
+      "url": "https://rumble.com/v7kzt8i-the-alex-jones-show-010127-full-show-trump-ground-troops-in-cuba-democrats-.html",
+      "image": "https://hugh.cdn.rumble.cloud/video/fww1/a0/s8/1/c/7/i/v/c7ivB.OvCc-small-The-Alex-Jones-Show-010127-..jpg",
+      "source": "Rumble \u00b7 Alex Jones Show"
     },
     {
       "title": "Trump Prepares Iran Strikes + Explosive Epstein Report",
@@ -46,9 +60,9 @@
       "youtube": null,
       "rumble": "https://rumble.com/v7kxru6-the-alex-jones-show-123126-full-show-trump-prepares-iran-strikes-explosive-.html",
       "x_video_url": null,
-      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fwe2/29/s8/1/e/B/Z/u/eBZuB.OvCc-small-War-Room-123126-FULL-SHOW-E..jpg",
+      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fww1/96/s8/1/s/N/X/u/sNXuB.OvCc-small-The-Alex-Jones-Show-123126-..jpg",
       "url": "https://rumble.com/v7kxru6-the-alex-jones-show-123126-full-show-trump-prepares-iran-strikes-explosive-.html",
-      "image": "https://hugh.cdn.rumble.cloud/video/fwe2/29/s8/1/e/B/Z/u/eBZuB.OvCc-small-War-Room-123126-FULL-SHOW-E..jpg",
+      "image": "https://hugh.cdn.rumble.cloud/video/fww1/96/s8/1/s/N/X/u/sNXuB.OvCc-small-The-Alex-Jones-Show-123126-..jpg",
       "source": "Rumble \u00b7 Alex Jones Show"
     },
     {
@@ -63,20 +77,6 @@
       "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fww1/5e/s8/1/6/h/z/u/6hzuB.OvCc-small-Israeli-Drone-Intelligence-..jpg",
       "url": "https://rumble.com/v7kv8pk-the-alex-jones-show-123026-full-show-ai-cyberattacks-on-banks-israeli-intel.html",
       "image": "https://hugh.cdn.rumble.cloud/video/fww1/5e/s8/1/6/h/z/u/6hzuB.OvCc-small-Israeli-Drone-Intelligence-..jpg",
-      "source": "Rumble \u00b7 Alex Jones Show"
-    },
-    {
-      "title": "Alex Jones 2026-Dec-29 Tuesday",
-      "host": "Alex Jones",
-      "kind": "video",
-      "id": "v7kt9ly",
-      "youtube_id": null,
-      "youtube": null,
-      "rumble": "https://rumble.com/v7kt9ly-full-alex-jones-show-122926.html",
-      "x_video_url": null,
-      "x_video_poster": "https://hugh.cdn.rumble.cloud/video/fww1/0d/s8/1/s/d/q/u/sdquB.OvCc-small-BREAKING-UPDATE-Israeli-Dro..jpg",
-      "url": "https://rumble.com/v7kt9ly-full-alex-jones-show-122926.html",
-      "image": "https://hugh.cdn.rumble.cloud/video/fww1/0d/s8/1/s/d/q/u/sdquB.OvCc-small-BREAKING-UPDATE-Israeli-Dro..jpg",
       "source": "Rumble \u00b7 Alex Jones Show"
     },
     {
@@ -200,6 +200,20 @@
       "source": "The Blaze \u00b7 Glenn Beck Program"
     },
     {
+      "title": "My Warning For Anyone Under 40 Heading Into 2027",
+      "host": "Glenn Beck",
+      "kind": "video",
+      "id": "03tojBOY2FE",
+      "youtube_id": "03tojBOY2FE",
+      "youtube": "https://www.youtube.com/watch?v=03tojBOY2FE",
+      "rumble": null,
+      "x_video_url": null,
+      "x_video_poster": "https://i1.ytimg.com/vi/03tojBOY2FE/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=03tojBOY2FE",
+      "image": "https://i1.ytimg.com/vi/03tojBOY2FE/hqdefault.jpg",
+      "source": "YouTube \u00b7 Glenn Beck"
+    },
+    {
       "title": "Why Support For Socialism Is Going To Skyrocket In BOTH Parties In 2027",
       "host": "Glenn Beck",
       "kind": "video",
@@ -225,20 +239,6 @@
       "x_video_poster": "https://i2.ytimg.com/vi/mTrfm4VSCzo/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=mTrfm4VSCzo",
       "image": "https://i2.ytimg.com/vi/mTrfm4VSCzo/hqdefault.jpg",
-      "source": "YouTube \u00b7 Glenn Beck"
-    },
-    {
-      "title": "You\u2019ll Never Think Of The Crusades The Same Way Again After Watching This Clip",
-      "host": "Glenn Beck",
-      "kind": "video",
-      "id": "4hnY0051h9M",
-      "youtube_id": "4hnY0051h9M",
-      "youtube": "https://www.youtube.com/watch?v=4hnY0051h9M",
-      "rumble": null,
-      "x_video_url": null,
-      "x_video_poster": "https://i1.ytimg.com/vi/4hnY0051h9M/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=4hnY0051h9M",
-      "image": "https://i1.ytimg.com/vi/4hnY0051h9M/hqdefault.jpg",
       "source": "YouTube \u00b7 Glenn Beck"
     },
     {
@@ -276,6 +276,48 @@
       "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pdrl.fm/55dc8e/pscrb.fm/rss/p/mgln.ai/e/433/www.claritaspod.com/measure/arttrk.com/p/QCDM1/traffic.megaphone.fm/QCD2753211340.mp3",
       "image": "https://i2.ytimg.com/vi/5Jax-XTHZ0I/hqdefault.jpg",
       "source": "The Shawn Ryan Show"
+    },
+    {
+      "title": "SRS #370 Rob Luna - Will AI Take Your Job in the Next 2 Years?",
+      "host": "Shawn Ryan",
+      "kind": "video",
+      "id": "guUY2d-gK3k",
+      "youtube_id": "guUY2d-gK3k",
+      "youtube": "https://www.youtube.com/watch?v=guUY2d-gK3k",
+      "rumble": null,
+      "x_video_url": null,
+      "x_video_poster": "http://shawnryanshow.com/cdn/shop/articles/Rob_Luna__4_Cover-Website.jpg?v=1798676252",
+      "url": "https://shawnryanshow.com/blogs/the-shawn-ryan-show/srs-370-rob-luna-will-ai-take-your-job-in-the-next-2-years",
+      "image": "http://shawnryanshow.com/cdn/shop/articles/Rob_Luna__4_Cover-Website.jpg?v=1798676252",
+      "source": "Shawn Ryan Show \u00b7 full episode"
+    },
+    {
+      "title": "SRS #369 Bryon Hargis - Former SpaceX Exec: \u201cWe\u2019ve Lost the World War II Mentality\u201d",
+      "host": "Shawn Ryan",
+      "kind": "video",
+      "id": "3SbfGHycjY4",
+      "youtube_id": "3SbfGHycjY4",
+      "youtube": "https://www.youtube.com/watch?v=3SbfGHycjY4",
+      "rumble": null,
+      "x_video_url": null,
+      "x_video_poster": "http://shawnryanshow.com/cdn/shop/articles/Bryon_Hargis_Cover-Website_c137b97b-016c-4327-8ae3-9be276d41b32.jpg?v=1798043472",
+      "url": "https://shawnryanshow.com/blogs/the-shawn-ryan-show/srs-369-bryon-hargis-former-spacex-exec-we-ve-lost-the-world-war-ii-mentality",
+      "image": "http://shawnryanshow.com/cdn/shop/articles/Bryon_Hargis_Cover-Website_c137b97b-016c-4327-8ae3-9be276d41b32.jpg?v=1798043472",
+      "source": "Shawn Ryan Show \u00b7 full episode"
+    },
+    {
+      "title": "SRS #368 Matty Roberts - Navy SEAL Recounts Operation Red Wings & Seeing Marcus Luttrell Alive",
+      "host": "Shawn Ryan",
+      "kind": "video",
+      "id": "AJFQ3GlSNEI",
+      "youtube_id": "AJFQ3GlSNEI",
+      "youtube": "https://www.youtube.com/watch?v=AJFQ3GlSNEI",
+      "rumble": null,
+      "x_video_url": null,
+      "x_video_poster": "http://shawnryanshow.com/cdn/shop/articles/Matty_Roberts_Cover-Website.jpg?v=1798040325",
+      "url": "https://shawnryanshow.com/blogs/the-shawn-ryan-show/srs-368-matty-roberts-navy-seal-recounts-operation-red-wings-seeing-marcus-luttrell-alive",
+      "image": "http://shawnryanshow.com/cdn/shop/articles/Matty_Roberts_Cover-Website.jpg?v=1798040325",
+      "source": "Shawn Ryan Show \u00b7 full episode"
     },
     {
       "title": "#2604 - Joey Diaz",
@@ -351,6 +393,20 @@
       "url": "https://www.youtube.com/watch?v=gkJM4dHATmQ",
       "image": "https://i4.ytimg.com/vi/gkJM4dHATmQ/hqdefault.jpg",
       "source": "YouTube \u00b7 Joe Rogan Experience"
+    },
+    {
+      "title": "Short: I Asked a Minnesota Daycare if Any Kids Were There at 2 PM",
+      "host": "Nick Shirley",
+      "kind": "video",
+      "id": "xSpPXNTamRY",
+      "youtube_id": "xSpPXNTamRY",
+      "youtube": "https://www.youtube.com/watch?v=xSpPXNTamRY",
+      "rumble": null,
+      "x_video_url": null,
+      "x_video_poster": "https://i.ytimg.com/vi/xSpPXNTamRY/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/xSpPXNTamRY",
+      "image": "https://i.ytimg.com/vi/xSpPXNTamRY/hqdefault.jpg",
+      "source": "YouTube Shorts \u00b7 Nick Shirley"
     },
     {
       "title": "I Returned to Minnesota to Expose ALL The Fraudsters",
